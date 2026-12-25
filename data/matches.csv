@@ -1,0 +1,3041 @@
+season,date,home,away,home_goals,away_goals
+2019-20,2019-08-16,Athletic Club,Barcelona,1,0
+2019-20,2019-08-17,Celta,Real Madrid,1,3
+2019-20,2019-08-17,Leganés,Osasuna,0,1
+2019-20,2019-08-17,Mallorca,Eibar,2,1
+2019-20,2019-08-17,Valencia,Real Sociedad,1,1
+2019-20,2019-08-17,Villarreal,Granada,4,4
+2019-20,2019-08-18,Alavés,Levante,1,0
+2019-20,2019-08-18,Atlético de Madrid,Getafe,1,0
+2019-20,2019-08-18,Espanyol,Sevilla,0,2
+2019-20,2019-08-18,Real Betis,Valladolid,1,2
+2019-20,2019-08-23,Granada,Sevilla,0,1
+2019-20,2019-08-23,Levante,Villarreal,2,1
+2019-20,2019-08-24,Celta,Valencia,1,0
+2019-20,2019-08-24,Getafe,Athletic Club,1,1
+2019-20,2019-08-24,Osasuna,Eibar,0,0
+2019-20,2019-08-24,Real Madrid,Valladolid,1,1
+2019-20,2019-08-25,Alavés,Espanyol,0,0
+2019-20,2019-08-25,Barcelona,Real Betis,5,2
+2019-20,2019-08-25,Leganés,Atlético de Madrid,0,1
+2019-20,2019-08-25,Mallorca,Real Sociedad,0,1
+2019-20,2019-08-30,Athletic Club,Real Sociedad,2,0
+2019-20,2019-08-30,Sevilla,Celta,1,1
+2019-20,2019-08-31,Getafe,Alavés,1,1
+2019-20,2019-08-31,Levante,Valladolid,2,0
+2019-20,2019-08-31,Osasuna,Barcelona,2,2
+2019-20,2019-08-31,Real Betis,Leganés,2,1
+2019-20,2019-09-01,Atlético de Madrid,Eibar,3,2
+2019-20,2019-09-01,Espanyol,Granada,0,3
+2019-20,2019-09-01,Valencia,Mallorca,2,0
+2019-20,2019-09-01,Villarreal,Real Madrid,2,2
+2019-20,2019-09-13,Mallorca,Athletic Club,0,0
+2019-20,2019-09-14,Barcelona,Valencia,5,2
+2019-20,2019-09-14,Leganés,Villarreal,0,3
+2019-20,2019-09-14,Real Madrid,Levante,3,2
+2019-20,2019-09-14,Real Sociedad,Atlético de Madrid,2,0
+2019-20,2019-09-15,Alavés,Sevilla,0,1
+2019-20,2019-09-15,Celta,Granada,0,2
+2019-20,2019-09-15,Eibar,Espanyol,1,2
+2019-20,2019-09-15,Real Betis,Getafe,1,1
+2019-20,2019-09-15,Valladolid,Osasuna,1,1
+2019-20,2019-09-20,Osasuna,Real Betis,0,0
+2019-20,2019-09-21,Atlético de Madrid,Celta,0,0
+2019-20,2019-09-21,Granada,Barcelona,2,0
+2019-20,2019-09-21,Levante,Eibar,0,0
+2019-20,2019-09-21,Villarreal,Valladolid,2,0
+2019-20,2019-09-22,Athletic Club,Alavés,2,0
+2019-20,2019-09-22,Espanyol,Real Sociedad,1,3
+2019-20,2019-09-22,Getafe,Mallorca,4,2
+2019-20,2019-09-22,Sevilla,Real Madrid,0,1
+2019-20,2019-09-22,Valencia,Leganés,1,1
+2019-20,2019-09-24,Barcelona,Villarreal,2,1
+2019-20,2019-09-24,Real Betis,Levante,3,1
+2019-20,2019-09-24,Valladolid,Granada,1,1
+2019-20,2019-09-25,Leganés,Athletic Club,1,1
+2019-20,2019-09-25,Mallorca,Atlético de Madrid,0,2
+2019-20,2019-09-25,Real Madrid,Osasuna,2,0
+2019-20,2019-09-25,Valencia,Getafe,3,3
+2019-20,2019-09-26,Celta,Espanyol,1,1
+2019-20,2019-09-26,Eibar,Sevilla,3,2
+2019-20,2019-09-26,Real Sociedad,Alavés,3,0
+2019-20,2019-09-27,Villarreal,Real Betis,5,1
+2019-20,2019-09-28,Athletic Club,Valencia,0,1
+2019-20,2019-09-28,Atlético de Madrid,Real Madrid,0,0
+2019-20,2019-09-28,Getafe,Barcelona,0,2
+2019-20,2019-09-28,Granada,Leganés,1,0
+2019-20,2019-09-29,Alavés,Mallorca,2,0
+2019-20,2019-09-29,Eibar,Celta,2,0
+2019-20,2019-09-29,Espanyol,Valladolid,0,2
+2019-20,2019-09-29,Levante,Osasuna,1,1
+2019-20,2019-09-29,Sevilla,Real Sociedad,3,2
+2019-20,2019-10-04,Real Betis,Eibar,1,1
+2019-20,2019-10-05,Leganés,Levante,1,2
+2019-20,2019-10-05,Osasuna,Villarreal,2,1
+2019-20,2019-10-05,Real Madrid,Granada,4,2
+2019-20,2019-10-05,Valencia,Alavés,2,1
+2019-20,2019-10-06,Barcelona,Sevilla,4,0
+2019-20,2019-10-06,Celta,Athletic Club,1,0
+2019-20,2019-10-06,Mallorca,Espanyol,2,0
+2019-20,2019-10-06,Real Sociedad,Getafe,1,2
+2019-20,2019-10-06,Valladolid,Atlético de Madrid,0,0
+2019-20,2019-10-18,Granada,Osasuna,1,0
+2019-20,2019-10-19,Atlético de Madrid,Valencia,1,1
+2019-20,2019-10-19,Eibar,Barcelona,0,3
+2019-20,2019-10-19,Getafe,Leganés,2,0
+2019-20,2019-10-19,Mallorca,Real Madrid,1,0
+2019-20,2019-10-20,Alavés,Celta,2,0
+2019-20,2019-10-20,Athletic Club,Valladolid,1,1
+2019-20,2019-10-20,Espanyol,Villarreal,0,1
+2019-20,2019-10-20,Real Sociedad,Real Betis,3,1
+2019-20,2019-10-20,Sevilla,Levante,1,0
+2019-20,2019-10-25,Villarreal,Alavés,4,1
+2019-20,2019-10-26,Atlético de Madrid,Athletic Club,2,0
+2019-20,2019-10-26,Leganés,Mallorca,1,0
+2019-20,2019-10-26,Valladolid,Eibar,2,0
+2019-20,2019-10-27,Celta,Real Sociedad,0,1
+2019-20,2019-10-27,Granada,Real Betis,1,0
+2019-20,2019-10-27,Levante,Espanyol,0,1
+2019-20,2019-10-27,Osasuna,Valencia,3,1
+2019-20,2019-10-27,Sevilla,Getafe,2,0
+2019-20,2019-10-29,Alavés,Atlético de Madrid,1,1
+2019-20,2019-10-29,Barcelona,Valladolid,5,1
+2019-20,2019-10-30,Athletic Club,Espanyol,3,0
+2019-20,2019-10-30,Real Betis,Celta,2,1
+2019-20,2019-10-30,Real Madrid,Leganés,5,0
+2019-20,2019-10-30,Real Sociedad,Levante,1,2
+2019-20,2019-10-30,Valencia,Sevilla,1,1
+2019-20,2019-10-31,Eibar,Villarreal,2,1
+2019-20,2019-10-31,Getafe,Granada,3,1
+2019-20,2019-10-31,Mallorca,Osasuna,2,2
+2019-20,2019-11-02,Espanyol,Valencia,1,2
+2019-20,2019-11-02,Levante,Barcelona,3,1
+2019-20,2019-11-02,Real Madrid,Real Betis,0,0
+2019-20,2019-11-02,Sevilla,Atlético de Madrid,1,1
+2019-20,2019-11-03,Celta,Getafe,0,1
+2019-20,2019-11-03,Granada,Real Sociedad,1,2
+2019-20,2019-11-03,Leganés,Eibar,1,2
+2019-20,2019-11-03,Osasuna,Alavés,4,2
+2019-20,2019-11-03,Valladolid,Mallorca,3,0
+2019-20,2019-11-03,Villarreal,Athletic Club,0,0
+2019-20,2019-11-08,Real Sociedad,Leganés,1,1
+2019-20,2019-11-09,Alavés,Valladolid,3,0
+2019-20,2019-11-09,Barcelona,Celta,4,1
+2019-20,2019-11-09,Eibar,Real Madrid,0,4
+2019-20,2019-11-09,Valencia,Granada,2,0
+2019-20,2019-11-10,Athletic Club,Levante,2,1
+2019-20,2019-11-10,Atlético de Madrid,Espanyol,3,1
+2019-20,2019-11-10,Getafe,Osasuna,0,0
+2019-20,2019-11-10,Mallorca,Villarreal,3,1
+2019-20,2019-11-10,Real Betis,Sevilla,1,2
+2019-20,2019-11-22,Levante,Mallorca,2,1
+2019-20,2019-11-23,Granada,Atlético de Madrid,1,1
+2019-20,2019-11-23,Leganés,Barcelona,1,2
+2019-20,2019-11-23,Real Betis,Valencia,2,1
+2019-20,2019-11-23,Real Madrid,Real Sociedad,3,1
+2019-20,2019-11-24,Eibar,Alavés,0,2
+2019-20,2019-11-24,Espanyol,Getafe,1,1
+2019-20,2019-11-24,Osasuna,Athletic Club,1,2
+2019-20,2019-11-24,Valladolid,Sevilla,0,1
+2019-20,2019-11-24,Villarreal,Celta,1,3
+2019-20,2019-11-29,Celta,Valladolid,0,0
+2019-20,2019-11-30,Alavés,Real Madrid,1,2
+2019-20,2019-11-30,Mallorca,Real Betis,1,2
+2019-20,2019-11-30,Real Sociedad,Eibar,4,1
+2019-20,2019-11-30,Valencia,Villarreal,2,1
+2019-20,2019-12-01,Athletic Club,Granada,2,0
+2019-20,2019-12-01,Atlético de Madrid,Barcelona,0,1
+2019-20,2019-12-01,Espanyol,Osasuna,2,4
+2019-20,2019-12-01,Getafe,Levante,4,0
+2019-20,2019-12-01,Sevilla,Leganés,1,0
+2019-20,2019-12-06,Villarreal,Atlético de Madrid,0,0
+2019-20,2019-12-07,Barcelona,Mallorca,5,2
+2019-20,2019-12-07,Granada,Alavés,3,0
+2019-20,2019-12-07,Levante,Valencia,2,4
+2019-20,2019-12-07,Real Madrid,Espanyol,2,0
+2019-20,2019-12-08,Eibar,Getafe,0,1
+2019-20,2019-12-08,Leganés,Celta,3,2
+2019-20,2019-12-08,Osasuna,Sevilla,1,1
+2019-20,2019-12-08,Real Betis,Athletic Club,3,2
+2019-20,2019-12-08,Valladolid,Real Sociedad,0,0
+2019-20,2019-12-13,Alavés,Leganés,1,1
+2019-20,2019-12-14,Athletic Club,Eibar,0,0
+2019-20,2019-12-14,Atlético de Madrid,Osasuna,2,0
+2019-20,2019-12-14,Granada,Levante,1,2
+2019-20,2019-12-14,Real Sociedad,Barcelona,2,2
+2019-20,2019-12-15,Celta,Mallorca,2,2
+2019-20,2019-12-15,Espanyol,Real Betis,2,2
+2019-20,2019-12-15,Getafe,Valladolid,2,0
+2019-20,2019-12-15,Sevilla,Villarreal,1,2
+2019-20,2019-12-15,Valencia,Real Madrid,1,1
+2019-20,2019-12-18,Barcelona,Real Madrid,0,0
+2019-20,2019-12-20,Eibar,Granada,3,0
+2019-20,2019-12-21,Barcelona,Alavés,4,1
+2019-20,2019-12-21,Mallorca,Sevilla,0,2
+2019-20,2019-12-21,Valladolid,Valencia,1,1
+2019-20,2019-12-21,Villarreal,Getafe,1,0
+2019-20,2019-12-22,Leganés,Espanyol,2,0
+2019-20,2019-12-22,Levante,Celta,3,1
+2019-20,2019-12-22,Osasuna,Real Sociedad,3,4
+2019-20,2019-12-22,Real Betis,Atlético de Madrid,1,2
+2019-20,2019-12-22,Real Madrid,Athletic Club,0,0
+2019-20,2020-01-03,Sevilla,Athletic Club,1,1
+2019-20,2020-01-03,Valladolid,Leganés,2,2
+2019-20,2020-01-04,Atlético de Madrid,Levante,2,1
+2019-20,2020-01-04,Espanyol,Barcelona,2,2
+2019-20,2020-01-04,Getafe,Real Madrid,0,3
+2019-20,2020-01-04,Valencia,Eibar,1,0
+2019-20,2020-01-05,Alavés,Real Betis,1,1
+2019-20,2020-01-05,Celta,Osasuna,1,1
+2019-20,2020-01-05,Granada,Mallorca,1,0
+2019-20,2020-01-05,Real Sociedad,Villarreal,1,2
+2019-20,2020-01-17,Leganés,Getafe,0,3
+2019-20,2020-01-18,Eibar,Atlético de Madrid,2,0
+2019-20,2020-01-18,Levante,Alavés,0,1
+2019-20,2020-01-18,Osasuna,Valladolid,0,0
+2019-20,2020-01-18,Real Madrid,Sevilla,2,1
+2019-20,2020-01-19,Athletic Club,Celta,1,1
+2019-20,2020-01-19,Barcelona,Granada,1,0
+2019-20,2020-01-19,Mallorca,Valencia,4,1
+2019-20,2020-01-19,Real Betis,Real Sociedad,3,0
+2019-20,2020-01-19,Villarreal,Espanyol,1,2
+2019-20,2020-01-24,Osasuna,Levante,2,0
+2019-20,2020-01-25,Alavés,Villarreal,1,2
+2019-20,2020-01-25,Espanyol,Athletic Club,1,1
+2019-20,2020-01-25,Sevilla,Granada,2,0
+2019-20,2020-01-25,Valencia,Barcelona,2,0
+2019-20,2020-01-26,Atlético de Madrid,Leganés,0,0
+2019-20,2020-01-26,Celta,Eibar,0,0
+2019-20,2020-01-26,Getafe,Real Betis,1,0
+2019-20,2020-01-26,Real Sociedad,Mallorca,3,0
+2019-20,2020-01-26,Valladolid,Real Madrid,0,1
+2019-20,2020-02-01,Granada,Espanyol,2,1
+2019-20,2020-02-01,Mallorca,Valladolid,0,1
+2019-20,2020-02-01,Real Madrid,Atlético de Madrid,1,0
+2019-20,2020-02-01,Valencia,Celta,1,0
+2019-20,2020-02-02,Athletic Club,Getafe,0,2
+2019-20,2020-02-02,Barcelona,Levante,2,1
+2019-20,2020-02-02,Eibar,Real Betis,1,1
+2019-20,2020-02-02,Leganés,Real Sociedad,2,1
+2019-20,2020-02-02,Sevilla,Alavés,1,1
+2019-20,2020-02-02,Villarreal,Osasuna,3,1
+2019-20,2020-02-07,Alavés,Eibar,2,1
+2019-20,2020-02-08,Atlético de Madrid,Granada,1,0
+2019-20,2020-02-08,Getafe,Valencia,3,0
+2019-20,2020-02-08,Levante,Leganés,2,0
+2019-20,2020-02-08,Valladolid,Villarreal,1,1
+2019-20,2020-02-09,Celta,Sevilla,2,1
+2019-20,2020-02-09,Espanyol,Mallorca,1,0
+2019-20,2020-02-09,Osasuna,Real Madrid,1,4
+2019-20,2020-02-09,Real Betis,Barcelona,2,3
+2019-20,2020-02-09,Real Sociedad,Athletic Club,2,1
+2019-20,2020-02-14,Valencia,Atlético de Madrid,2,2
+2019-20,2020-02-15,Barcelona,Getafe,2,1
+2019-20,2020-02-15,Granada,Valladolid,2,1
+2019-20,2020-02-15,Mallorca,Alavés,1,0
+2019-20,2020-02-15,Villarreal,Levante,2,1
+2019-20,2020-02-16,Athletic Club,Osasuna,0,1
+2019-20,2020-02-16,Leganés,Real Betis,0,0
+2019-20,2020-02-16,Real Madrid,Celta,2,2
+2019-20,2020-02-16,Sevilla,Espanyol,2,2
+2019-20,2020-02-21,Real Betis,Mallorca,3,3
+2019-20,2020-02-22,Barcelona,Eibar,5,0
+2019-20,2020-02-22,Celta,Leganés,1,0
+2019-20,2020-02-22,Levante,Real Madrid,1,0
+2019-20,2020-02-22,Real Sociedad,Valencia,3,0
+2019-20,2020-02-23,Alavés,Athletic Club,2,1
+2019-20,2020-02-23,Atlético de Madrid,Villarreal,3,1
+2019-20,2020-02-23,Getafe,Sevilla,0,3
+2019-20,2020-02-23,Osasuna,Granada,0,3
+2019-20,2020-02-23,Valladolid,Espanyol,2,1
+2019-20,2020-02-28,Real Sociedad,Valladolid,1,0
+2019-20,2020-02-29,Eibar,Levante,3,0
+2019-20,2020-02-29,Granada,Celta,0,0
+2019-20,2020-02-29,Leganés,Alavés,1,1
+2019-20,2020-02-29,Valencia,Real Betis,2,1
+2019-20,2020-03-01,Athletic Club,Villarreal,1,0
+2019-20,2020-03-01,Espanyol,Atlético de Madrid,1,1
+2019-20,2020-03-01,Mallorca,Getafe,0,1
+2019-20,2020-03-01,Real Madrid,Barcelona,2,0
+2019-20,2020-03-01,Sevilla,Osasuna,3,2
+2019-20,2020-03-06,Alavés,Valencia,1,1
+2019-20,2020-03-07,Atlético de Madrid,Sevilla,2,2
+2019-20,2020-03-07,Barcelona,Real Sociedad,1,0
+2019-20,2020-03-07,Eibar,Mallorca,1,2
+2019-20,2020-03-07,Getafe,Celta,0,0
+2019-20,2020-03-08,Levante,Granada,1,1
+2019-20,2020-03-08,Osasuna,Espanyol,1,0
+2019-20,2020-03-08,Real Betis,Real Madrid,2,1
+2019-20,2020-03-08,Valladolid,Athletic Club,1,4
+2019-20,2020-03-08,Villarreal,Leganés,1,2
+2019-20,2020-03-10,Eibar,Real Sociedad,1,2
+2019-20,2020-06-11,Sevilla,Real Betis,2,0
+2019-20,2020-06-12,Granada,Getafe,2,1
+2019-20,2020-06-12,Valencia,Levante,1,1
+2019-20,2020-06-13,Celta,Villarreal,0,1
+2019-20,2020-06-13,Espanyol,Alavés,2,0
+2019-20,2020-06-13,Leganés,Valladolid,1,2
+2019-20,2020-06-13,Mallorca,Barcelona,0,4
+2019-20,2020-06-14,Athletic Club,Atlético de Madrid,1,1
+2019-20,2020-06-14,Real Madrid,Eibar,3,1
+2019-20,2020-06-14,Real Sociedad,Osasuna,1,1
+2019-20,2020-06-15,Levante,Sevilla,1,1
+2019-20,2020-06-15,Real Betis,Granada,2,2
+2019-20,2020-06-16,Barcelona,Leganés,2,0
+2019-20,2020-06-16,Getafe,Espanyol,0,0
+2019-20,2020-06-16,Villarreal,Mallorca,1,0
+2019-20,2020-06-17,Eibar,Athletic Club,2,2
+2019-20,2020-06-17,Osasuna,Atlético de Madrid,0,5
+2019-20,2020-06-17,Valladolid,Celta,0,0
+2019-20,2020-06-18,Alavés,Real Sociedad,2,0
+2019-20,2020-06-18,Real Madrid,Valencia,3,0
+2019-20,2020-06-19,Granada,Villarreal,0,1
+2019-20,2020-06-19,Mallorca,Leganés,1,1
+2019-20,2020-06-19,Sevilla,Barcelona,0,0
+2019-20,2020-06-20,Athletic Club,Real Betis,1,0
+2019-20,2020-06-20,Atlético de Madrid,Valladolid,1,0
+2019-20,2020-06-20,Espanyol,Levante,1,3
+2019-20,2020-06-20,Getafe,Eibar,1,1
+2019-20,2020-06-21,Celta,Alavés,6,0
+2019-20,2020-06-21,Real Sociedad,Real Madrid,1,2
+2019-20,2020-06-21,Valencia,Osasuna,2,0
+2019-20,2020-06-22,Leganés,Granada,0,0
+2019-20,2020-06-22,Villarreal,Sevilla,2,2
+2019-20,2020-06-23,Barcelona,Athletic Club,1,0
+2019-20,2020-06-23,Levante,Atlético de Madrid,0,1
+2019-20,2020-06-23,Valladolid,Getafe,1,1
+2019-20,2020-06-24,Alavés,Osasuna,0,1
+2019-20,2020-06-24,Real Madrid,Mallorca,2,0
+2019-20,2020-06-24,Real Sociedad,Celta,0,1
+2019-20,2020-06-25,Eibar,Valencia,1,0
+2019-20,2020-06-25,Real Betis,Espanyol,1,0
+2019-20,2020-06-26,Sevilla,Valladolid,1,1
+2019-20,2020-06-27,Athletic Club,Mallorca,3,1
+2019-20,2020-06-27,Atlético de Madrid,Alavés,2,1
+2019-20,2020-06-27,Celta,Barcelona,2,2
+2019-20,2020-06-27,Osasuna,Leganés,2,1
+2019-20,2020-06-28,Espanyol,Real Madrid,0,1
+2019-20,2020-06-28,Granada,Eibar,1,2
+2019-20,2020-06-28,Levante,Real Betis,4,2
+2019-20,2020-06-28,Villarreal,Valencia,2,0
+2019-20,2020-06-29,Getafe,Real Sociedad,2,1
+2019-20,2020-06-30,Barcelona,Atlético de Madrid,2,2
+2019-20,2020-06-30,Leganés,Sevilla,0,3
+2019-20,2020-06-30,Mallorca,Celta,5,1
+2019-20,2020-07-01,Alavés,Granada,0,2
+2019-20,2020-07-01,Real Betis,Villarreal,0,2
+2019-20,2020-07-01,Valencia,Athletic Club,0,2
+2019-20,2020-07-01,Valladolid,Levante,0,0
+2019-20,2020-07-02,Eibar,Osasuna,0,2
+2019-20,2020-07-02,Real Madrid,Getafe,1,0
+2019-20,2020-07-02,Real Sociedad,Espanyol,2,1
+2019-20,2020-07-03,Atlético de Madrid,Mallorca,3,0
+2019-20,2020-07-04,Celta,Real Betis,1,1
+2019-20,2020-07-04,Granada,Valencia,2,2
+2019-20,2020-07-04,Valladolid,Alavés,1,0
+2019-20,2020-07-05,Athletic Club,Real Madrid,0,1
+2019-20,2020-07-05,Espanyol,Leganés,0,1
+2019-20,2020-07-05,Osasuna,Getafe,0,0
+2019-20,2020-07-05,Villarreal,Barcelona,1,4
+2019-20,2020-07-06,Levante,Real Sociedad,1,1
+2019-20,2020-07-06,Sevilla,Eibar,1,0
+2019-20,2020-07-07,Celta,Atlético de Madrid,1,1
+2019-20,2020-07-07,Valencia,Valladolid,2,1
+2019-20,2020-07-08,Barcelona,Espanyol,1,0
+2019-20,2020-07-08,Getafe,Villarreal,1,3
+2019-20,2020-07-08,Real Betis,Osasuna,3,0
+2019-20,2020-07-09,Athletic Club,Sevilla,1,2
+2019-20,2020-07-09,Eibar,Leganés,0,0
+2019-20,2020-07-09,Mallorca,Levante,2,0
+2019-20,2020-07-10,Real Madrid,Alavés,2,0
+2019-20,2020-07-10,Real Sociedad,Granada,2,3
+2019-20,2020-07-11,Atlético de Madrid,Real Betis,1,0
+2019-20,2020-07-11,Osasuna,Celta,2,1
+2019-20,2020-07-11,Valladolid,Barcelona,0,1
+2019-20,2020-07-12,Espanyol,Eibar,0,2
+2019-20,2020-07-12,Leganés,Valencia,1,0
+2019-20,2020-07-12,Levante,Athletic Club,1,2
+2019-20,2020-07-12,Sevilla,Mallorca,2,0
+2019-20,2020-07-13,Alavés,Getafe,0,0
+2019-20,2020-07-13,Granada,Real Madrid,1,2
+2019-20,2020-07-13,Villarreal,Real Sociedad,1,2
+2019-20,2020-07-16,Athletic Club,Leganés,0,2
+2019-20,2020-07-16,Barcelona,Osasuna,1,2
+2019-20,2020-07-16,Celta,Levante,2,3
+2019-20,2020-07-16,Eibar,Valladolid,3,1
+2019-20,2020-07-16,Getafe,Atlético de Madrid,0,2
+2019-20,2020-07-16,Mallorca,Granada,1,2
+2019-20,2020-07-16,Real Betis,Alavés,1,2
+2019-20,2020-07-16,Real Madrid,Villarreal,2,1
+2019-20,2020-07-16,Real Sociedad,Sevilla,0,0
+2019-20,2020-07-16,Valencia,Espanyol,1,0
+2019-20,2020-07-19,Alavés,Barcelona,0,5
+2019-20,2020-07-19,Atlético de Madrid,Real Sociedad,1,1
+2019-20,2020-07-19,Espanyol,Celta,0,0
+2019-20,2020-07-19,Granada,Athletic Club,4,0
+2019-20,2020-07-19,Leganés,Real Madrid,2,2
+2019-20,2020-07-19,Levante,Getafe,1,0
+2019-20,2020-07-19,Osasuna,Mallorca,2,2
+2019-20,2020-07-19,Sevilla,Valencia,1,0
+2019-20,2020-07-19,Valladolid,Real Betis,2,0
+2019-20,2020-07-19,Villarreal,Eibar,4,0
+2020-21,2020-09-12,Cádiz,Osasuna,0,2
+2020-21,2020-09-12,Eibar,Celta,0,0
+2020-21,2020-09-12,Granada,Athletic Club,2,0
+2020-21,2020-09-13,Alavés,Real Betis,0,1
+2020-21,2020-09-13,Valencia,Levante,4,2
+2020-21,2020-09-13,Valladolid,Real Sociedad,1,1
+2020-21,2020-09-13,Villarreal,Huesca,1,1
+2020-21,2020-09-19,Celta,Valencia,2,1
+2020-21,2020-09-19,Getafe,Osasuna,1,0
+2020-21,2020-09-19,Villarreal,Eibar,2,1
+2020-21,2020-09-20,Granada,Alavés,2,1
+2020-21,2020-09-20,Huesca,Cádiz,0,2
+2020-21,2020-09-20,Real Betis,Valladolid,2,0
+2020-21,2020-09-20,Real Sociedad,Real Madrid,0,0
+2020-21,2020-09-26,Alavés,Getafe,0,0
+2020-21,2020-09-26,Elche,Real Sociedad,0,3
+2020-21,2020-09-26,Real Betis,Real Madrid,2,3
+2020-21,2020-09-26,Valencia,Huesca,1,1
+2020-21,2020-09-27,Atlético de Madrid,Granada,6,1
+2020-21,2020-09-27,Barcelona,Villarreal,4,0
+2020-21,2020-09-27,Cádiz,Sevilla,1,3
+2020-21,2020-09-27,Eibar,Athletic Club,1,2
+2020-21,2020-09-27,Osasuna,Levante,1,3
+2020-21,2020-09-27,Valladolid,Celta,1,1
+2020-21,2020-09-29,Getafe,Real Betis,3,0
+2020-21,2020-09-29,Real Sociedad,Valencia,0,1
+2020-21,2020-09-30,Eibar,Elche,0,1
+2020-21,2020-09-30,Huesca,Atlético de Madrid,0,0
+2020-21,2020-09-30,Real Madrid,Valladolid,1,0
+2020-21,2020-09-30,Villarreal,Alavés,3,1
+2020-21,2020-10-01,Athletic Club,Cádiz,0,1
+2020-21,2020-10-01,Celta,Barcelona,0,3
+2020-21,2020-10-01,Sevilla,Levante,1,0
+2020-21,2020-10-03,Atlético de Madrid,Villarreal,0,0
+2020-21,2020-10-03,Elche,Huesca,0,0
+2020-21,2020-10-03,Real Sociedad,Getafe,3,0
+2020-21,2020-10-03,Valencia,Real Betis,0,2
+2020-21,2020-10-03,Valladolid,Eibar,1,2
+2020-21,2020-10-04,Alavés,Athletic Club,1,0
+2020-21,2020-10-04,Barcelona,Sevilla,1,1
+2020-21,2020-10-04,Cádiz,Granada,1,1
+2020-21,2020-10-04,Levante,Real Madrid,0,2
+2020-21,2020-10-04,Osasuna,Celta,2,0
+2020-21,2020-10-17,Celta,Atlético de Madrid,0,2
+2020-21,2020-10-17,Getafe,Barcelona,1,0
+2020-21,2020-10-17,Granada,Sevilla,1,0
+2020-21,2020-10-17,Real Madrid,Cádiz,0,1
+2020-21,2020-10-18,Alavés,Elche,0,2
+2020-21,2020-10-18,Athletic Club,Levante,2,0
+2020-21,2020-10-18,Eibar,Osasuna,0,0
+2020-21,2020-10-18,Huesca,Valladolid,2,2
+2020-21,2020-10-18,Real Betis,Real Sociedad,0,3
+2020-21,2020-10-18,Villarreal,Valencia,2,1
+2020-21,2020-10-23,Elche,Valencia,2,1
+2020-21,2020-10-24,Atlético de Madrid,Real Betis,2,0
+2020-21,2020-10-24,Barcelona,Real Madrid,1,3
+2020-21,2020-10-24,Osasuna,Athletic Club,1,0
+2020-21,2020-10-24,Sevilla,Eibar,0,1
+2020-21,2020-10-25,Cádiz,Villarreal,0,0
+2020-21,2020-10-25,Getafe,Granada,0,1
+2020-21,2020-10-25,Real Sociedad,Huesca,4,1
+2020-21,2020-10-25,Valladolid,Alavés,0,2
+2020-21,2020-10-26,Levante,Celta,1,1
+2020-21,2020-10-30,Eibar,Cádiz,0,2
+2020-21,2020-10-31,Alavés,Barcelona,1,1
+2020-21,2020-10-31,Athletic Club,Sevilla,2,1
+2020-21,2020-10-31,Osasuna,Atlético de Madrid,1,3
+2020-21,2020-10-31,Real Madrid,Huesca,4,1
+2020-21,2020-11-01,Celta,Real Sociedad,1,4
+2020-21,2020-11-01,Granada,Levante,1,1
+2020-21,2020-11-01,Real Betis,Elche,3,1
+2020-21,2020-11-01,Valencia,Getafe,2,2
+2020-21,2020-11-02,Villarreal,Valladolid,2,0
+2020-21,2020-11-06,Elche,Celta,1,1
+2020-21,2020-11-07,Atlético de Madrid,Cádiz,4,0
+2020-21,2020-11-07,Barcelona,Real Betis,5,2
+2020-21,2020-11-07,Huesca,Eibar,1,1
+2020-21,2020-11-07,Sevilla,Osasuna,1,0
+2020-21,2020-11-08,Getafe,Villarreal,1,3
+2020-21,2020-11-08,Levante,Alavés,1,1
+2020-21,2020-11-08,Real Sociedad,Granada,2,0
+2020-21,2020-11-08,Valencia,Real Madrid,4,1
+2020-21,2020-11-08,Valladolid,Athletic Club,2,1
+2020-21,2020-11-20,Osasuna,Huesca,1,1
+2020-21,2020-11-21,Atlético de Madrid,Barcelona,1,0
+2020-21,2020-11-21,Levante,Elche,1,1
+2020-21,2020-11-21,Sevilla,Celta,4,2
+2020-21,2020-11-21,Villarreal,Real Madrid,1,1
+2020-21,2020-11-22,Alavés,Valencia,2,2
+2020-21,2020-11-22,Cádiz,Real Sociedad,0,1
+2020-21,2020-11-22,Eibar,Getafe,0,0
+2020-21,2020-11-22,Granada,Valladolid,1,3
+2020-21,2020-11-23,Athletic Club,Real Betis,4,0
+2020-21,2020-11-27,Valladolid,Levante,1,1
+2020-21,2020-11-28,Elche,Cádiz,1,1
+2020-21,2020-11-28,Huesca,Sevilla,0,1
+2020-21,2020-11-28,Real Madrid,Alavés,1,2
+2020-21,2020-11-28,Valencia,Atlético de Madrid,0,1
+2020-21,2020-11-29,Barcelona,Osasuna,4,0
+2020-21,2020-11-29,Celta,Granada,3,1
+2020-21,2020-11-29,Getafe,Athletic Club,1,1
+2020-21,2020-11-29,Real Sociedad,Villarreal,1,1
+2020-21,2020-11-30,Real Betis,Eibar,0,2
+2020-21,2020-12-04,Athletic Club,Celta,0,2
+2020-21,2020-12-05,Atlético de Madrid,Valladolid,2,0
+2020-21,2020-12-05,Cádiz,Barcelona,2,1
+2020-21,2020-12-05,Levante,Getafe,3,0
+2020-21,2020-12-05,Sevilla,Real Madrid,0,1
+2020-21,2020-12-06,Alavés,Real Sociedad,0,0
+2020-21,2020-12-06,Granada,Huesca,3,3
+2020-21,2020-12-06,Osasuna,Real Betis,0,2
+2020-21,2020-12-06,Villarreal,Elche,0,0
+2020-21,2020-12-07,Eibar,Valencia,0,0
+2020-21,2020-12-11,Valladolid,Osasuna,3,2
+2020-21,2020-12-12,Getafe,Sevilla,0,1
+2020-21,2020-12-12,Huesca,Alavés,1,0
+2020-21,2020-12-12,Real Madrid,Atlético de Madrid,2,0
+2020-21,2020-12-12,Valencia,Athletic Club,2,2
+2020-21,2020-12-13,Barcelona,Levante,1,0
+2020-21,2020-12-13,Elche,Granada,0,1
+2020-21,2020-12-13,Real Betis,Villarreal,1,1
+2020-21,2020-12-13,Real Sociedad,Eibar,1,1
+2020-21,2020-12-14,Celta,Cádiz,4,0
+2020-21,2020-12-15,Real Madrid,Athletic Club,3,1
+2020-21,2020-12-16,Barcelona,Real Sociedad,2,1
+2020-21,2020-12-18,Athletic Club,Huesca,2,0
+2020-21,2020-12-19,Atlético de Madrid,Elche,3,1
+2020-21,2020-12-19,Barcelona,Valencia,2,2
+2020-21,2020-12-19,Levante,Real Sociedad,2,1
+2020-21,2020-12-19,Osasuna,Villarreal,1,3
+2020-21,2020-12-19,Sevilla,Valladolid,1,1
+2020-21,2020-12-20,Celta,Alavés,2,0
+2020-21,2020-12-20,Cádiz,Getafe,0,2
+2020-21,2020-12-20,Eibar,Real Madrid,1,3
+2020-21,2020-12-20,Granada,Real Betis,2,0
+2020-21,2020-12-22,Elche,Osasuna,2,2
+2020-21,2020-12-22,Huesca,Levante,1,1
+2020-21,2020-12-22,Real Sociedad,Atlético de Madrid,0,2
+2020-21,2020-12-22,Valencia,Sevilla,0,1
+2020-21,2020-12-22,Valladolid,Barcelona,0,3
+2020-21,2020-12-22,Villarreal,Athletic Club,1,1
+2020-21,2020-12-23,Alavés,Eibar,2,1
+2020-21,2020-12-23,Getafe,Celta,1,1
+2020-21,2020-12-23,Real Betis,Cádiz,1,0
+2020-21,2020-12-23,Real Madrid,Granada,2,0
+2020-21,2020-12-29,Barcelona,Eibar,1,1
+2020-21,2020-12-29,Cádiz,Valladolid,0,0
+2020-21,2020-12-29,Levante,Real Betis,4,3
+2020-21,2020-12-29,Sevilla,Villarreal,2,0
+2020-21,2020-12-30,Atlético de Madrid,Getafe,1,0
+2020-21,2020-12-30,Celta,Huesca,2,1
+2020-21,2020-12-30,Elche,Real Madrid,1,1
+2020-21,2020-12-30,Granada,Valencia,2,1
+2020-21,2020-12-31,Athletic Club,Real Sociedad,0,1
+2020-21,2020-12-31,Osasuna,Alavés,1,1
+2020-21,2021-01-02,Getafe,Valladolid,0,1
+2020-21,2021-01-02,Real Betis,Sevilla,1,1
+2020-21,2021-01-02,Real Madrid,Celta,2,0
+2020-21,2021-01-02,Villarreal,Levante,2,1
+2020-21,2021-01-03,Alavés,Atlético de Madrid,1,2
+2020-21,2021-01-03,Athletic Club,Elche,1,0
+2020-21,2021-01-03,Eibar,Granada,2,0
+2020-21,2021-01-03,Huesca,Barcelona,0,1
+2020-21,2021-01-03,Real Sociedad,Osasuna,1,1
+2020-21,2021-01-04,Valencia,Cádiz,1,1
+2020-21,2021-01-06,Athletic Club,Barcelona,2,3
+2020-21,2021-01-08,Celta,Villarreal,0,4
+2020-21,2021-01-09,Granada,Barcelona,0,4
+2020-21,2021-01-09,Osasuna,Real Madrid,0,0
+2020-21,2021-01-09,Sevilla,Real Sociedad,3,2
+2020-21,2021-01-10,Cádiz,Alavés,3,1
+2020-21,2021-01-10,Levante,Eibar,2,1
+2020-21,2021-01-10,Valladolid,Valencia,0,1
+2020-21,2021-01-11,Elche,Getafe,1,3
+2020-21,2021-01-11,Huesca,Real Betis,0,2
+2020-21,2021-01-12,Atlético de Madrid,Sevilla,2,0
+2020-21,2021-01-12,Granada,Osasuna,2,0
+2020-21,2021-01-19,Alavés,Sevilla,1,2
+2020-21,2021-01-19,Cádiz,Levante,2,2
+2020-21,2021-01-19,Valladolid,Elche,2,2
+2020-21,2021-01-20,Getafe,Huesca,1,0
+2020-21,2021-01-20,Real Betis,Celta,2,1
+2020-21,2021-01-20,Villarreal,Granada,2,2
+2020-21,2021-01-21,Eibar,Atlético de Madrid,1,2
+2020-21,2021-01-21,Valencia,Osasuna,1,1
+2020-21,2021-01-22,Levante,Valladolid,2,2
+2020-21,2021-01-23,Alavés,Real Madrid,1,4
+2020-21,2021-01-23,Huesca,Villarreal,0,0
+2020-21,2021-01-23,Real Sociedad,Real Betis,2,2
+2020-21,2021-01-23,Sevilla,Cádiz,3,0
+2020-21,2021-01-24,Atlético de Madrid,Valencia,3,1
+2020-21,2021-01-24,Celta,Eibar,1,1
+2020-21,2021-01-24,Elche,Barcelona,0,2
+2020-21,2021-01-24,Osasuna,Granada,3,1
+2020-21,2021-01-25,Athletic Club,Getafe,5,1
+2020-21,2021-01-29,Valladolid,Huesca,1,3
+2020-21,2021-01-30,Eibar,Sevilla,0,2
+2020-21,2021-01-30,Real Madrid,Levante,1,2
+2020-21,2021-01-30,Valencia,Elche,1,0
+2020-21,2021-01-30,Villarreal,Real Sociedad,1,1
+2020-21,2021-01-31,Barcelona,Athletic Club,2,1
+2020-21,2021-01-31,Cádiz,Atlético de Madrid,2,4
+2020-21,2021-01-31,Getafe,Alavés,0,0
+2020-21,2021-01-31,Granada,Celta,0,0
+2020-21,2021-02-01,Real Betis,Osasuna,1,0
+2020-21,2021-02-05,Alavés,Valladolid,1,0
+2020-21,2021-02-06,Elche,Villarreal,2,2
+2020-21,2021-02-06,Huesca,Real Madrid,1,2
+2020-21,2021-02-06,Levante,Granada,2,2
+2020-21,2021-02-06,Sevilla,Getafe,3,0
+2020-21,2021-02-07,Athletic Club,Valencia,1,1
+2020-21,2021-02-07,Osasuna,Eibar,2,1
+2020-21,2021-02-07,Real Betis,Barcelona,2,3
+2020-21,2021-02-07,Real Sociedad,Cádiz,4,1
+2020-21,2021-02-08,Atlético de Madrid,Celta,2,2
+2020-21,2021-02-09,Real Madrid,Getafe,2,0
+2020-21,2021-02-12,Celta,Elche,3,1
+2020-21,2021-02-13,Barcelona,Alavés,5,1
+2020-21,2021-02-13,Eibar,Valladolid,1,1
+2020-21,2021-02-13,Granada,Atlético de Madrid,1,2
+2020-21,2021-02-13,Sevilla,Huesca,1,0
+2020-21,2021-02-14,Getafe,Real Sociedad,0,1
+2020-21,2021-02-14,Levante,Osasuna,0,1
+2020-21,2021-02-14,Real Madrid,Valencia,2,0
+2020-21,2021-02-14,Villarreal,Real Betis,1,2
+2020-21,2021-02-15,Cádiz,Athletic Club,0,4
+2020-21,2021-02-17,Levante,Atlético de Madrid,1,1
+2020-21,2021-02-19,Real Betis,Getafe,1,0
+2020-21,2021-02-20,Atlético de Madrid,Levante,0,2
+2020-21,2021-02-20,Elche,Eibar,1,0
+2020-21,2021-02-20,Valencia,Celta,2,0
+2020-21,2021-02-20,Valladolid,Real Madrid,0,1
+2020-21,2021-02-21,Athletic Club,Villarreal,1,1
+2020-21,2021-02-21,Barcelona,Cádiz,1,1
+2020-21,2021-02-21,Huesca,Granada,3,2
+2020-21,2021-02-21,Real Sociedad,Alavés,4,0
+2020-21,2021-02-22,Osasuna,Sevilla,0,2
+2020-21,2021-02-24,Barcelona,Elche,3,0
+2020-21,2021-02-26,Levante,Athletic Club,1,1
+2020-21,2021-02-27,Alavés,Osasuna,0,1
+2020-21,2021-02-27,Eibar,Huesca,1,1
+2020-21,2021-02-27,Getafe,Valencia,3,0
+2020-21,2021-02-27,Sevilla,Barcelona,0,2
+2020-21,2021-02-28,Celta,Valladolid,1,1
+2020-21,2021-02-28,Cádiz,Real Betis,0,1
+2020-21,2021-02-28,Granada,Elche,2,1
+2020-21,2021-02-28,Villarreal,Atlético de Madrid,0,2
+2020-21,2021-03-01,Real Madrid,Real Sociedad,1,1
+2020-21,2021-03-05,Valencia,Villarreal,2,1
+2020-21,2021-03-06,Cádiz,Eibar,1,0
+2020-21,2021-03-06,Elche,Sevilla,2,1
+2020-21,2021-03-06,Osasuna,Barcelona,0,2
+2020-21,2021-03-06,Valladolid,Getafe,2,1
+2020-21,2021-03-07,Athletic Club,Granada,2,1
+2020-21,2021-03-07,Atlético de Madrid,Real Madrid,1,1
+2020-21,2021-03-07,Huesca,Celta,3,4
+2020-21,2021-03-07,Real Sociedad,Levante,1,0
+2020-21,2021-03-08,Real Betis,Alavés,3,2
+2020-21,2021-03-10,Atlético de Madrid,Athletic Club,2,1
+2020-21,2021-03-12,Levante,Valencia,1,0
+2020-21,2021-03-13,Alavés,Cádiz,1,1
+2020-21,2021-03-13,Getafe,Atlético de Madrid,0,0
+2020-21,2021-03-13,Osasuna,Valladolid,0,0
+2020-21,2021-03-13,Real Madrid,Elche,2,1
+2020-21,2021-03-14,Celta,Athletic Club,0,0
+2020-21,2021-03-14,Eibar,Villarreal,1,3
+2020-21,2021-03-14,Granada,Real Sociedad,1,0
+2020-21,2021-03-14,Sevilla,Real Betis,1,0
+2020-21,2021-03-15,Barcelona,Huesca,4,1
+2020-21,2021-03-17,Sevilla,Elche,2,0
+2020-21,2021-03-19,Real Betis,Levante,2,0
+2020-21,2021-03-20,Athletic Club,Eibar,1,1
+2020-21,2021-03-20,Celta,Real Madrid,1,3
+2020-21,2021-03-20,Huesca,Osasuna,0,0
+2020-21,2021-03-20,Valladolid,Sevilla,1,1
+2020-21,2021-03-21,Atlético de Madrid,Alavés,1,0
+2020-21,2021-03-21,Getafe,Elche,1,1
+2020-21,2021-03-21,Real Sociedad,Barcelona,1,6
+2020-21,2021-03-21,Valencia,Granada,2,1
+2020-21,2021-03-21,Villarreal,Cádiz,2,1
+2020-21,2021-04-02,Levante,Huesca,0,2
+2020-21,2021-04-03,Granada,Villarreal,0,3
+2020-21,2021-04-03,Osasuna,Getafe,0,0
+2020-21,2021-04-03,Real Madrid,Eibar,2,0
+2020-21,2021-04-04,Alavés,Celta,1,3
+2020-21,2021-04-04,Cádiz,Valencia,2,1
+2020-21,2021-04-04,Elche,Real Betis,1,1
+2020-21,2021-04-04,Sevilla,Atlético de Madrid,1,0
+2020-21,2021-04-05,Barcelona,Valladolid,1,0
+2020-21,2021-04-07,Real Sociedad,Athletic Club,1,1
+2020-21,2021-04-09,Huesca,Elche,3,1
+2020-21,2021-04-10,Athletic Club,Alavés,0,0
+2020-21,2021-04-10,Eibar,Levante,0,1
+2020-21,2021-04-10,Getafe,Cádiz,0,1
+2020-21,2021-04-10,Real Madrid,Barcelona,2,1
+2020-21,2021-04-11,Real Betis,Atlético de Madrid,1,1
+2020-21,2021-04-11,Valencia,Real Sociedad,2,2
+2020-21,2021-04-11,Valladolid,Granada,1,2
+2020-21,2021-04-11,Villarreal,Osasuna,1,2
+2020-21,2021-04-12,Celta,Sevilla,3,4
+2020-21,2021-04-18,Alavés,Huesca,1,0
+2020-21,2021-04-18,Atlético de Madrid,Eibar,5,0
+2020-21,2021-04-18,Cádiz,Celta,0,0
+2020-21,2021-04-18,Getafe,Real Madrid,0,0
+2020-21,2021-04-18,Levante,Villarreal,1,5
+2020-21,2021-04-18,Osasuna,Elche,2,0
+2020-21,2021-04-18,Real Betis,Valencia,2,2
+2020-21,2021-04-18,Real Sociedad,Sevilla,1,2
+2020-21,2021-04-21,Alavés,Villarreal,2,1
+2020-21,2021-04-21,Cádiz,Real Madrid,0,3
+2020-21,2021-04-21,Elche,Valladolid,1,1
+2020-21,2021-04-21,Levante,Sevilla,0,1
+2020-21,2021-04-21,Osasuna,Valencia,3,1
+2020-21,2021-04-21,Real Betis,Athletic Club,0,0
+2020-21,2021-04-22,Atlético de Madrid,Huesca,2,0
+2020-21,2021-04-22,Barcelona,Getafe,5,2
+2020-21,2021-04-22,Granada,Eibar,4,1
+2020-21,2021-04-22,Real Sociedad,Celta,2,1
+2020-21,2021-04-24,Elche,Levante,1,0
+2020-21,2021-04-24,Real Madrid,Real Betis,0,0
+2020-21,2021-04-24,Valencia,Alavés,1,1
+2020-21,2021-04-24,Valladolid,Cádiz,1,1
+2020-21,2021-04-25,Athletic Club,Atlético de Madrid,2,1
+2020-21,2021-04-25,Celta,Osasuna,2,1
+2020-21,2021-04-25,Huesca,Getafe,0,2
+2020-21,2021-04-25,Sevilla,Granada,2,1
+2020-21,2021-04-25,Villarreal,Barcelona,1,2
+2020-21,2021-04-26,Eibar,Real Sociedad,0,1
+2020-21,2021-04-28,Athletic Club,Valladolid,2,2
+2020-21,2021-04-29,Barcelona,Granada,1,2
+2020-21,2021-04-30,Celta,Levante,2,0
+2020-21,2021-05-01,Eibar,Alavés,3,0
+2020-21,2021-05-01,Elche,Atlético de Madrid,0,1
+2020-21,2021-05-01,Huesca,Real Sociedad,1,0
+2020-21,2021-05-01,Real Madrid,Osasuna,2,0
+2020-21,2021-05-02,Granada,Cádiz,0,1
+2020-21,2021-05-02,Valencia,Barcelona,2,3
+2020-21,2021-05-02,Valladolid,Real Betis,1,1
+2020-21,2021-05-02,Villarreal,Getafe,1,0
+2020-21,2021-05-03,Sevilla,Athletic Club,0,1
+2020-21,2021-05-07,Real Sociedad,Elche,2,0
+2020-21,2021-05-08,Alavés,Levante,2,2
+2020-21,2021-05-08,Athletic Club,Osasuna,2,2
+2020-21,2021-05-08,Barcelona,Atlético de Madrid,0,0
+2020-21,2021-05-08,Cádiz,Huesca,2,1
+2020-21,2021-05-09,Getafe,Eibar,0,1
+2020-21,2021-05-09,Real Madrid,Sevilla,2,2
+2020-21,2021-05-09,Valencia,Valladolid,3,0
+2020-21,2021-05-09,Villarreal,Celta,2,4
+2020-21,2021-05-10,Real Betis,Granada,2,1
+2020-21,2021-05-11,Elche,Alavés,0,2
+2020-21,2021-05-11,Levante,Barcelona,3,3
+2020-21,2021-05-11,Osasuna,Cádiz,3,2
+2020-21,2021-05-12,Atlético de Madrid,Real Sociedad,2,1
+2020-21,2021-05-12,Celta,Getafe,1,0
+2020-21,2021-05-12,Huesca,Athletic Club,1,0
+2020-21,2021-05-12,Sevilla,Valencia,1,0
+2020-21,2021-05-13,Eibar,Real Betis,1,1
+2020-21,2021-05-13,Granada,Real Madrid,1,4
+2020-21,2021-05-13,Valladolid,Villarreal,0,2
+2020-21,2021-05-16,Alavés,Granada,4,2
+2020-21,2021-05-16,Athletic Club,Real Madrid,0,1
+2020-21,2021-05-16,Atlético de Madrid,Osasuna,2,1
+2020-21,2021-05-16,Barcelona,Celta,1,2
+2020-21,2021-05-16,Cádiz,Elche,1,3
+2020-21,2021-05-16,Getafe,Levante,2,1
+2020-21,2021-05-16,Real Betis,Huesca,1,0
+2020-21,2021-05-16,Real Sociedad,Valladolid,4,1
+2020-21,2021-05-16,Valencia,Eibar,4,1
+2020-21,2021-05-16,Villarreal,Sevilla,4,0
+2020-21,2021-05-21,Levante,Cádiz,2,2
+2020-21,2021-05-22,Celta,Real Betis,2,3
+2020-21,2021-05-22,Eibar,Barcelona,0,1
+2020-21,2021-05-22,Elche,Athletic Club,2,0
+2020-21,2021-05-22,Huesca,Valencia,0,0
+2020-21,2021-05-22,Osasuna,Real Sociedad,0,1
+2020-21,2021-05-22,Real Madrid,Villarreal,2,1
+2020-21,2021-05-22,Valladolid,Atlético de Madrid,1,2
+2020-21,2021-05-23,Granada,Getafe,0,0
+2020-21,2021-05-23,Sevilla,Alavés,1,0
+2021-22,2021-08-13,Valencia,Getafe,1,0
+2021-22,2021-08-14,Alavés,Real Madrid,1,4
+2021-22,2021-08-14,Cádiz,Levante,1,1
+2021-22,2021-08-14,Mallorca,Real Betis,1,1
+2021-22,2021-08-14,Osasuna,Espanyol,0,0
+2021-22,2021-08-15,Barcelona,Real Sociedad,4,2
+2021-22,2021-08-15,Celta,Atlético de Madrid,1,2
+2021-22,2021-08-15,Sevilla,Rayo Vallecano,3,0
+2021-22,2021-08-16,Elche,Athletic Club,0,0
+2021-22,2021-08-16,Villarreal,Granada,0,0
+2021-22,2021-08-20,Real Betis,Cádiz,1,1
+2021-22,2021-08-21,Alavés,Mallorca,0,1
+2021-22,2021-08-21,Athletic Club,Barcelona,1,1
+2021-22,2021-08-21,Espanyol,Villarreal,0,0
+2021-22,2021-08-21,Granada,Valencia,1,1
+2021-22,2021-08-22,Atlético de Madrid,Elche,1,0
+2021-22,2021-08-22,Levante,Real Madrid,3,3
+2021-22,2021-08-22,Real Sociedad,Rayo Vallecano,1,0
+2021-22,2021-08-23,Getafe,Sevilla,0,1
+2021-22,2021-08-23,Osasuna,Celta,0,0
+2021-22,2021-08-27,Mallorca,Espanyol,1,0
+2021-22,2021-08-27,Valencia,Alavés,3,0
+2021-22,2021-08-28,Celta,Athletic Club,0,1
+2021-22,2021-08-28,Elche,Sevilla,1,1
+2021-22,2021-08-28,Real Betis,Real Madrid,0,1
+2021-22,2021-08-28,Real Sociedad,Levante,1,0
+2021-22,2021-08-29,Atlético de Madrid,Villarreal,2,2
+2021-22,2021-08-29,Barcelona,Getafe,2,1
+2021-22,2021-08-29,Cádiz,Osasuna,2,3
+2021-22,2021-08-29,Rayo Vallecano,Granada,4,0
+2021-22,2021-09-11,Athletic Club,Mallorca,2,0
+2021-22,2021-09-11,Levante,Rayo Vallecano,1,1
+2021-22,2021-09-12,Cádiz,Real Sociedad,0,2
+2021-22,2021-09-12,Espanyol,Atlético de Madrid,1,2
+2021-22,2021-09-12,Osasuna,Valencia,1,4
+2021-22,2021-09-12,Real Madrid,Celta,5,2
+2021-22,2021-09-13,Getafe,Elche,0,1
+2021-22,2021-09-13,Granada,Real Betis,1,2
+2021-22,2021-09-17,Celta,Cádiz,1,2
+2021-22,2021-09-18,Alavés,Osasuna,0,2
+2021-22,2021-09-18,Atlético de Madrid,Athletic Club,0,0
+2021-22,2021-09-18,Elche,Levante,1,1
+2021-22,2021-09-18,Rayo Vallecano,Getafe,3,0
+2021-22,2021-09-19,Mallorca,Villarreal,0,0
+2021-22,2021-09-19,Real Betis,Espanyol,2,2
+2021-22,2021-09-19,Real Sociedad,Sevilla,0,0
+2021-22,2021-09-19,Valencia,Real Madrid,1,2
+2021-22,2021-09-20,Barcelona,Granada,1,1
+2021-22,2021-09-21,Athletic Club,Rayo Vallecano,1,2
+2021-22,2021-09-21,Getafe,Atlético de Madrid,1,2
+2021-22,2021-09-21,Levante,Celta,0,2
+2021-22,2021-09-22,Espanyol,Alavés,1,0
+2021-22,2021-09-22,Real Madrid,Mallorca,6,1
+2021-22,2021-09-22,Sevilla,Valencia,3,1
+2021-22,2021-09-22,Villarreal,Elche,4,1
+2021-22,2021-09-23,Cádiz,Barcelona,0,0
+2021-22,2021-09-23,Granada,Real Sociedad,2,3
+2021-22,2021-09-23,Osasuna,Real Betis,1,3
+2021-22,2021-09-25,Alavés,Atlético de Madrid,1,0
+2021-22,2021-09-25,Real Madrid,Villarreal,0,0
+2021-22,2021-09-25,Sevilla,Espanyol,2,0
+2021-22,2021-09-25,Valencia,Athletic Club,1,1
+2021-22,2021-09-26,Barcelona,Levante,3,0
+2021-22,2021-09-26,Mallorca,Osasuna,2,3
+2021-22,2021-09-26,Rayo Vallecano,Cádiz,3,1
+2021-22,2021-09-26,Real Betis,Getafe,2,0
+2021-22,2021-09-26,Real Sociedad,Elche,1,0
+2021-22,2021-09-27,Celta,Granada,1,0
+2021-22,2021-10-01,Athletic Club,Alavés,1,0
+2021-22,2021-10-02,Atlético de Madrid,Barcelona,2,0
+2021-22,2021-10-02,Cádiz,Valencia,0,0
+2021-22,2021-10-02,Mallorca,Levante,1,0
+2021-22,2021-10-02,Osasuna,Rayo Vallecano,1,0
+2021-22,2021-10-03,Elche,Celta,1,0
+2021-22,2021-10-03,Espanyol,Real Madrid,2,1
+2021-22,2021-10-03,Getafe,Real Sociedad,1,1
+2021-22,2021-10-03,Granada,Sevilla,1,0
+2021-22,2021-10-03,Villarreal,Real Betis,2,0
+2021-22,2021-10-16,Levante,Getafe,0,0
+2021-22,2021-10-16,Real Sociedad,Mallorca,1,0
+2021-22,2021-10-17,Barcelona,Valencia,3,1
+2021-22,2021-10-17,Celta,Sevilla,0,1
+2021-22,2021-10-17,Rayo Vallecano,Elche,2,1
+2021-22,2021-10-17,Villarreal,Osasuna,1,2
+2021-22,2021-10-18,Alavés,Real Betis,0,1
+2021-22,2021-10-18,Espanyol,Cádiz,2,0
+2021-22,2021-10-22,Osasuna,Granada,1,1
+2021-22,2021-10-23,Athletic Club,Villarreal,2,1
+2021-22,2021-10-23,Cádiz,Alavés,0,2
+2021-22,2021-10-23,Elche,Espanyol,2,2
+2021-22,2021-10-23,Valencia,Mallorca,2,2
+2021-22,2021-10-24,Atlético de Madrid,Real Sociedad,2,2
+2021-22,2021-10-24,Barcelona,Real Madrid,1,2
+2021-22,2021-10-24,Real Betis,Rayo Vallecano,3,2
+2021-22,2021-10-24,Sevilla,Levante,5,3
+2021-22,2021-10-25,Getafe,Celta,0,3
+2021-22,2021-10-26,Alavés,Elche,1,0
+2021-22,2021-10-26,Espanyol,Athletic Club,1,1
+2021-22,2021-10-26,Villarreal,Cádiz,3,3
+2021-22,2021-10-27,Mallorca,Sevilla,1,1
+2021-22,2021-10-27,Rayo Vallecano,Barcelona,1,0
+2021-22,2021-10-27,Real Betis,Valencia,4,1
+2021-22,2021-10-27,Real Madrid,Osasuna,0,0
+2021-22,2021-10-28,Celta,Real Sociedad,0,2
+2021-22,2021-10-28,Granada,Getafe,1,1
+2021-22,2021-10-28,Levante,Atlético de Madrid,2,2
+2021-22,2021-10-30,Barcelona,Alavés,1,1
+2021-22,2021-10-30,Elche,Real Madrid,1,2
+2021-22,2021-10-30,Sevilla,Osasuna,2,0
+2021-22,2021-10-30,Valencia,Villarreal,2,0
+2021-22,2021-10-31,Atlético de Madrid,Real Betis,3,0
+2021-22,2021-10-31,Cádiz,Mallorca,1,1
+2021-22,2021-10-31,Getafe,Espanyol,2,1
+2021-22,2021-10-31,Real Sociedad,Athletic Club,1,1
+2021-22,2021-11-01,Levante,Granada,0,3
+2021-22,2021-11-01,Rayo Vallecano,Celta,0,0
+2021-22,2021-11-05,Athletic Club,Cádiz,0,1
+2021-22,2021-11-06,Alavés,Levante,2,1
+2021-22,2021-11-06,Celta,Barcelona,3,3
+2021-22,2021-11-06,Espanyol,Granada,2,0
+2021-22,2021-11-06,Real Madrid,Rayo Vallecano,2,1
+2021-22,2021-11-07,Mallorca,Elche,2,2
+2021-22,2021-11-07,Osasuna,Real Sociedad,0,2
+2021-22,2021-11-07,Real Betis,Sevilla,0,2
+2021-22,2021-11-07,Valencia,Atlético de Madrid,3,3
+2021-22,2021-11-07,Villarreal,Getafe,1,0
+2021-22,2021-11-19,Levante,Athletic Club,0,0
+2021-22,2021-11-20,Atlético de Madrid,Osasuna,1,0
+2021-22,2021-11-20,Barcelona,Espanyol,1,0
+2021-22,2021-11-20,Celta,Villarreal,1,1
+2021-22,2021-11-20,Sevilla,Alavés,2,2
+2021-22,2021-11-21,Elche,Real Betis,0,3
+2021-22,2021-11-21,Getafe,Cádiz,4,0
+2021-22,2021-11-21,Granada,Real Madrid,1,4
+2021-22,2021-11-21,Real Sociedad,Valencia,0,0
+2021-22,2021-11-22,Rayo Vallecano,Mallorca,3,1
+2021-22,2021-11-26,Athletic Club,Granada,2,2
+2021-22,2021-11-27,Alavés,Celta,1,2
+2021-22,2021-11-27,Mallorca,Getafe,0,0
+2021-22,2021-11-27,Valencia,Rayo Vallecano,1,1
+2021-22,2021-11-27,Villarreal,Barcelona,1,3
+2021-22,2021-11-28,Cádiz,Atlético de Madrid,1,4
+2021-22,2021-11-28,Espanyol,Real Sociedad,1,0
+2021-22,2021-11-28,Real Betis,Levante,3,1
+2021-22,2021-11-28,Real Madrid,Sevilla,2,1
+2021-22,2021-11-29,Osasuna,Elche,1,1
+2021-22,2021-12-01,Real Madrid,Athletic Club,1,0
+2021-22,2021-12-03,Granada,Alavés,2,1
+2021-22,2021-12-04,Atlético de Madrid,Mallorca,1,2
+2021-22,2021-12-04,Barcelona,Real Betis,0,1
+2021-22,2021-12-04,Real Sociedad,Real Madrid,0,2
+2021-22,2021-12-04,Sevilla,Villarreal,1,0
+2021-22,2021-12-05,Celta,Valencia,1,2
+2021-22,2021-12-05,Elche,Cádiz,3,1
+2021-22,2021-12-05,Levante,Osasuna,0,0
+2021-22,2021-12-05,Rayo Vallecano,Espanyol,1,0
+2021-22,2021-12-06,Getafe,Athletic Club,0,0
+2021-22,2021-12-10,Mallorca,Celta,0,0
+2021-22,2021-12-11,Alavés,Getafe,1,1
+2021-22,2021-12-11,Athletic Club,Sevilla,0,1
+2021-22,2021-12-11,Espanyol,Levante,4,3
+2021-22,2021-12-11,Valencia,Elche,2,1
+2021-22,2021-12-12,Osasuna,Barcelona,2,2
+2021-22,2021-12-12,Real Betis,Real Sociedad,4,0
+2021-22,2021-12-12,Real Madrid,Atlético de Madrid,2,0
+2021-22,2021-12-12,Villarreal,Rayo Vallecano,2,0
+2021-22,2021-12-13,Cádiz,Granada,1,1
+2021-22,2021-12-17,Celta,Espanyol,3,1
+2021-22,2021-12-18,Barcelona,Elche,3,2
+2021-22,2021-12-18,Rayo Vallecano,Alavés,2,0
+2021-22,2021-12-18,Real Sociedad,Villarreal,1,3
+2021-22,2021-12-18,Sevilla,Atlético de Madrid,2,1
+2021-22,2021-12-19,Athletic Club,Real Betis,3,2
+2021-22,2021-12-19,Getafe,Osasuna,1,0
+2021-22,2021-12-19,Granada,Mallorca,4,1
+2021-22,2021-12-19,Real Madrid,Cádiz,0,0
+2021-22,2021-12-20,Levante,Valencia,3,4
+2021-22,2021-12-21,Sevilla,Barcelona,1,1
+2021-22,2021-12-21,Villarreal,Alavés,5,2
+2021-22,2021-12-22,Athletic Club,Real Madrid,1,2
+2021-22,2021-12-22,Granada,Atlético de Madrid,2,1
+2021-22,2021-12-31,Valencia,Espanyol,1,2
+2021-22,2022-01-02,Alavés,Real Sociedad,1,1
+2021-22,2022-01-02,Atlético de Madrid,Rayo Vallecano,2,0
+2021-22,2022-01-02,Elche,Granada,0,0
+2021-22,2022-01-02,Getafe,Real Madrid,1,0
+2021-22,2022-01-02,Mallorca,Barcelona,0,1
+2021-22,2022-01-02,Real Betis,Celta,0,2
+2021-22,2022-01-03,Cádiz,Sevilla,0,1
+2021-22,2022-01-03,Osasuna,Athletic Club,1,3
+2021-22,2022-01-03,Villarreal,Levante,5,0
+2021-22,2022-01-08,Granada,Barcelona,1,1
+2021-22,2022-01-08,Levante,Mallorca,2,0
+2021-22,2022-01-08,Real Madrid,Valencia,4,1
+2021-22,2022-01-08,Real Sociedad,Celta,1,0
+2021-22,2022-01-09,Alavés,Athletic Club,0,0
+2021-22,2022-01-09,Osasuna,Cádiz,2,0
+2021-22,2022-01-09,Rayo Vallecano,Real Betis,1,1
+2021-22,2022-01-09,Sevilla,Getafe,1,0
+2021-22,2022-01-09,Villarreal,Atlético de Madrid,2,2
+2021-22,2022-01-10,Espanyol,Elche,1,2
+2021-22,2022-01-16,Elche,Villarreal,1,0
+2021-22,2022-01-18,Cádiz,Espanyol,2,2
+2021-22,2022-01-18,Real Betis,Alavés,4,0
+2021-22,2022-01-19,Celta,Osasuna,2,0
+2021-22,2022-01-19,Valencia,Sevilla,1,1
+2021-22,2022-01-20,Getafe,Granada,4,2
+2021-22,2022-01-21,Espanyol,Real Betis,1,4
+2021-22,2022-01-22,Atlético de Madrid,Valencia,3,2
+2021-22,2022-01-22,Levante,Cádiz,0,2
+2021-22,2022-01-22,Sevilla,Celta,2,2
+2021-22,2022-01-22,Villarreal,Mallorca,3,0
+2021-22,2022-01-23,Alavés,Barcelona,0,1
+2021-22,2022-01-23,Granada,Osasuna,0,2
+2021-22,2022-01-23,Rayo Vallecano,Athletic Club,0,1
+2021-22,2022-01-23,Real Madrid,Elche,2,2
+2021-22,2022-01-23,Real Sociedad,Getafe,0,0
+2021-22,2022-02-04,Getafe,Levante,3,0
+2021-22,2022-02-05,Celta,Rayo Vallecano,2,0
+2021-22,2022-02-05,Elche,Alavés,3,1
+2021-22,2022-02-05,Mallorca,Cádiz,2,1
+2021-22,2022-02-05,Osasuna,Sevilla,0,0
+2021-22,2022-02-06,Barcelona,Atlético de Madrid,4,2
+2021-22,2022-02-06,Real Betis,Villarreal,0,2
+2021-22,2022-02-06,Real Madrid,Granada,1,0
+2021-22,2022-02-06,Valencia,Real Sociedad,0,0
+2021-22,2022-02-07,Athletic Club,Espanyol,2,1
+2021-22,2022-02-11,Sevilla,Elche,2,0
+2021-22,2022-02-12,Atlético de Madrid,Getafe,4,3
+2021-22,2022-02-12,Cádiz,Celta,0,0
+2021-22,2022-02-12,Rayo Vallecano,Osasuna,0,3
+2021-22,2022-02-12,Villarreal,Real Madrid,0,0
+2021-22,2022-02-13,Alavés,Valencia,2,1
+2021-22,2022-02-13,Espanyol,Barcelona,2,2
+2021-22,2022-02-13,Levante,Real Betis,2,4
+2021-22,2022-02-13,Real Sociedad,Granada,2,0
+2021-22,2022-02-14,Mallorca,Athletic Club,3,2
+2021-22,2022-02-16,Atlético de Madrid,Levante,0,1
+2021-22,2022-02-18,Elche,Rayo Vallecano,2,1
+2021-22,2022-02-19,Cádiz,Getafe,1,1
+2021-22,2022-02-19,Granada,Villarreal,1,4
+2021-22,2022-02-19,Osasuna,Atlético de Madrid,0,3
+2021-22,2022-02-19,Real Madrid,Alavés,3,0
+2021-22,2022-02-20,Athletic Club,Real Sociedad,4,0
+2021-22,2022-02-20,Espanyol,Sevilla,1,1
+2021-22,2022-02-20,Real Betis,Mallorca,2,1
+2021-22,2022-02-20,Valencia,Barcelona,1,4
+2021-22,2022-02-21,Celta,Levante,1,1
+2021-22,2022-02-25,Levante,Elche,3,0
+2021-22,2022-02-26,Atlético de Madrid,Celta,2,0
+2021-22,2022-02-26,Getafe,Alavés,2,2
+2021-22,2022-02-26,Mallorca,Valencia,0,1
+2021-22,2022-02-26,Rayo Vallecano,Real Madrid,0,1
+2021-22,2022-02-27,Barcelona,Athletic Club,4,0
+2021-22,2022-02-27,Real Sociedad,Osasuna,1,0
+2021-22,2022-02-27,Sevilla,Real Betis,2,1
+2021-22,2022-02-27,Villarreal,Espanyol,5,1
+2021-22,2022-02-28,Granada,Cádiz,0,0
+2021-22,2022-03-02,Mallorca,Real Sociedad,0,2
+2021-22,2022-03-04,Alavés,Sevilla,0,0
+2021-22,2022-03-05,Espanyol,Getafe,2,0
+2021-22,2022-03-05,Osasuna,Villarreal,1,0
+2021-22,2022-03-05,Real Madrid,Real Sociedad,4,1
+2021-22,2022-03-05,Valencia,Granada,3,1
+2021-22,2022-03-06,Celta,Mallorca,4,3
+2021-22,2022-03-06,Cádiz,Rayo Vallecano,2,0
+2021-22,2022-03-06,Elche,Barcelona,1,2
+2021-22,2022-03-06,Real Betis,Atlético de Madrid,1,3
+2021-22,2022-03-07,Athletic Club,Levante,3,1
+2021-22,2022-03-11,Atlético de Madrid,Cádiz,2,1
+2021-22,2022-03-12,Getafe,Valencia,0,0
+2021-22,2022-03-12,Granada,Elche,0,1
+2021-22,2022-03-12,Levante,Espanyol,1,1
+2021-22,2022-03-12,Villarreal,Celta,1,0
+2021-22,2022-03-13,Barcelona,Osasuna,4,0
+2021-22,2022-03-13,Rayo Vallecano,Sevilla,1,1
+2021-22,2022-03-13,Real Betis,Athletic Club,1,0
+2021-22,2022-03-13,Real Sociedad,Alavés,1,0
+2021-22,2022-03-14,Mallorca,Real Madrid,0,3
+2021-22,2022-03-18,Athletic Club,Getafe,1,1
+2021-22,2022-03-19,Alavés,Granada,2,3
+2021-22,2022-03-19,Elche,Valencia,0,1
+2021-22,2022-03-19,Osasuna,Levante,3,1
+2021-22,2022-03-19,Rayo Vallecano,Atlético de Madrid,0,1
+2021-22,2022-03-20,Celta,Real Betis,0,0
+2021-22,2022-03-20,Cádiz,Villarreal,1,0
+2021-22,2022-03-20,Espanyol,Mallorca,1,0
+2021-22,2022-03-20,Real Madrid,Barcelona,0,4
+2021-22,2022-03-20,Sevilla,Real Sociedad,0,0
+2021-22,2022-04-02,Atlético de Madrid,Alavés,4,1
+2021-22,2022-04-02,Celta,Real Madrid,1,2
+2021-22,2022-04-02,Getafe,Mallorca,1,0
+2021-22,2022-04-02,Levante,Villarreal,2,0
+2021-22,2022-04-03,Athletic Club,Elche,2,1
+2021-22,2022-04-03,Barcelona,Sevilla,1,0
+2021-22,2022-04-03,Granada,Rayo Vallecano,2,2
+2021-22,2022-04-03,Real Betis,Osasuna,4,1
+2021-22,2022-04-03,Valencia,Cádiz,0,0
+2021-22,2022-04-04,Real Sociedad,Espanyol,1,0
+2021-22,2022-04-08,Sevilla,Granada,4,2
+2021-22,2022-04-09,Cádiz,Real Betis,1,2
+2021-22,2022-04-09,Mallorca,Atlético de Madrid,1,0
+2021-22,2022-04-09,Real Madrid,Getafe,2,0
+2021-22,2022-04-09,Villarreal,Athletic Club,1,1
+2021-22,2022-04-10,Elche,Real Sociedad,1,2
+2021-22,2022-04-10,Espanyol,Celta,1,0
+2021-22,2022-04-10,Levante,Barcelona,2,3
+2021-22,2022-04-10,Osasuna,Alavés,1,0
+2021-22,2022-04-11,Rayo Vallecano,Valencia,1,1
+2021-22,2022-04-15,Real Sociedad,Real Betis,0,0
+2021-22,2022-04-16,Alavés,Rayo Vallecano,1,0
+2021-22,2022-04-16,Elche,Mallorca,3,0
+2021-22,2022-04-16,Getafe,Villarreal,1,2
+2021-22,2022-04-16,Valencia,Osasuna,1,2
+2021-22,2022-04-17,Athletic Club,Celta,0,2
+2021-22,2022-04-17,Atlético de Madrid,Espanyol,2,1
+2021-22,2022-04-17,Granada,Levante,1,4
+2021-22,2022-04-17,Sevilla,Real Madrid,2,3
+2021-22,2022-04-18,Barcelona,Cádiz,0,1
+2021-22,2022-04-19,Mallorca,Alavés,2,1
+2021-22,2022-04-19,Real Betis,Elche,0,1
+2021-22,2022-04-19,Villarreal,Valencia,2,0
+2021-22,2022-04-20,Atlético de Madrid,Granada,0,0
+2021-22,2022-04-20,Celta,Getafe,0,2
+2021-22,2022-04-20,Osasuna,Real Madrid,1,3
+2021-22,2022-04-21,Cádiz,Athletic Club,2,3
+2021-22,2022-04-21,Espanyol,Rayo Vallecano,0,1
+2021-22,2022-04-21,Levante,Sevilla,2,3
+2021-22,2022-04-21,Real Sociedad,Barcelona,0,1
+2021-22,2022-04-24,Barcelona,Rayo Vallecano,0,1
+2021-22,2022-04-29,Sevilla,Cádiz,1,1
+2021-22,2022-04-30,Alavés,Villarreal,2,1
+2021-22,2022-04-30,Athletic Club,Atlético de Madrid,2,0
+2021-22,2022-04-30,Real Madrid,Espanyol,4,0
+2021-22,2022-04-30,Valencia,Levante,1,1
+2021-22,2022-05-01,Barcelona,Mallorca,2,1
+2021-22,2022-05-01,Elche,Osasuna,1,1
+2021-22,2022-05-01,Granada,Celta,1,1
+2021-22,2022-05-01,Rayo Vallecano,Real Sociedad,1,1
+2021-22,2022-05-02,Getafe,Real Betis,0,0
+2021-22,2022-05-06,Levante,Real Sociedad,2,1
+2021-22,2022-05-07,Athletic Club,Valencia,0,0
+2021-22,2022-05-07,Celta,Alavés,4,0
+2021-22,2022-05-07,Cádiz,Elche,3,0
+2021-22,2022-05-07,Mallorca,Granada,2,6
+2021-22,2022-05-07,Real Betis,Barcelona,1,2
+2021-22,2022-05-08,Atlético de Madrid,Real Madrid,1,0
+2021-22,2022-05-08,Espanyol,Osasuna,1,1
+2021-22,2022-05-08,Getafe,Rayo Vallecano,0,0
+2021-22,2022-05-08,Villarreal,Sevilla,1,1
+2021-22,2022-05-10,Barcelona,Celta,3,1
+2021-22,2022-05-10,Granada,Athletic Club,1,0
+2021-22,2022-05-10,Valencia,Real Betis,0,3
+2021-22,2022-05-11,Alavés,Espanyol,2,1
+2021-22,2022-05-11,Elche,Atlético de Madrid,0,2
+2021-22,2022-05-11,Osasuna,Getafe,1,1
+2021-22,2022-05-11,Sevilla,Mallorca,0,0
+2021-22,2022-05-12,Rayo Vallecano,Villarreal,1,5
+2021-22,2022-05-12,Real Madrid,Levante,6,0
+2021-22,2022-05-12,Real Sociedad,Cádiz,3,0
+2021-22,2022-05-14,Espanyol,Valencia,1,1
+2021-22,2022-05-15,Athletic Club,Osasuna,2,0
+2021-22,2022-05-15,Atlético de Madrid,Sevilla,1,1
+2021-22,2022-05-15,Celta,Elche,1,0
+2021-22,2022-05-15,Cádiz,Real Madrid,1,1
+2021-22,2022-05-15,Getafe,Barcelona,0,0
+2021-22,2022-05-15,Levante,Alavés,3,1
+2021-22,2022-05-15,Mallorca,Rayo Vallecano,2,1
+2021-22,2022-05-15,Real Betis,Granada,2,0
+2021-22,2022-05-15,Villarreal,Real Sociedad,1,2
+2021-22,2022-05-20,Rayo Vallecano,Levante,2,4
+2021-22,2022-05-20,Real Madrid,Real Betis,0,0
+2021-22,2022-05-21,Valencia,Celta,2,0
+2021-22,2022-05-22,Alavés,Cádiz,0,1
+2021-22,2022-05-22,Barcelona,Villarreal,0,2
+2021-22,2022-05-22,Elche,Getafe,3,1
+2021-22,2022-05-22,Granada,Espanyol,0,0
+2021-22,2022-05-22,Osasuna,Mallorca,0,2
+2021-22,2022-05-22,Real Sociedad,Atlético de Madrid,1,2
+2021-22,2022-05-22,Sevilla,Athletic Club,1,0
+2022-23,2022-08-12,Osasuna,Sevilla,2,1
+2022-23,2022-08-13,Barcelona,Rayo Vallecano,0,0
+2022-23,2022-08-13,Celta,Espanyol,2,2
+2022-23,2022-08-13,Valladolid,Villarreal,0,3
+2022-23,2022-08-14,Almería,Real Madrid,1,2
+2022-23,2022-08-14,Cádiz,Real Sociedad,0,1
+2022-23,2022-08-14,Valencia,Girona,1,0
+2022-23,2022-08-15,Athletic Club,Mallorca,0,0
+2022-23,2022-08-15,Getafe,Atlético de Madrid,0,3
+2022-23,2022-08-15,Real Betis,Elche,3,0
+2022-23,2022-08-19,Espanyol,Rayo Vallecano,0,2
+2022-23,2022-08-19,Sevilla,Valladolid,1,1
+2022-23,2022-08-20,Celta,Real Madrid,1,4
+2022-23,2022-08-20,Mallorca,Real Betis,1,2
+2022-23,2022-08-20,Osasuna,Cádiz,2,0
+2022-23,2022-08-21,Athletic Club,Valencia,1,0
+2022-23,2022-08-21,Atlético de Madrid,Villarreal,0,2
+2022-23,2022-08-21,Real Sociedad,Barcelona,1,4
+2022-23,2022-08-22,Elche,Almería,1,1
+2022-23,2022-08-22,Girona,Getafe,3,1
+2022-23,2022-08-26,Girona,Celta,0,1
+2022-23,2022-08-26,Real Betis,Osasuna,1,0
+2022-23,2022-08-27,Almería,Sevilla,2,1
+2022-23,2022-08-27,Elche,Real Sociedad,0,1
+2022-23,2022-08-27,Rayo Vallecano,Mallorca,0,2
+2022-23,2022-08-28,Barcelona,Valladolid,4,0
+2022-23,2022-08-28,Espanyol,Real Madrid,1,3
+2022-23,2022-08-28,Getafe,Villarreal,0,0
+2022-23,2022-08-29,Cádiz,Athletic Club,0,4
+2022-23,2022-08-29,Valencia,Atlético de Madrid,0,1
+2022-23,2022-09-02,Celta,Cádiz,3,0
+2022-23,2022-09-03,Mallorca,Girona,1,1
+2022-23,2022-09-03,Real Madrid,Real Betis,2,1
+2022-23,2022-09-03,Real Sociedad,Atlético de Madrid,1,1
+2022-23,2022-09-03,Sevilla,Barcelona,0,3
+2022-23,2022-09-04,Athletic Club,Espanyol,0,1
+2022-23,2022-09-04,Osasuna,Rayo Vallecano,2,1
+2022-23,2022-09-04,Valencia,Getafe,5,1
+2022-23,2022-09-04,Villarreal,Elche,4,0
+2022-23,2022-09-05,Valladolid,Almería,1,0
+2022-23,2022-09-09,Girona,Valladolid,2,1
+2022-23,2022-09-10,Atlético de Madrid,Celta,4,1
+2022-23,2022-09-10,Cádiz,Barcelona,0,4
+2022-23,2022-09-10,Espanyol,Sevilla,2,3
+2022-23,2022-09-10,Rayo Vallecano,Valencia,2,1
+2022-23,2022-09-11,Elche,Athletic Club,1,4
+2022-23,2022-09-11,Getafe,Real Sociedad,2,1
+2022-23,2022-09-11,Real Betis,Villarreal,1,0
+2022-23,2022-09-11,Real Madrid,Mallorca,4,1
+2022-23,2022-09-12,Almería,Osasuna,0,1
+2022-23,2022-09-16,Valladolid,Cádiz,0,1
+2022-23,2022-09-17,Athletic Club,Rayo Vallecano,3,2
+2022-23,2022-09-17,Barcelona,Elche,3,0
+2022-23,2022-09-17,Mallorca,Almería,1,0
+2022-23,2022-09-17,Valencia,Celta,3,0
+2022-23,2022-09-18,Atlético de Madrid,Real Madrid,1,2
+2022-23,2022-09-18,Osasuna,Getafe,0,2
+2022-23,2022-09-18,Real Betis,Girona,2,1
+2022-23,2022-09-18,Real Sociedad,Espanyol,2,1
+2022-23,2022-09-18,Villarreal,Sevilla,1,1
+2022-23,2022-09-30,Athletic Club,Almería,4,0
+2022-23,2022-10-01,Cádiz,Villarreal,0,0
+2022-23,2022-10-01,Getafe,Valladolid,2,3
+2022-23,2022-10-01,Mallorca,Barcelona,0,1
+2022-23,2022-10-01,Sevilla,Atlético de Madrid,0,2
+2022-23,2022-10-02,Celta,Real Betis,1,0
+2022-23,2022-10-02,Espanyol,Valencia,2,2
+2022-23,2022-10-02,Girona,Real Sociedad,3,5
+2022-23,2022-10-02,Real Madrid,Osasuna,1,1
+2022-23,2022-10-03,Rayo Vallecano,Elche,2,1
+2022-23,2022-10-07,Osasuna,Valencia,1,2
+2022-23,2022-10-08,Almería,Rayo Vallecano,3,1
+2022-23,2022-10-08,Atlético de Madrid,Girona,2,1
+2022-23,2022-10-08,Getafe,Real Madrid,0,1
+2022-23,2022-10-08,Sevilla,Athletic Club,1,1
+2022-23,2022-10-09,Barcelona,Celta,1,0
+2022-23,2022-10-09,Cádiz,Espanyol,2,2
+2022-23,2022-10-09,Real Sociedad,Villarreal,1,0
+2022-23,2022-10-09,Valladolid,Real Betis,0,0
+2022-23,2022-10-10,Elche,Mallorca,1,1
+2022-23,2022-10-14,Rayo Vallecano,Getafe,0,0
+2022-23,2022-10-15,Athletic Club,Atlético de Madrid,0,1
+2022-23,2022-10-15,Girona,Cádiz,1,1
+2022-23,2022-10-15,Mallorca,Sevilla,0,1
+2022-23,2022-10-15,Valencia,Elche,2,2
+2022-23,2022-10-16,Celta,Real Sociedad,1,2
+2022-23,2022-10-16,Espanyol,Valladolid,1,0
+2022-23,2022-10-16,Real Betis,Almería,3,1
+2022-23,2022-10-16,Real Madrid,Barcelona,3,1
+2022-23,2022-10-17,Villarreal,Osasuna,2,0
+2022-23,2022-10-18,Atlético de Madrid,Rayo Vallecano,1,1
+2022-23,2022-10-18,Getafe,Athletic Club,2,2
+2022-23,2022-10-18,Sevilla,Valencia,1,1
+2022-23,2022-10-19,Cádiz,Real Betis,0,0
+2022-23,2022-10-19,Elche,Real Madrid,0,3
+2022-23,2022-10-19,Real Sociedad,Mallorca,1,0
+2022-23,2022-10-19,Valladolid,Celta,4,1
+2022-23,2022-10-20,Almería,Girona,3,2
+2022-23,2022-10-20,Barcelona,Villarreal,3,0
+2022-23,2022-10-20,Osasuna,Espanyol,1,0
+2022-23,2022-10-22,Rayo Vallecano,Cádiz,5,1
+2022-23,2022-10-22,Real Madrid,Sevilla,3,1
+2022-23,2022-10-22,Valencia,Mallorca,1,2
+2022-23,2022-10-22,Valladolid,Real Sociedad,1,0
+2022-23,2022-10-23,Barcelona,Athletic Club,4,0
+2022-23,2022-10-23,Espanyol,Elche,2,2
+2022-23,2022-10-23,Girona,Osasuna,1,1
+2022-23,2022-10-23,Real Betis,Atlético de Madrid,1,2
+2022-23,2022-10-23,Villarreal,Almería,2,1
+2022-23,2022-10-24,Celta,Getafe,1,1
+2022-23,2022-10-28,Mallorca,Espanyol,1,1
+2022-23,2022-10-29,Almería,Celta,3,1
+2022-23,2022-10-29,Cádiz,Atlético de Madrid,3,2
+2022-23,2022-10-29,Sevilla,Rayo Vallecano,0,1
+2022-23,2022-10-29,Valencia,Barcelona,0,1
+2022-23,2022-10-30,Athletic Club,Villarreal,1,0
+2022-23,2022-10-30,Osasuna,Valladolid,2,0
+2022-23,2022-10-30,Real Madrid,Girona,1,1
+2022-23,2022-10-30,Real Sociedad,Real Betis,0,2
+2022-23,2022-10-31,Elche,Getafe,0,1
+2022-23,2022-11-04,Girona,Athletic Club,2,1
+2022-23,2022-11-05,Barcelona,Almería,2,0
+2022-23,2022-11-05,Celta,Osasuna,1,2
+2022-23,2022-11-05,Getafe,Cádiz,0,0
+2022-23,2022-11-05,Valladolid,Elche,2,1
+2022-23,2022-11-06,Atlético de Madrid,Espanyol,1,1
+2022-23,2022-11-06,Real Betis,Sevilla,1,1
+2022-23,2022-11-06,Real Sociedad,Valencia,1,1
+2022-23,2022-11-06,Villarreal,Mallorca,0,2
+2022-23,2022-11-07,Rayo Vallecano,Real Madrid,3,2
+2022-23,2022-11-08,Athletic Club,Valladolid,3,0
+2022-23,2022-11-08,Elche,Girona,1,2
+2022-23,2022-11-08,Osasuna,Barcelona,1,2
+2022-23,2022-11-09,Almería,Getafe,1,0
+2022-23,2022-11-09,Espanyol,Villarreal,0,1
+2022-23,2022-11-09,Mallorca,Atlético de Madrid,1,0
+2022-23,2022-11-09,Sevilla,Real Sociedad,1,2
+2022-23,2022-11-10,Rayo Vallecano,Celta,0,0
+2022-23,2022-11-10,Real Madrid,Cádiz,2,1
+2022-23,2022-11-10,Valencia,Real Betis,3,0
+2022-23,2022-12-29,Atlético de Madrid,Elche,2,0
+2022-23,2022-12-29,Girona,Rayo Vallecano,2,2
+2022-23,2022-12-29,Real Betis,Athletic Club,0,0
+2022-23,2022-12-30,Celta,Sevilla,1,1
+2022-23,2022-12-30,Cádiz,Almería,1,1
+2022-23,2022-12-30,Getafe,Mallorca,2,0
+2022-23,2022-12-30,Valladolid,Real Madrid,0,2
+2022-23,2022-12-31,Barcelona,Espanyol,1,1
+2022-23,2022-12-31,Real Sociedad,Osasuna,2,0
+2022-23,2022-12-31,Villarreal,Valencia,2,1
+2022-23,2023-01-06,Elche,Celta,0,1
+2022-23,2023-01-06,Valencia,Cádiz,0,1
+2022-23,2023-01-07,Espanyol,Girona,2,2
+2022-23,2023-01-07,Mallorca,Valladolid,1,0
+2022-23,2023-01-07,Villarreal,Real Madrid,2,1
+2022-23,2023-01-08,Almería,Real Sociedad,0,2
+2022-23,2023-01-08,Atlético de Madrid,Barcelona,0,1
+2022-23,2023-01-08,Rayo Vallecano,Real Betis,1,2
+2022-23,2023-01-08,Sevilla,Getafe,2,1
+2022-23,2023-01-09,Athletic Club,Osasuna,0,0
+2022-23,2023-01-13,Celta,Villarreal,1,1
+2022-23,2023-01-14,Girona,Sevilla,2,1
+2022-23,2023-01-14,Osasuna,Mallorca,1,0
+2022-23,2023-01-14,Real Sociedad,Athletic Club,3,1
+2022-23,2023-01-14,Valladolid,Rayo Vallecano,0,1
+2022-23,2023-01-15,Almería,Atlético de Madrid,1,1
+2022-23,2023-01-15,Getafe,Espanyol,1,2
+2022-23,2023-01-16,Cádiz,Elche,1,1
+2022-23,2023-01-20,Mallorca,Celta,1,0
+2022-23,2023-01-21,Atlético de Madrid,Valladolid,3,0
+2022-23,2023-01-21,Espanyol,Real Betis,1,0
+2022-23,2023-01-21,Rayo Vallecano,Real Sociedad,0,2
+2022-23,2023-01-21,Sevilla,Cádiz,1,0
+2022-23,2023-01-22,Athletic Club,Real Madrid,0,2
+2022-23,2023-01-22,Barcelona,Getafe,1,0
+2022-23,2023-01-22,Elche,Osasuna,1,1
+2022-23,2023-01-22,Villarreal,Girona,1,0
+2022-23,2023-01-23,Valencia,Almería,2,2
+2022-23,2023-01-27,Almería,Espanyol,3,1
+2022-23,2023-01-28,Cádiz,Mallorca,2,0
+2022-23,2023-01-28,Getafe,Real Betis,0,1
+2022-23,2023-01-28,Girona,Barcelona,0,1
+2022-23,2023-01-28,Sevilla,Elche,3,0
+2022-23,2023-01-29,Celta,Athletic Club,1,0
+2022-23,2023-01-29,Osasuna,Atlético de Madrid,0,1
+2022-23,2023-01-29,Real Madrid,Real Sociedad,0,0
+2022-23,2023-01-29,Valladolid,Valencia,1,0
+2022-23,2023-01-30,Villarreal,Rayo Vallecano,0,1
+2022-23,2023-02-01,Real Betis,Barcelona,1,2
+2022-23,2023-02-02,Real Madrid,Valencia,2,0
+2022-23,2023-02-03,Athletic Club,Cádiz,4,1
+2022-23,2023-02-04,Atlético de Madrid,Getafe,1,1
+2022-23,2023-02-04,Elche,Villarreal,3,1
+2022-23,2023-02-04,Espanyol,Osasuna,1,1
+2022-23,2023-02-04,Real Betis,Celta,3,4
+2022-23,2023-02-05,Barcelona,Sevilla,3,0
+2022-23,2023-02-05,Girona,Valencia,1,0
+2022-23,2023-02-05,Mallorca,Real Madrid,1,0
+2022-23,2023-02-05,Real Sociedad,Valladolid,0,1
+2022-23,2023-02-06,Rayo Vallecano,Almería,2,0
+2022-23,2023-02-10,Cádiz,Girona,2,0
+2022-23,2023-02-11,Almería,Real Betis,2,3
+2022-23,2023-02-11,Sevilla,Mallorca,2,0
+2022-23,2023-02-11,Valencia,Athletic Club,1,2
+2022-23,2023-02-12,Celta,Atlético de Madrid,0,1
+2022-23,2023-02-12,Getafe,Rayo Vallecano,1,1
+2022-23,2023-02-12,Valladolid,Osasuna,0,0
+2022-23,2023-02-12,Villarreal,Barcelona,0,1
+2022-23,2023-02-13,Espanyol,Real Sociedad,2,3
+2022-23,2023-02-15,Real Madrid,Elche,4,0
+2022-23,2023-02-17,Girona,Almería,6,2
+2022-23,2023-02-18,Mallorca,Villarreal,4,2
+2022-23,2023-02-18,Osasuna,Real Madrid,0,2
+2022-23,2023-02-18,Real Betis,Valladolid,2,1
+2022-23,2023-02-18,Real Sociedad,Celta,1,1
+2022-23,2023-02-19,Atlético de Madrid,Athletic Club,1,0
+2022-23,2023-02-19,Barcelona,Cádiz,2,0
+2022-23,2023-02-19,Elche,Espanyol,0,1
+2022-23,2023-02-19,Rayo Vallecano,Sevilla,1,1
+2022-23,2023-02-20,Getafe,Valencia,1,0
+2022-23,2023-02-24,Elche,Real Betis,2,3
+2022-23,2023-02-25,Cádiz,Rayo Vallecano,1,0
+2022-23,2023-02-25,Espanyol,Mallorca,2,1
+2022-23,2023-02-25,Real Madrid,Atlético de Madrid,1,1
+2022-23,2023-02-25,Valencia,Real Sociedad,1,0
+2022-23,2023-02-26,Almería,Barcelona,1,0
+2022-23,2023-02-26,Athletic Club,Girona,2,3
+2022-23,2023-02-26,Celta,Valladolid,3,0
+2022-23,2023-02-26,Sevilla,Osasuna,2,3
+2022-23,2023-02-27,Villarreal,Getafe,2,1
+2022-23,2023-03-03,Real Sociedad,Cádiz,0,0
+2022-23,2023-03-04,Almería,Villarreal,0,2
+2022-23,2023-03-04,Atlético de Madrid,Sevilla,6,1
+2022-23,2023-03-04,Getafe,Girona,3,2
+2022-23,2023-03-04,Mallorca,Elche,0,1
+2022-23,2023-03-05,Barcelona,Valencia,1,0
+2022-23,2023-03-05,Rayo Vallecano,Athletic Club,0,0
+2022-23,2023-03-05,Real Betis,Real Madrid,0,0
+2022-23,2023-03-05,Valladolid,Espanyol,2,1
+2022-23,2023-03-06,Osasuna,Celta,0,0
+2022-23,2023-03-10,Cádiz,Getafe,2,2
+2022-23,2023-03-11,Celta,Rayo Vallecano,3,0
+2022-23,2023-03-11,Elche,Valladolid,1,1
+2022-23,2023-03-11,Real Madrid,Espanyol,3,1
+2022-23,2023-03-11,Valencia,Osasuna,1,0
+2022-23,2023-03-12,Athletic Club,Barcelona,0,1
+2022-23,2023-03-12,Mallorca,Real Sociedad,1,1
+2022-23,2023-03-12,Sevilla,Almería,2,1
+2022-23,2023-03-12,Villarreal,Real Betis,1,1
+2022-23,2023-03-13,Girona,Atlético de Madrid,0,1
+2022-23,2023-03-17,Valladolid,Athletic Club,1,3
+2022-23,2023-03-18,Almería,Cádiz,1,1
+2022-23,2023-03-18,Atlético de Madrid,Valencia,3,0
+2022-23,2023-03-18,Espanyol,Celta,1,3
+2022-23,2023-03-18,Rayo Vallecano,Girona,2,2
+2022-23,2023-03-19,Barcelona,Real Madrid,2,1
+2022-23,2023-03-19,Getafe,Sevilla,2,0
+2022-23,2023-03-19,Osasuna,Villarreal,0,3
+2022-23,2023-03-19,Real Betis,Mallorca,1,0
+2022-23,2023-03-19,Real Sociedad,Elche,2,0
+2022-23,2023-03-31,Mallorca,Osasuna,0,0
+2022-23,2023-04-01,Athletic Club,Getafe,0,0
+2022-23,2023-04-01,Cádiz,Sevilla,0,2
+2022-23,2023-04-01,Elche,Barcelona,0,4
+2022-23,2023-04-01,Girona,Espanyol,2,1
+2022-23,2023-04-02,Atlético de Madrid,Real Betis,1,0
+2022-23,2023-04-02,Celta,Almería,2,2
+2022-23,2023-04-02,Real Madrid,Valladolid,6,0
+2022-23,2023-04-02,Villarreal,Real Sociedad,2,0
+2022-23,2023-04-03,Valencia,Rayo Vallecano,1,1
+2022-23,2023-04-07,Sevilla,Celta,2,2
+2022-23,2023-04-08,Espanyol,Athletic Club,1,2
+2022-23,2023-04-08,Osasuna,Elche,2,1
+2022-23,2023-04-08,Real Madrid,Villarreal,2,3
+2022-23,2023-04-08,Real Sociedad,Getafe,2,0
+2022-23,2023-04-09,Almería,Valencia,2,1
+2022-23,2023-04-09,Rayo Vallecano,Atlético de Madrid,1,2
+2022-23,2023-04-09,Real Betis,Cádiz,0,2
+2022-23,2023-04-09,Valladolid,Mallorca,3,3
+2022-23,2023-04-10,Barcelona,Girona,0,0
+2022-23,2023-04-14,Rayo Vallecano,Osasuna,2,1
+2022-23,2023-04-15,Athletic Club,Real Sociedad,2,0
+2022-23,2023-04-15,Cádiz,Real Madrid,0,2
+2022-23,2023-04-15,Real Betis,Espanyol,3,1
+2022-23,2023-04-15,Villarreal,Valladolid,1,2
+2022-23,2023-04-16,Atlético de Madrid,Almería,2,1
+2022-23,2023-04-16,Getafe,Barcelona,0,0
+2022-23,2023-04-16,Girona,Elche,2,0
+2022-23,2023-04-16,Valencia,Sevilla,0,2
+2022-23,2023-04-17,Celta,Mallorca,0,1
+2022-23,2023-04-21,Espanyol,Cádiz,0,0
+2022-23,2023-04-22,Almería,Athletic Club,1,2
+2022-23,2023-04-22,Osasuna,Real Betis,3,2
+2022-23,2023-04-22,Real Madrid,Celta,2,0
+2022-23,2023-04-22,Real Sociedad,Rayo Vallecano,2,1
+2022-23,2023-04-22,Valladolid,Girona,1,0
+2022-23,2023-04-23,Barcelona,Atlético de Madrid,1,0
+2022-23,2023-04-23,Elche,Valencia,0,2
+2022-23,2023-04-23,Mallorca,Getafe,3,1
+2022-23,2023-04-23,Sevilla,Villarreal,2,1
+2022-23,2023-04-25,Cádiz,Osasuna,0,1
+2022-23,2023-04-25,Girona,Real Madrid,4,2
+2022-23,2023-04-25,Real Betis,Real Sociedad,0,0
+2022-23,2023-04-26,Atlético de Madrid,Mallorca,3,1
+2022-23,2023-04-26,Celta,Elche,1,0
+2022-23,2023-04-26,Getafe,Almería,1,2
+2022-23,2023-04-26,Rayo Vallecano,Barcelona,2,1
+2022-23,2023-04-27,Athletic Club,Sevilla,0,1
+2022-23,2023-04-27,Valencia,Valladolid,2,1
+2022-23,2023-04-27,Villarreal,Espanyol,4,2
+2022-23,2023-04-28,Osasuna,Real Sociedad,0,2
+2022-23,2023-04-29,Barcelona,Real Betis,4,0
+2022-23,2023-04-29,Elche,Rayo Vallecano,4,0
+2022-23,2023-04-29,Real Madrid,Almería,4,2
+2022-23,2023-04-30,Cádiz,Valencia,2,1
+2022-23,2023-04-30,Espanyol,Getafe,1,0
+2022-23,2023-04-30,Valladolid,Atlético de Madrid,2,5
+2022-23,2023-04-30,Villarreal,Celta,3,1
+2022-23,2023-05-01,Mallorca,Athletic Club,1,1
+2022-23,2023-05-01,Sevilla,Girona,0,2
+2022-23,2023-05-02,Almería,Elche,2,1
+2022-23,2023-05-02,Barcelona,Osasuna,1,0
+2022-23,2023-05-02,Real Sociedad,Real Madrid,2,0
+2022-23,2023-05-03,Atlético de Madrid,Cádiz,5,1
+2022-23,2023-05-03,Getafe,Celta,1,0
+2022-23,2023-05-03,Valencia,Villarreal,1,1
+2022-23,2023-05-04,Athletic Club,Real Betis,0,1
+2022-23,2023-05-04,Girona,Mallorca,2,1
+2022-23,2023-05-04,Rayo Vallecano,Valladolid,2,1
+2022-23,2023-05-04,Sevilla,Espanyol,3,2
+2022-23,2023-05-12,Mallorca,Cádiz,1,0
+2022-23,2023-05-13,Osasuna,Almería,3,1
+2022-23,2023-05-13,Real Madrid,Getafe,1,0
+2022-23,2023-05-13,Real Sociedad,Girona,2,2
+2022-23,2023-05-13,Villarreal,Athletic Club,5,1
+2022-23,2023-05-14,Celta,Valencia,1,2
+2022-23,2023-05-14,Elche,Atlético de Madrid,1,0
+2022-23,2023-05-14,Espanyol,Barcelona,2,4
+2022-23,2023-05-14,Valladolid,Sevilla,0,3
+2022-23,2023-05-15,Real Betis,Rayo Vallecano,3,1
+2022-23,2023-05-19,Cádiz,Valladolid,2,0
+2022-23,2023-05-20,Almería,Mallorca,3,0
+2022-23,2023-05-20,Athletic Club,Celta,2,1
+2022-23,2023-05-20,Barcelona,Real Sociedad,1,2
+2022-23,2023-05-20,Getafe,Elche,1,1
+2022-23,2023-05-20,Girona,Villarreal,1,2
+2022-23,2023-05-21,Atlético de Madrid,Osasuna,3,0
+2022-23,2023-05-21,Rayo Vallecano,Espanyol,1,2
+2022-23,2023-05-21,Sevilla,Real Betis,0,0
+2022-23,2023-05-21,Valencia,Real Madrid,1,0
+2022-23,2023-05-23,Celta,Girona,1,1
+2022-23,2023-05-23,Real Sociedad,Almería,1,0
+2022-23,2023-05-23,Valladolid,Barcelona,3,1
+2022-23,2023-05-24,Elche,Sevilla,1,1
+2022-23,2023-05-24,Espanyol,Atlético de Madrid,3,3
+2022-23,2023-05-24,Real Betis,Getafe,0,1
+2022-23,2023-05-24,Real Madrid,Rayo Vallecano,2,1
+2022-23,2023-05-24,Villarreal,Cádiz,2,0
+2022-23,2023-05-25,Mallorca,Valencia,1,0
+2022-23,2023-05-25,Osasuna,Athletic Club,2,0
+2022-23,2023-05-27,Sevilla,Real Madrid,1,2
+2022-23,2023-05-28,Almería,Valladolid,0,0
+2022-23,2023-05-28,Athletic Club,Elche,0,1
+2022-23,2023-05-28,Atlético de Madrid,Real Sociedad,2,1
+2022-23,2023-05-28,Barcelona,Mallorca,3,0
+2022-23,2023-05-28,Cádiz,Celta,1,0
+2022-23,2023-05-28,Getafe,Osasuna,2,1
+2022-23,2023-05-28,Girona,Real Betis,1,2
+2022-23,2023-05-28,Rayo Vallecano,Villarreal,2,1
+2022-23,2023-05-28,Valencia,Espanyol,2,2
+2022-23,2023-06-04,Celta,Barcelona,2,1
+2022-23,2023-06-04,Elche,Cádiz,1,1
+2022-23,2023-06-04,Espanyol,Almería,3,3
+2022-23,2023-06-04,Mallorca,Rayo Vallecano,3,0
+2022-23,2023-06-04,Osasuna,Girona,2,1
+2022-23,2023-06-04,Real Betis,Valencia,1,1
+2022-23,2023-06-04,Real Madrid,Athletic Club,1,1
+2022-23,2023-06-04,Real Sociedad,Sevilla,2,1
+2022-23,2023-06-04,Valladolid,Getafe,0,0
+2022-23,2023-06-04,Villarreal,Atlético de Madrid,2,2
+2023-24,2023-08-11,Almería,Rayo Vallecano,0,2
+2023-24,2023-08-11,Sevilla,Valencia,1,2
+2023-24,2023-08-12,Athletic Club,Real Madrid,0,2
+2023-24,2023-08-12,Las Palmas,Mallorca,1,1
+2023-24,2023-08-12,Real Sociedad,Girona,1,1
+2023-24,2023-08-13,Celta,Osasuna,0,2
+2023-24,2023-08-13,Getafe,Barcelona,0,0
+2023-24,2023-08-13,Villarreal,Real Betis,1,2
+2023-24,2023-08-14,Atlético de Madrid,Granada,3,1
+2023-24,2023-08-14,Cádiz,Alavés,1,0
+2023-24,2023-08-18,Mallorca,Villarreal,0,1
+2023-24,2023-08-18,Valencia,Las Palmas,1,0
+2023-24,2023-08-19,Almería,Real Madrid,1,3
+2023-24,2023-08-19,Osasuna,Athletic Club,0,2
+2023-24,2023-08-19,Real Sociedad,Celta,1,1
+2023-24,2023-08-20,Barcelona,Cádiz,2,0
+2023-24,2023-08-20,Girona,Getafe,3,0
+2023-24,2023-08-20,Real Betis,Atlético de Madrid,0,0
+2023-24,2023-08-21,Alavés,Sevilla,4,3
+2023-24,2023-08-21,Granada,Rayo Vallecano,0,2
+2023-24,2023-08-25,Celta,Real Madrid,0,1
+2023-24,2023-08-25,Las Palmas,Real Sociedad,0,0
+2023-24,2023-08-26,Cádiz,Almería,1,1
+2023-24,2023-08-26,Granada,Mallorca,3,2
+2023-24,2023-08-26,Sevilla,Girona,1,2
+2023-24,2023-08-27,Athletic Club,Real Betis,4,2
+2023-24,2023-08-27,Valencia,Osasuna,1,2
+2023-24,2023-08-27,Villarreal,Barcelona,3,4
+2023-24,2023-08-28,Getafe,Alavés,1,0
+2023-24,2023-08-28,Rayo Vallecano,Atlético de Madrid,0,7
+2023-24,2023-09-01,Almería,Celta,2,3
+2023-24,2023-09-01,Cádiz,Villarreal,3,1
+2023-24,2023-09-02,Alavés,Valencia,1,0
+2023-24,2023-09-02,Real Betis,Rayo Vallecano,1,0
+2023-24,2023-09-02,Real Madrid,Getafe,2,1
+2023-24,2023-09-02,Real Sociedad,Granada,5,3
+2023-24,2023-09-03,Girona,Las Palmas,1,0
+2023-24,2023-09-03,Mallorca,Athletic Club,0,0
+2023-24,2023-09-03,Osasuna,Barcelona,1,2
+2023-24,2023-09-15,Rayo Vallecano,Alavés,2,0
+2023-24,2023-09-16,Athletic Club,Cádiz,3,0
+2023-24,2023-09-16,Barcelona,Real Betis,5,0
+2023-24,2023-09-16,Celta,Mallorca,0,1
+2023-24,2023-09-16,Valencia,Atlético de Madrid,3,0
+2023-24,2023-09-17,Getafe,Osasuna,3,2
+2023-24,2023-09-17,Real Madrid,Real Sociedad,2,1
+2023-24,2023-09-17,Sevilla,Las Palmas,1,0
+2023-24,2023-09-17,Villarreal,Almería,2,1
+2023-24,2023-09-18,Granada,Girona,2,4
+2023-24,2023-09-22,Alavés,Athletic Club,0,2
+2023-24,2023-09-23,Almería,Valencia,2,2
+2023-24,2023-09-23,Barcelona,Celta,3,2
+2023-24,2023-09-23,Girona,Mallorca,5,3
+2023-24,2023-09-23,Osasuna,Sevilla,0,0
+2023-24,2023-09-24,Atlético de Madrid,Real Madrid,3,1
+2023-24,2023-09-24,Las Palmas,Granada,1,0
+2023-24,2023-09-24,Rayo Vallecano,Villarreal,1,1
+2023-24,2023-09-24,Real Betis,Cádiz,1,1
+2023-24,2023-09-24,Real Sociedad,Getafe,4,3
+2023-24,2023-09-26,Mallorca,Barcelona,2,2
+2023-24,2023-09-26,Sevilla,Almería,5,1
+2023-24,2023-09-27,Athletic Club,Getafe,2,2
+2023-24,2023-09-27,Cádiz,Rayo Vallecano,0,0
+2023-24,2023-09-27,Real Madrid,Las Palmas,2,0
+2023-24,2023-09-27,Valencia,Real Sociedad,0,1
+2023-24,2023-09-27,Villarreal,Girona,1,2
+2023-24,2023-09-28,Celta,Alavés,1,1
+2023-24,2023-09-28,Granada,Real Betis,1,1
+2023-24,2023-09-28,Osasuna,Atlético de Madrid,0,2
+2023-24,2023-09-29,Barcelona,Sevilla,1,0
+2023-24,2023-09-30,Getafe,Villarreal,0,0
+2023-24,2023-09-30,Girona,Real Madrid,0,3
+2023-24,2023-09-30,Rayo Vallecano,Mallorca,2,2
+2023-24,2023-09-30,Real Sociedad,Athletic Club,3,0
+2023-24,2023-10-01,Alavés,Osasuna,0,2
+2023-24,2023-10-01,Almería,Granada,3,3
+2023-24,2023-10-01,Atlético de Madrid,Cádiz,3,2
+2023-24,2023-10-01,Real Betis,Valencia,3,0
+2023-24,2023-10-02,Las Palmas,Celta,2,1
+2023-24,2023-10-06,Athletic Club,Almería,3,0
+2023-24,2023-10-07,Cádiz,Girona,0,1
+2023-24,2023-10-07,Mallorca,Valencia,1,1
+2023-24,2023-10-07,Real Madrid,Osasuna,4,0
+2023-24,2023-10-07,Sevilla,Rayo Vallecano,2,2
+2023-24,2023-10-08,Alavés,Real Betis,1,1
+2023-24,2023-10-08,Atlético de Madrid,Real Sociedad,2,1
+2023-24,2023-10-08,Celta,Getafe,2,2
+2023-24,2023-10-08,Granada,Barcelona,2,2
+2023-24,2023-10-08,Villarreal,Las Palmas,1,2
+2023-24,2023-10-20,Osasuna,Granada,2,0
+2023-24,2023-10-21,Celta,Atlético de Madrid,0,3
+2023-24,2023-10-21,Getafe,Real Betis,1,1
+2023-24,2023-10-21,Real Sociedad,Mallorca,1,0
+2023-24,2023-10-21,Sevilla,Real Madrid,1,1
+2023-24,2023-10-22,Barcelona,Athletic Club,1,0
+2023-24,2023-10-22,Girona,Almería,5,2
+2023-24,2023-10-22,Las Palmas,Rayo Vallecano,0,1
+2023-24,2023-10-22,Villarreal,Alavés,1,1
+2023-24,2023-10-23,Valencia,Cádiz,2,0
+2023-24,2023-10-27,Girona,Celta,1,0
+2023-24,2023-10-28,Almería,Las Palmas,1,2
+2023-24,2023-10-28,Barcelona,Real Madrid,1,2
+2023-24,2023-10-28,Cádiz,Sevilla,2,2
+2023-24,2023-10-28,Mallorca,Getafe,0,0
+2023-24,2023-10-29,Athletic Club,Valencia,2,2
+2023-24,2023-10-29,Atlético de Madrid,Alavés,2,1
+2023-24,2023-10-29,Rayo Vallecano,Real Sociedad,2,2
+2023-24,2023-10-29,Real Betis,Osasuna,2,1
+2023-24,2023-10-30,Granada,Villarreal,2,3
+2023-24,2023-11-03,Las Palmas,Atlético de Madrid,2,1
+2023-24,2023-11-04,Celta,Sevilla,1,1
+2023-24,2023-11-04,Osasuna,Girona,2,4
+2023-24,2023-11-04,Real Betis,Mallorca,2,0
+2023-24,2023-11-04,Real Sociedad,Barcelona,0,1
+2023-24,2023-11-05,Alavés,Almería,1,0
+2023-24,2023-11-05,Real Madrid,Rayo Vallecano,0,0
+2023-24,2023-11-05,Valencia,Granada,1,0
+2023-24,2023-11-05,Villarreal,Athletic Club,2,3
+2023-24,2023-11-06,Getafe,Cádiz,1,0
+2023-24,2023-11-10,Athletic Club,Celta,4,3
+2023-24,2023-11-11,Almería,Real Sociedad,1,3
+2023-24,2023-11-11,Granada,Getafe,1,1
+2023-24,2023-11-11,Osasuna,Las Palmas,1,1
+2023-24,2023-11-11,Rayo Vallecano,Girona,1,2
+2023-24,2023-11-11,Real Madrid,Valencia,5,1
+2023-24,2023-11-12,Atlético de Madrid,Villarreal,3,1
+2023-24,2023-11-12,Barcelona,Alavés,2,1
+2023-24,2023-11-12,Sevilla,Real Betis,1,1
+2023-24,2023-11-24,Alavés,Granada,3,1
+2023-24,2023-11-25,Atlético de Madrid,Mallorca,1,0
+2023-24,2023-11-25,Getafe,Almería,2,1
+2023-24,2023-11-25,Rayo Vallecano,Barcelona,1,1
+2023-24,2023-11-25,Valencia,Celta,0,0
+2023-24,2023-11-26,Cádiz,Real Madrid,0,3
+2023-24,2023-11-26,Real Betis,Las Palmas,1,0
+2023-24,2023-11-26,Real Sociedad,Sevilla,2,1
+2023-24,2023-11-26,Villarreal,Osasuna,3,1
+2023-24,2023-11-27,Girona,Athletic Club,1,1
+2023-24,2023-11-29,Mallorca,Cádiz,1,1
+2023-24,2023-12-01,Las Palmas,Getafe,2,0
+2023-24,2023-12-02,Athletic Club,Rayo Vallecano,4,0
+2023-24,2023-12-02,Girona,Valencia,2,1
+2023-24,2023-12-02,Osasuna,Real Sociedad,1,1
+2023-24,2023-12-02,Real Madrid,Granada,2,0
+2023-24,2023-12-03,Almería,Real Betis,0,0
+2023-24,2023-12-03,Barcelona,Atlético de Madrid,1,0
+2023-24,2023-12-03,Mallorca,Alavés,0,0
+2023-24,2023-12-03,Sevilla,Villarreal,1,1
+2023-24,2023-12-04,Celta,Cádiz,1,1
+2023-24,2023-12-08,Getafe,Valencia,1,0
+2023-24,2023-12-09,Alavés,Las Palmas,0,1
+2023-24,2023-12-09,Mallorca,Sevilla,1,0
+2023-24,2023-12-09,Real Betis,Real Madrid,1,1
+2023-24,2023-12-09,Villarreal,Real Sociedad,0,3
+2023-24,2023-12-10,Atlético de Madrid,Almería,2,1
+2023-24,2023-12-10,Barcelona,Girona,2,4
+2023-24,2023-12-10,Cádiz,Osasuna,1,1
+2023-24,2023-12-11,Granada,Athletic Club,1,1
+2023-24,2023-12-11,Rayo Vallecano,Celta,0,0
+2023-24,2023-12-15,Osasuna,Rayo Vallecano,1,0
+2023-24,2023-12-16,Athletic Club,Atlético de Madrid,2,0
+2023-24,2023-12-16,Celta,Granada,1,0
+2023-24,2023-12-16,Sevilla,Getafe,0,3
+2023-24,2023-12-16,Valencia,Barcelona,1,1
+2023-24,2023-12-17,Almería,Mallorca,0,0
+2023-24,2023-12-17,Las Palmas,Cádiz,1,1
+2023-24,2023-12-17,Real Madrid,Villarreal,4,1
+2023-24,2023-12-17,Real Sociedad,Real Betis,0,0
+2023-24,2023-12-18,Girona,Alavés,3,0
+2023-24,2023-12-19,Atlético de Madrid,Getafe,3,3
+2023-24,2023-12-19,Granada,Sevilla,0,3
+2023-24,2023-12-19,Rayo Vallecano,Valencia,0,1
+2023-24,2023-12-20,Athletic Club,Las Palmas,1,0
+2023-24,2023-12-20,Barcelona,Almería,3,2
+2023-24,2023-12-20,Villarreal,Celta,3,2
+2023-24,2023-12-21,Alavés,Real Madrid,0,1
+2023-24,2023-12-21,Cádiz,Real Sociedad,0,0
+2023-24,2023-12-21,Mallorca,Osasuna,3,2
+2023-24,2023-12-21,Real Betis,Girona,1,1
+2023-24,2023-12-23,Atlético de Madrid,Sevilla,1,0
+2023-24,2024-01-02,Getafe,Rayo Vallecano,0,2
+2023-24,2024-01-02,Real Sociedad,Alavés,1,1
+2023-24,2024-01-02,Valencia,Villarreal,3,1
+2023-24,2024-01-03,Celta,Real Betis,2,1
+2023-24,2024-01-03,Girona,Atlético de Madrid,4,3
+2023-24,2024-01-03,Granada,Cádiz,2,0
+2023-24,2024-01-03,Real Madrid,Mallorca,1,0
+2023-24,2024-01-04,Las Palmas,Barcelona,1,2
+2023-24,2024-01-04,Osasuna,Almería,1,0
+2023-24,2024-01-04,Sevilla,Athletic Club,0,2
+2023-24,2024-01-12,Sevilla,Alavés,2,3
+2023-24,2024-01-13,Athletic Club,Real Sociedad,2,1
+2023-24,2024-01-13,Las Palmas,Villarreal,3,0
+2023-24,2024-01-13,Mallorca,Celta,1,1
+2023-24,2024-01-13,Real Betis,Granada,1,0
+2023-24,2024-01-14,Almería,Girona,0,0
+2023-24,2024-01-14,Cádiz,Valencia,1,4
+2023-24,2024-01-19,Alavés,Cádiz,1,0
+2023-24,2024-01-20,Celta,Real Sociedad,0,1
+2023-24,2024-01-20,Rayo Vallecano,Las Palmas,0,2
+2023-24,2024-01-20,Valencia,Athletic Club,1,0
+2023-24,2024-01-20,Villarreal,Mallorca,1,1
+2023-24,2024-01-21,Girona,Sevilla,5,1
+2023-24,2024-01-21,Osasuna,Getafe,3,2
+2023-24,2024-01-21,Real Betis,Barcelona,2,4
+2023-24,2024-01-21,Real Madrid,Almería,3,2
+2023-24,2024-01-22,Granada,Atlético de Madrid,0,1
+2023-24,2024-01-26,Almería,Alavés,0,3
+2023-24,2024-01-27,Barcelona,Villarreal,3,5
+2023-24,2024-01-27,Las Palmas,Real Madrid,1,2
+2023-24,2024-01-27,Mallorca,Real Betis,0,1
+2023-24,2024-01-27,Real Sociedad,Rayo Vallecano,0,0
+2023-24,2024-01-28,Atlético de Madrid,Valencia,2,0
+2023-24,2024-01-28,Celta,Girona,0,1
+2023-24,2024-01-28,Cádiz,Athletic Club,0,0
+2023-24,2024-01-28,Sevilla,Osasuna,1,1
+2023-24,2024-01-29,Getafe,Granada,2,0
+2023-24,2024-01-31,Atlético de Madrid,Rayo Vallecano,2,1
+2023-24,2024-01-31,Barcelona,Osasuna,1,0
+2023-24,2024-02-01,Getafe,Real Madrid,0,2
+2023-24,2024-02-02,Athletic Club,Mallorca,4,0
+2023-24,2024-02-03,Alavés,Barcelona,1,3
+2023-24,2024-02-03,Girona,Real Sociedad,0,0
+2023-24,2024-02-03,Granada,Las Palmas,1,1
+2023-24,2024-02-03,Valencia,Almería,2,1
+2023-24,2024-02-04,Osasuna,Celta,0,3
+2023-24,2024-02-04,Real Betis,Getafe,1,1
+2023-24,2024-02-04,Real Madrid,Atlético de Madrid,1,1
+2023-24,2024-02-04,Villarreal,Cádiz,0,0
+2023-24,2024-02-05,Rayo Vallecano,Sevilla,1,2
+2023-24,2024-02-09,Cádiz,Real Betis,0,2
+2023-24,2024-02-10,Alavés,Villarreal,1,1
+2023-24,2024-02-10,Las Palmas,Valencia,2,0
+2023-24,2024-02-10,Real Madrid,Girona,4,0
+2023-24,2024-02-10,Real Sociedad,Osasuna,0,1
+2023-24,2024-02-11,Barcelona,Granada,3,3
+2023-24,2024-02-11,Getafe,Celta,3,2
+2023-24,2024-02-11,Mallorca,Rayo Vallecano,2,1
+2023-24,2024-02-11,Sevilla,Atlético de Madrid,1,0
+2023-24,2024-02-12,Almería,Athletic Club,0,0
+2023-24,2024-02-16,Villarreal,Getafe,1,1
+2023-24,2024-02-17,Atlético de Madrid,Las Palmas,5,0
+2023-24,2024-02-17,Celta,Barcelona,1,2
+2023-24,2024-02-17,Osasuna,Cádiz,2,0
+2023-24,2024-02-17,Valencia,Sevilla,0,0
+2023-24,2024-02-18,Granada,Almería,1,1
+2023-24,2024-02-18,Mallorca,Real Sociedad,1,2
+2023-24,2024-02-18,Rayo Vallecano,Real Madrid,1,1
+2023-24,2024-02-18,Real Betis,Alavés,0,0
+2023-24,2024-02-19,Athletic Club,Girona,3,2
+2023-24,2024-02-23,Real Sociedad,Villarreal,1,3
+2023-24,2024-02-24,Alavés,Mallorca,1,1
+2023-24,2024-02-24,Almería,Atlético de Madrid,2,2
+2023-24,2024-02-24,Barcelona,Getafe,4,0
+2023-24,2024-02-25,Cádiz,Celta,2,2
+2023-24,2024-02-25,Las Palmas,Osasuna,1,1
+2023-24,2024-02-25,Real Betis,Athletic Club,3,1
+2023-24,2024-02-25,Real Madrid,Sevilla,1,0
+2023-24,2024-02-26,Girona,Rayo Vallecano,3,0
+2023-24,2024-03-01,Celta,Almería,1,0
+2023-24,2024-03-02,Getafe,Las Palmas,3,3
+2023-24,2024-03-02,Rayo Vallecano,Cádiz,1,1
+2023-24,2024-03-02,Sevilla,Real Sociedad,3,2
+2023-24,2024-03-02,Valencia,Real Madrid,2,2
+2023-24,2024-03-03,Athletic Club,Barcelona,0,0
+2023-24,2024-03-03,Atlético de Madrid,Real Betis,2,1
+2023-24,2024-03-03,Mallorca,Girona,1,0
+2023-24,2024-03-03,Villarreal,Granada,5,1
+2023-24,2024-03-04,Osasuna,Alavés,1,0
+2023-24,2024-03-08,Barcelona,Mallorca,1,0
+2023-24,2024-03-09,Cádiz,Atlético de Madrid,2,0
+2023-24,2024-03-09,Girona,Osasuna,2,0
+2023-24,2024-03-09,Granada,Real Sociedad,2,3
+2023-24,2024-03-09,Valencia,Getafe,1,0
+2023-24,2024-03-10,Alavés,Rayo Vallecano,1,0
+2023-24,2024-03-10,Las Palmas,Athletic Club,0,2
+2023-24,2024-03-10,Real Betis,Villarreal,2,3
+2023-24,2024-03-10,Real Madrid,Celta,4,0
+2023-24,2024-03-11,Almería,Sevilla,2,2
+2023-24,2024-03-15,Real Sociedad,Cádiz,2,0
+2023-24,2024-03-16,Athletic Club,Alavés,2,0
+2023-24,2024-03-16,Getafe,Girona,1,0
+2023-24,2024-03-16,Mallorca,Granada,1,0
+2023-24,2024-03-16,Osasuna,Real Madrid,2,4
+2023-24,2024-03-17,Atlético de Madrid,Barcelona,0,3
+2023-24,2024-03-17,Las Palmas,Almería,0,1
+2023-24,2024-03-17,Rayo Vallecano,Real Betis,2,0
+2023-24,2024-03-17,Sevilla,Celta,1,2
+2023-24,2024-03-17,Villarreal,Valencia,1,0
+2023-24,2024-03-29,Cádiz,Granada,1,0
+2023-24,2024-03-30,Almería,Osasuna,0,3
+2023-24,2024-03-30,Barcelona,Las Palmas,1,0
+2023-24,2024-03-30,Getafe,Sevilla,0,1
+2023-24,2024-03-30,Valencia,Mallorca,0,0
+2023-24,2024-03-31,Alavés,Real Sociedad,0,1
+2023-24,2024-03-31,Celta,Rayo Vallecano,0,0
+2023-24,2024-03-31,Girona,Real Betis,3,2
+2023-24,2024-03-31,Real Madrid,Athletic Club,2,0
+2023-24,2024-04-01,Villarreal,Atlético de Madrid,1,2
+2023-24,2024-04-04,Granada,Valencia,0,1
+2023-24,2024-04-12,Real Betis,Celta,2,1
+2023-24,2024-04-13,Atlético de Madrid,Girona,3,1
+2023-24,2024-04-13,Cádiz,Barcelona,0,1
+2023-24,2024-04-13,Mallorca,Real Madrid,0,1
+2023-24,2024-04-13,Rayo Vallecano,Getafe,0,0
+2023-24,2024-04-14,Athletic Club,Villarreal,1,1
+2023-24,2024-04-14,Granada,Alavés,2,0
+2023-24,2024-04-14,Las Palmas,Sevilla,0,2
+2023-24,2024-04-14,Real Sociedad,Almería,2,2
+2023-24,2024-04-15,Osasuna,Valencia,0,1
+2023-24,2024-04-19,Athletic Club,Granada,1,1
+2023-24,2024-04-20,Celta,Las Palmas,4,1
+2023-24,2024-04-20,Girona,Cádiz,4,1
+2023-24,2024-04-20,Rayo Vallecano,Osasuna,2,1
+2023-24,2024-04-20,Valencia,Real Betis,1,2
+2023-24,2024-04-21,Alavés,Atlético de Madrid,2,0
+2023-24,2024-04-21,Almería,Villarreal,1,2
+2023-24,2024-04-21,Getafe,Real Sociedad,1,1
+2023-24,2024-04-21,Real Madrid,Barcelona,3,2
+2023-24,2024-04-22,Sevilla,Mallorca,2,1
+2023-24,2024-04-26,Real Sociedad,Real Madrid,0,1
+2023-24,2024-04-27,Alavés,Celta,3,0
+2023-24,2024-04-27,Almería,Getafe,1,3
+2023-24,2024-04-27,Atlético de Madrid,Athletic Club,3,1
+2023-24,2024-04-27,Las Palmas,Girona,0,2
+2023-24,2024-04-28,Cádiz,Mallorca,1,1
+2023-24,2024-04-28,Granada,Osasuna,3,0
+2023-24,2024-04-28,Real Betis,Sevilla,1,1
+2023-24,2024-04-28,Villarreal,Rayo Vallecano,3,0
+2023-24,2024-04-29,Barcelona,Valencia,4,2
+2023-24,2024-05-03,Getafe,Athletic Club,0,2
+2023-24,2024-05-04,Girona,Barcelona,4,2
+2023-24,2024-05-04,Mallorca,Atlético de Madrid,0,1
+2023-24,2024-05-04,Real Madrid,Cádiz,3,0
+2023-24,2024-05-04,Real Sociedad,Las Palmas,2,0
+2023-24,2024-05-05,Celta,Villarreal,3,2
+2023-24,2024-05-05,Osasuna,Real Betis,0,2
+2023-24,2024-05-05,Rayo Vallecano,Almería,0,1
+2023-24,2024-05-05,Sevilla,Granada,3,0
+2023-24,2024-05-05,Valencia,Alavés,0,1
+2023-24,2024-05-10,Alavés,Girona,2,2
+2023-24,2024-05-11,Athletic Club,Osasuna,2,2
+2023-24,2024-05-11,Granada,Real Madrid,0,4
+2023-24,2024-05-11,Mallorca,Las Palmas,1,0
+2023-24,2024-05-11,Villarreal,Sevilla,3,2
+2023-24,2024-05-12,Atlético de Madrid,Celta,1,0
+2023-24,2024-05-12,Cádiz,Getafe,1,0
+2023-24,2024-05-12,Real Betis,Almería,3,2
+2023-24,2024-05-12,Valencia,Rayo Vallecano,0,0
+2023-24,2024-05-13,Barcelona,Real Sociedad,2,0
+2023-24,2024-05-14,Girona,Villarreal,0,1
+2023-24,2024-05-14,Osasuna,Mallorca,1,1
+2023-24,2024-05-14,Real Madrid,Alavés,5,0
+2023-24,2024-05-15,Celta,Athletic Club,2,1
+2023-24,2024-05-15,Getafe,Atlético de Madrid,0,3
+2023-24,2024-05-15,Rayo Vallecano,Granada,2,1
+2023-24,2024-05-15,Sevilla,Cádiz,0,1
+2023-24,2024-05-16,Almería,Barcelona,0,2
+2023-24,2024-05-16,Las Palmas,Real Betis,2,2
+2023-24,2024-05-16,Real Sociedad,Valencia,1,0
+2023-24,2024-05-18,Alavés,Getafe,1,0
+2023-24,2024-05-19,Athletic Club,Sevilla,2,0
+2023-24,2024-05-19,Atlético de Madrid,Osasuna,1,4
+2023-24,2024-05-19,Barcelona,Rayo Vallecano,3,0
+2023-24,2024-05-19,Cádiz,Las Palmas,0,0
+2023-24,2024-05-19,Granada,Celta,1,2
+2023-24,2024-05-19,Mallorca,Almería,2,2
+2023-24,2024-05-19,Real Betis,Real Sociedad,0,2
+2023-24,2024-05-19,Valencia,Girona,1,3
+2023-24,2024-05-19,Villarreal,Real Madrid,4,4
+2023-24,2024-05-24,Girona,Granada,7,0
+2023-24,2024-05-25,Almería,Cádiz,6,1
+2023-24,2024-05-25,Osasuna,Villarreal,1,1
+2023-24,2024-05-25,Rayo Vallecano,Athletic Club,0,1
+2023-24,2024-05-25,Real Madrid,Real Betis,0,0
+2023-24,2024-05-25,Real Sociedad,Atlético de Madrid,0,2
+2023-24,2024-05-26,Celta,Valencia,2,2
+2023-24,2024-05-26,Getafe,Mallorca,1,2
+2023-24,2024-05-26,Las Palmas,Alavés,1,1
+2023-24,2024-05-26,Sevilla,Barcelona,1,2
+2024-25,2024-08-15,Athletic Club,Getafe,1,1
+2024-25,2024-08-15,Real Betis,Girona,1,1
+2024-25,2024-08-16,Celta,Alavés,2,1
+2024-25,2024-08-16,Las Palmas,Sevilla,2,2
+2024-25,2024-08-17,Osasuna,Leganés,1,1
+2024-25,2024-08-17,Valencia,Barcelona,1,2
+2024-25,2024-08-18,Mallorca,Real Madrid,1,1
+2024-25,2024-08-18,Real Sociedad,Rayo Vallecano,1,2
+2024-25,2024-08-19,Valladolid,Espanyol,1,0
+2024-25,2024-08-19,Villarreal,Atlético de Madrid,2,2
+2024-25,2024-08-23,Celta,Valencia,3,1
+2024-25,2024-08-23,Sevilla,Villarreal,1,2
+2024-25,2024-08-24,Barcelona,Athletic Club,2,1
+2024-25,2024-08-24,Espanyol,Real Sociedad,0,1
+2024-25,2024-08-24,Getafe,Rayo Vallecano,0,0
+2024-25,2024-08-24,Osasuna,Mallorca,1,0
+2024-25,2024-08-25,Alavés,Real Betis,0,0
+2024-25,2024-08-25,Atlético de Madrid,Girona,3,0
+2024-25,2024-08-25,Leganés,Las Palmas,2,1
+2024-25,2024-08-25,Real Madrid,Valladolid,3,0
+2024-25,2024-08-26,Villarreal,Celta,4,3
+2024-25,2024-08-27,Mallorca,Sevilla,0,0
+2024-25,2024-08-27,Rayo Vallecano,Barcelona,1,2
+2024-25,2024-08-28,Athletic Club,Valencia,1,0
+2024-25,2024-08-28,Atlético de Madrid,Espanyol,0,0
+2024-25,2024-08-28,Real Sociedad,Alavés,1,2
+2024-25,2024-08-28,Valladolid,Leganés,0,0
+2024-25,2024-08-29,Girona,Osasuna,4,0
+2024-25,2024-08-29,Las Palmas,Real Madrid,1,1
+2024-25,2024-08-31,Athletic Club,Atlético de Madrid,0,1
+2024-25,2024-08-31,Barcelona,Valladolid,7,0
+2024-25,2024-08-31,Espanyol,Rayo Vallecano,2,1
+2024-25,2024-08-31,Leganés,Mallorca,0,1
+2024-25,2024-08-31,Valencia,Villarreal,1,1
+2024-25,2024-09-01,Alavés,Las Palmas,2,0
+2024-25,2024-09-01,Getafe,Real Sociedad,0,0
+2024-25,2024-09-01,Osasuna,Celta,3,2
+2024-25,2024-09-01,Real Madrid,Real Betis,2,0
+2024-25,2024-09-01,Sevilla,Girona,0,2
+2024-25,2024-09-13,Real Betis,Leganés,2,0
+2024-25,2024-09-14,Espanyol,Alavés,3,2
+2024-25,2024-09-14,Mallorca,Villarreal,1,2
+2024-25,2024-09-14,Real Sociedad,Real Madrid,0,2
+2024-25,2024-09-14,Sevilla,Getafe,1,0
+2024-25,2024-09-15,Atlético de Madrid,Valencia,3,0
+2024-25,2024-09-15,Celta,Valladolid,3,1
+2024-25,2024-09-15,Girona,Barcelona,1,4
+2024-25,2024-09-15,Las Palmas,Athletic Club,2,3
+2024-25,2024-09-16,Rayo Vallecano,Osasuna,3,1
+2024-25,2024-09-17,Mallorca,Real Sociedad,1,0
+2024-25,2024-09-18,Real Betis,Getafe,2,1
+2024-25,2024-09-19,Leganés,Athletic Club,0,2
+2024-25,2024-09-20,Alavés,Sevilla,2,1
+2024-25,2024-09-21,Osasuna,Las Palmas,2,1
+2024-25,2024-09-21,Real Madrid,Espanyol,4,1
+2024-25,2024-09-21,Valencia,Girona,2,0
+2024-25,2024-09-21,Valladolid,Real Sociedad,0,0
+2024-25,2024-09-22,Athletic Club,Celta,3,1
+2024-25,2024-09-22,Getafe,Leganés,1,1
+2024-25,2024-09-22,Rayo Vallecano,Atlético de Madrid,1,1
+2024-25,2024-09-22,Villarreal,Barcelona,1,5
+2024-25,2024-09-23,Real Betis,Mallorca,1,2
+2024-25,2024-09-24,Real Madrid,Alavés,3,2
+2024-25,2024-09-24,Sevilla,Valladolid,2,1
+2024-25,2024-09-24,Valencia,Osasuna,0,0
+2024-25,2024-09-25,Barcelona,Getafe,1,0
+2024-25,2024-09-25,Girona,Rayo Vallecano,0,0
+2024-25,2024-09-26,Celta,Atlético de Madrid,0,1
+2024-25,2024-09-26,Espanyol,Villarreal,1,2
+2024-25,2024-09-26,Las Palmas,Real Betis,1,1
+2024-25,2024-09-27,Valladolid,Mallorca,1,2
+2024-25,2024-09-28,Getafe,Alavés,2,0
+2024-25,2024-09-28,Osasuna,Barcelona,4,2
+2024-25,2024-09-28,Rayo Vallecano,Leganés,1,1
+2024-25,2024-09-28,Real Sociedad,Valencia,3,0
+2024-25,2024-09-29,Athletic Club,Sevilla,1,1
+2024-25,2024-09-29,Atlético de Madrid,Real Madrid,1,1
+2024-25,2024-09-29,Celta,Girona,1,1
+2024-25,2024-09-29,Real Betis,Espanyol,1,0
+2024-25,2024-09-30,Villarreal,Las Palmas,3,1
+2024-25,2024-10-04,Leganés,Valencia,0,0
+2024-25,2024-10-05,Espanyol,Mallorca,2,1
+2024-25,2024-10-05,Getafe,Osasuna,1,1
+2024-25,2024-10-05,Las Palmas,Celta,0,1
+2024-25,2024-10-05,Real Madrid,Villarreal,2,0
+2024-25,2024-10-05,Valladolid,Rayo Vallecano,1,2
+2024-25,2024-10-06,Alavés,Barcelona,0,3
+2024-25,2024-10-06,Girona,Athletic Club,2,1
+2024-25,2024-10-06,Real Sociedad,Atlético de Madrid,1,1
+2024-25,2024-10-06,Sevilla,Real Betis,1,0
+2024-25,2024-10-18,Alavés,Valladolid,2,3
+2024-25,2024-10-19,Athletic Club,Espanyol,4,1
+2024-25,2024-10-19,Celta,Real Madrid,1,2
+2024-25,2024-10-19,Girona,Real Sociedad,0,1
+2024-25,2024-10-19,Osasuna,Real Betis,1,2
+2024-25,2024-10-20,Atlético de Madrid,Leganés,3,1
+2024-25,2024-10-20,Barcelona,Sevilla,5,1
+2024-25,2024-10-20,Mallorca,Rayo Vallecano,1,0
+2024-25,2024-10-20,Villarreal,Getafe,1,1
+2024-25,2024-10-21,Valencia,Las Palmas,2,3
+2024-25,2024-10-25,Espanyol,Sevilla,0,2
+2024-25,2024-10-26,Las Palmas,Girona,1,0
+2024-25,2024-10-26,Rayo Vallecano,Alavés,1,0
+2024-25,2024-10-26,Real Madrid,Barcelona,0,4
+2024-25,2024-10-26,Valladolid,Villarreal,1,2
+2024-25,2024-10-27,Getafe,Valencia,1,1
+2024-25,2024-10-27,Leganés,Celta,3,0
+2024-25,2024-10-27,Real Betis,Atlético de Madrid,1,0
+2024-25,2024-10-27,Real Sociedad,Osasuna,0,2
+2024-25,2024-10-28,Mallorca,Athletic Club,0,0
+2024-25,2024-11-01,Alavés,Mallorca,1,0
+2024-25,2024-11-02,Girona,Leganés,4,3
+2024-25,2024-11-02,Osasuna,Valladolid,1,0
+2024-25,2024-11-03,Athletic Club,Real Betis,1,1
+2024-25,2024-11-03,Atlético de Madrid,Las Palmas,2,0
+2024-25,2024-11-03,Barcelona,Espanyol,3,1
+2024-25,2024-11-03,Sevilla,Real Sociedad,0,2
+2024-25,2024-11-04,Celta,Getafe,1,0
+2024-25,2024-11-08,Rayo Vallecano,Las Palmas,1,3
+2024-25,2024-11-09,Leganés,Sevilla,1,0
+2024-25,2024-11-09,Real Madrid,Osasuna,4,0
+2024-25,2024-11-09,Villarreal,Alavés,3,0
+2024-25,2024-11-10,Getafe,Girona,0,1
+2024-25,2024-11-10,Mallorca,Atlético de Madrid,0,1
+2024-25,2024-11-10,Real Betis,Celta,2,2
+2024-25,2024-11-10,Real Sociedad,Barcelona,1,0
+2024-25,2024-11-10,Valladolid,Athletic Club,1,1
+2024-25,2024-11-22,Getafe,Valladolid,2,0
+2024-25,2024-11-23,Atlético de Madrid,Alavés,2,1
+2024-25,2024-11-23,Celta,Barcelona,2,2
+2024-25,2024-11-23,Girona,Espanyol,4,1
+2024-25,2024-11-23,Las Palmas,Mallorca,2,3
+2024-25,2024-11-23,Valencia,Real Betis,4,2
+2024-25,2024-11-24,Athletic Club,Real Sociedad,1,0
+2024-25,2024-11-24,Leganés,Real Madrid,0,3
+2024-25,2024-11-24,Osasuna,Villarreal,2,2
+2024-25,2024-11-24,Sevilla,Rayo Vallecano,1,0
+2024-25,2024-11-29,Mallorca,Valencia,2,1
+2024-25,2024-11-30,Alavés,Leganés,1,1
+2024-25,2024-11-30,Barcelona,Las Palmas,1,2
+2024-25,2024-11-30,Espanyol,Celta,3,1
+2024-25,2024-11-30,Valladolid,Atlético de Madrid,0,5
+2024-25,2024-12-01,Rayo Vallecano,Athletic Club,1,2
+2024-25,2024-12-01,Real Madrid,Getafe,2,0
+2024-25,2024-12-01,Real Sociedad,Real Betis,2,0
+2024-25,2024-12-01,Villarreal,Girona,2,2
+2024-25,2024-12-02,Sevilla,Osasuna,1,1
+2024-25,2024-12-03,Mallorca,Barcelona,1,5
+2024-25,2024-12-04,Athletic Club,Real Madrid,2,1
+2024-25,2024-12-06,Celta,Mallorca,2,0
+2024-25,2024-12-07,Girona,Real Madrid,0,3
+2024-25,2024-12-07,Las Palmas,Valladolid,2,1
+2024-25,2024-12-07,Real Betis,Barcelona,2,2
+2024-25,2024-12-07,Valencia,Rayo Vallecano,0,1
+2024-25,2024-12-08,Athletic Club,Villarreal,2,0
+2024-25,2024-12-08,Atlético de Madrid,Sevilla,4,3
+2024-25,2024-12-08,Leganés,Real Sociedad,0,3
+2024-25,2024-12-08,Osasuna,Alavés,2,2
+2024-25,2024-12-09,Getafe,Espanyol,1,0
+2024-25,2024-12-13,Valladolid,Valencia,1,0
+2024-25,2024-12-14,Espanyol,Osasuna,0,0
+2024-25,2024-12-14,Mallorca,Girona,2,1
+2024-25,2024-12-14,Rayo Vallecano,Real Madrid,3,3
+2024-25,2024-12-14,Sevilla,Celta,1,0
+2024-25,2024-12-15,Alavés,Athletic Club,1,1
+2024-25,2024-12-15,Atlético de Madrid,Getafe,1,0
+2024-25,2024-12-15,Barcelona,Leganés,0,1
+2024-25,2024-12-15,Real Sociedad,Las Palmas,0,0
+2024-25,2024-12-15,Villarreal,Real Betis,1,2
+2024-25,2024-12-18,Espanyol,Valencia,1,1
+2024-25,2024-12-18,Villarreal,Rayo Vallecano,1,1
+2024-25,2024-12-20,Girona,Valladolid,3,0
+2024-25,2024-12-21,Barcelona,Atlético de Madrid,1,2
+2024-25,2024-12-21,Celta,Real Sociedad,2,0
+2024-25,2024-12-21,Getafe,Mallorca,0,1
+2024-25,2024-12-21,Osasuna,Athletic Club,1,2
+2024-25,2024-12-22,Las Palmas,Espanyol,1,0
+2024-25,2024-12-22,Leganés,Villarreal,2,5
+2024-25,2024-12-22,Real Betis,Rayo Vallecano,1,1
+2024-25,2024-12-22,Real Madrid,Sevilla,4,2
+2024-25,2024-12-22,Valencia,Alavés,2,2
+2024-25,2025-01-03,Valencia,Real Madrid,1,2
+2024-25,2025-01-10,Rayo Vallecano,Celta,2,1
+2024-25,2025-01-11,Alavés,Girona,0,1
+2024-25,2025-01-11,Espanyol,Leganés,1,1
+2024-25,2025-01-11,Sevilla,Valencia,1,1
+2024-25,2025-01-11,Valladolid,Real Betis,1,0
+2024-25,2025-01-12,Atlético de Madrid,Osasuna,1,0
+2024-25,2025-01-12,Las Palmas,Getafe,1,2
+2024-25,2025-01-13,Real Sociedad,Villarreal,1,0
+2024-25,2025-01-17,Espanyol,Valladolid,2,1
+2024-25,2025-01-18,Getafe,Barcelona,1,1
+2024-25,2025-01-18,Girona,Sevilla,1,2
+2024-25,2025-01-18,Leganés,Atlético de Madrid,1,0
+2024-25,2025-01-18,Real Betis,Alavés,1,3
+2024-25,2025-01-19,Celta,Athletic Club,1,2
+2024-25,2025-01-19,Osasuna,Rayo Vallecano,1,1
+2024-25,2025-01-19,Real Madrid,Las Palmas,4,1
+2024-25,2025-01-19,Valencia,Real Sociedad,1,0
+2024-25,2025-01-20,Villarreal,Mallorca,4,0
+2024-25,2025-01-24,Las Palmas,Osasuna,1,1
+2024-25,2025-01-25,Atlético de Madrid,Villarreal,1,1
+2024-25,2025-01-25,Mallorca,Real Betis,0,1
+2024-25,2025-01-25,Sevilla,Espanyol,1,1
+2024-25,2025-01-25,Valladolid,Real Madrid,0,3
+2024-25,2025-01-26,Athletic Club,Leganés,0,0
+2024-25,2025-01-26,Barcelona,Valencia,7,1
+2024-25,2025-01-26,Rayo Vallecano,Girona,2,1
+2024-25,2025-01-26,Real Sociedad,Getafe,0,3
+2024-25,2025-01-27,Alavés,Celta,1,1
+2024-25,2025-01-31,Leganés,Rayo Vallecano,0,1
+2024-25,2025-02-01,Atlético de Madrid,Mallorca,2,0
+2024-25,2025-02-01,Espanyol,Real Madrid,1,0
+2024-25,2025-02-01,Getafe,Sevilla,0,0
+2024-25,2025-02-01,Villarreal,Valladolid,5,1
+2024-25,2025-02-02,Barcelona,Alavés,1,0
+2024-25,2025-02-02,Osasuna,Real Sociedad,2,1
+2024-25,2025-02-02,Real Betis,Athletic Club,2,2
+2024-25,2025-02-02,Valencia,Celta,2,1
+2024-25,2025-02-03,Girona,Las Palmas,2,1
+2024-25,2025-02-07,Rayo Vallecano,Valladolid,1,0
+2024-25,2025-02-08,Athletic Club,Girona,3,0
+2024-25,2025-02-08,Celta,Real Betis,3,2
+2024-25,2025-02-08,Las Palmas,Villarreal,1,2
+2024-25,2025-02-08,Real Madrid,Atlético de Madrid,1,1
+2024-25,2025-02-09,Alavés,Getafe,0,1
+2024-25,2025-02-09,Real Sociedad,Espanyol,2,1
+2024-25,2025-02-09,Sevilla,Barcelona,1,4
+2024-25,2025-02-09,Valencia,Leganés,2,0
+2024-25,2025-02-10,Mallorca,Osasuna,1,1
+2024-25,2025-02-14,Girona,Getafe,1,2
+2024-25,2025-02-15,Atlético de Madrid,Celta,1,1
+2024-25,2025-02-15,Leganés,Alavés,3,3
+2024-25,2025-02-15,Osasuna,Real Madrid,1,1
+2024-25,2025-02-15,Villarreal,Valencia,1,1
+2024-25,2025-02-16,Espanyol,Athletic Club,1,1
+2024-25,2025-02-16,Mallorca,Las Palmas,3,1
+2024-25,2025-02-16,Real Betis,Real Sociedad,3,0
+2024-25,2025-02-16,Valladolid,Sevilla,0,4
+2024-25,2025-02-17,Barcelona,Rayo Vallecano,1,0
+2024-25,2025-02-21,Celta,Osasuna,1,0
+2024-25,2025-02-22,Alavés,Espanyol,0,1
+2024-25,2025-02-22,Las Palmas,Barcelona,0,2
+2024-25,2025-02-22,Rayo Vallecano,Villarreal,0,1
+2024-25,2025-02-22,Valencia,Atlético de Madrid,0,3
+2024-25,2025-02-23,Athletic Club,Valladolid,7,1
+2024-25,2025-02-23,Getafe,Real Betis,1,2
+2024-25,2025-02-23,Real Madrid,Girona,2,0
+2024-25,2025-02-23,Real Sociedad,Leganés,3,0
+2024-25,2025-02-24,Sevilla,Mallorca,1,1
+2024-25,2025-02-28,Valladolid,Las Palmas,1,1
+2024-25,2025-03-01,Atlético de Madrid,Athletic Club,1,0
+2024-25,2025-03-01,Girona,Celta,2,2
+2024-25,2025-03-01,Rayo Vallecano,Sevilla,1,1
+2024-25,2025-03-01,Real Betis,Real Madrid,2,1
+2024-25,2025-03-02,Barcelona,Real Sociedad,4,0
+2024-25,2025-03-02,Leganés,Getafe,1,0
+2024-25,2025-03-02,Mallorca,Alavés,1,1
+2024-25,2025-03-02,Osasuna,Valencia,3,3
+2024-25,2025-03-08,Alavés,Villarreal,1,0
+2024-25,2025-03-08,Celta,Leganés,2,1
+2024-25,2025-03-08,Valencia,Valladolid,2,1
+2024-25,2025-03-09,Athletic Club,Mallorca,1,1
+2024-25,2025-03-09,Getafe,Atlético de Madrid,2,1
+2024-25,2025-03-09,Real Betis,Las Palmas,1,0
+2024-25,2025-03-09,Real Madrid,Rayo Vallecano,2,1
+2024-25,2025-03-09,Real Sociedad,Sevilla,0,1
+2024-25,2025-03-10,Espanyol,Girona,1,1
+2024-25,2025-03-14,Las Palmas,Alavés,2,2
+2024-25,2025-03-15,Girona,Valencia,1,1
+2024-25,2025-03-15,Mallorca,Espanyol,2,1
+2024-25,2025-03-15,Valladolid,Celta,0,1
+2024-25,2025-03-15,Villarreal,Real Madrid,1,2
+2024-25,2025-03-16,Atlético de Madrid,Barcelona,2,4
+2024-25,2025-03-16,Leganés,Real Betis,2,3
+2024-25,2025-03-16,Osasuna,Getafe,1,2
+2024-25,2025-03-16,Rayo Vallecano,Real Sociedad,2,2
+2024-25,2025-03-16,Sevilla,Athletic Club,0,1
+2024-25,2025-03-27,Barcelona,Osasuna,3,0
+2024-25,2025-03-29,Alavés,Rayo Vallecano,0,2
+2024-25,2025-03-29,Espanyol,Atlético de Madrid,1,1
+2024-25,2025-03-29,Real Madrid,Leganés,3,2
+2024-25,2025-03-29,Real Sociedad,Valladolid,2,1
+2024-25,2025-03-30,Athletic Club,Osasuna,0,0
+2024-25,2025-03-30,Barcelona,Girona,4,1
+2024-25,2025-03-30,Getafe,Villarreal,1,2
+2024-25,2025-03-30,Real Betis,Sevilla,2,1
+2024-25,2025-03-30,Valencia,Mallorca,1,0
+2024-25,2025-03-31,Celta,Las Palmas,1,1
+2024-25,2025-04-04,Rayo Vallecano,Espanyol,0,4
+2024-25,2025-04-05,Barcelona,Real Betis,1,1
+2024-25,2025-04-05,Girona,Alavés,0,1
+2024-25,2025-04-05,Mallorca,Celta,1,2
+2024-25,2025-04-05,Real Madrid,Valencia,1,2
+2024-25,2025-04-06,Las Palmas,Real Sociedad,1,3
+2024-25,2025-04-06,Sevilla,Atlético de Madrid,1,2
+2024-25,2025-04-06,Valladolid,Getafe,0,4
+2024-25,2025-04-06,Villarreal,Athletic Club,0,0
+2024-25,2025-04-07,Leganés,Osasuna,1,1
+2024-25,2025-04-11,Valencia,Sevilla,1,0
+2024-25,2025-04-12,Celta,Espanyol,0,2
+2024-25,2025-04-12,Getafe,Las Palmas,1,3
+2024-25,2025-04-12,Leganés,Barcelona,0,1
+2024-25,2025-04-12,Real Sociedad,Mallorca,0,2
+2024-25,2025-04-13,Alavés,Real Madrid,0,1
+2024-25,2025-04-13,Athletic Club,Rayo Vallecano,3,1
+2024-25,2025-04-13,Osasuna,Girona,2,1
+2024-25,2025-04-13,Real Betis,Villarreal,1,2
+2024-25,2025-04-14,Atlético de Madrid,Valladolid,4,2
+2024-25,2025-04-18,Espanyol,Getafe,1,0
+2024-25,2025-04-19,Barcelona,Celta,4,3
+2024-25,2025-04-19,Las Palmas,Atlético de Madrid,1,0
+2024-25,2025-04-19,Mallorca,Leganés,0,0
+2024-25,2025-04-19,Rayo Vallecano,Valencia,1,1
+2024-25,2025-04-20,Real Madrid,Athletic Club,1,0
+2024-25,2025-04-20,Sevilla,Alavés,1,1
+2024-25,2025-04-20,Valladolid,Osasuna,2,3
+2024-25,2025-04-20,Villarreal,Real Sociedad,2,2
+2024-25,2025-04-21,Girona,Real Betis,1,3
+2024-25,2025-04-22,Barcelona,Mallorca,1,0
+2024-25,2025-04-22,Valencia,Espanyol,1,1
+2024-25,2025-04-23,Alavés,Real Sociedad,1,0
+2024-25,2025-04-23,Athletic Club,Las Palmas,1,0
+2024-25,2025-04-23,Celta,Villarreal,3,0
+2024-25,2025-04-23,Getafe,Real Madrid,0,1
+2024-25,2025-04-24,Atlético de Madrid,Rayo Vallecano,3,0
+2024-25,2025-04-24,Leganés,Girona,1,1
+2024-25,2025-04-24,Osasuna,Sevilla,1,0
+2024-25,2025-04-24,Real Betis,Valladolid,5,1
+2024-25,2025-04-27,Villarreal,Espanyol,1,0
+2024-25,2025-05-02,Rayo Vallecano,Getafe,1,0
+2024-25,2025-05-03,Alavés,Atlético de Madrid,0,0
+2024-25,2025-05-03,Las Palmas,Valencia,2,3
+2024-25,2025-05-03,Valladolid,Barcelona,1,2
+2024-25,2025-05-03,Villarreal,Osasuna,4,2
+2024-25,2025-05-04,Espanyol,Real Betis,1,2
+2024-25,2025-05-04,Real Madrid,Celta,3,2
+2024-25,2025-05-04,Real Sociedad,Athletic Club,0,0
+2024-25,2025-05-04,Sevilla,Leganés,2,2
+2024-25,2025-05-05,Girona,Mallorca,1,0
+2024-25,2025-05-09,Las Palmas,Rayo Vallecano,0,1
+2024-25,2025-05-10,Atlético de Madrid,Real Sociedad,4,0
+2024-25,2025-05-10,Celta,Sevilla,3,2
+2024-25,2025-05-10,Girona,Villarreal,0,1
+2024-25,2025-05-10,Mallorca,Valladolid,2,1
+2024-25,2025-05-10,Valencia,Getafe,3,0
+2024-25,2025-05-11,Athletic Club,Alavés,1,0
+2024-25,2025-05-11,Barcelona,Real Madrid,4,3
+2024-25,2025-05-11,Leganés,Espanyol,3,2
+2024-25,2025-05-11,Real Betis,Osasuna,1,1
+2024-25,2025-05-13,Real Sociedad,Celta,0,1
+2024-25,2025-05-13,Sevilla,Las Palmas,1,0
+2024-25,2025-05-13,Valladolid,Girona,0,1
+2024-25,2025-05-14,Alavés,Valencia,1,0
+2024-25,2025-05-14,Real Madrid,Mallorca,2,1
+2024-25,2025-05-14,Villarreal,Leganés,3,0
+2024-25,2025-05-15,Espanyol,Barcelona,0,2
+2024-25,2025-05-15,Getafe,Athletic Club,0,2
+2024-25,2025-05-15,Osasuna,Atlético de Madrid,2,0
+2024-25,2025-05-15,Rayo Vallecano,Real Betis,2,2
+2024-25,2025-05-18,Atlético de Madrid,Real Betis,4,1
+2024-25,2025-05-18,Barcelona,Villarreal,2,3
+2024-25,2025-05-18,Celta,Rayo Vallecano,1,2
+2024-25,2025-05-18,Las Palmas,Leganés,0,1
+2024-25,2025-05-18,Mallorca,Getafe,1,2
+2024-25,2025-05-18,Osasuna,Espanyol,2,0
+2024-25,2025-05-18,Real Sociedad,Girona,3,2
+2024-25,2025-05-18,Sevilla,Real Madrid,0,2
+2024-25,2025-05-18,Valencia,Athletic Club,0,1
+2024-25,2025-05-18,Valladolid,Alavés,0,1
+2024-25,2025-05-23,Real Betis,Valencia,1,1
+2024-25,2025-05-24,Alavés,Osasuna,1,1
+2024-25,2025-05-24,Espanyol,Las Palmas,2,0
+2024-25,2025-05-24,Getafe,Celta,1,2
+2024-25,2025-05-24,Leganés,Valladolid,3,0
+2024-25,2025-05-24,Rayo Vallecano,Mallorca,0,0
+2024-25,2025-05-24,Real Madrid,Real Sociedad,2,0
+2024-25,2025-05-25,Athletic Club,Barcelona,0,3
+2024-25,2025-05-25,Girona,Atlético de Madrid,0,4
+2024-25,2025-05-25,Villarreal,Sevilla,4,2
+2025-26,2025-08-15,Girona,Rayo Vallecano,1,3
+2025-26,2025-08-15,Villarreal,Oviedo,2,0
+2025-26,2025-08-16,Alavés,Levante,2,1
+2025-26,2025-08-16,Mallorca,Barcelona,0,3
+2025-26,2025-08-16,Valencia,Real Sociedad,1,1
+2025-26,2025-08-17,Athletic Club,Sevilla,3,2
+2025-26,2025-08-17,Celta,Getafe,0,2
+2025-26,2025-08-17,Espanyol,Atlético de Madrid,2,1
+2025-26,2025-08-18,Elche,Real Betis,1,1
+2025-26,2025-08-19,Real Madrid,Osasuna,1,0
+2025-26,2025-08-22,Real Betis,Alavés,1,0
+2025-26,2025-08-23,Atlético de Madrid,Elche,1,1
+2025-26,2025-08-23,Levante,Barcelona,2,3
+2025-26,2025-08-23,Mallorca,Celta,1,1
+2025-26,2025-08-24,Osasuna,Valencia,1,0
+2025-26,2025-08-24,Oviedo,Real Madrid,0,3
+2025-26,2025-08-24,Real Sociedad,Espanyol,2,2
+2025-26,2025-08-24,Villarreal,Girona,5,0
+2025-26,2025-08-25,Athletic Club,Rayo Vallecano,1,0
+2025-26,2025-08-25,Sevilla,Getafe,1,2
+2025-26,2025-08-27,Celta,Real Betis,1,1
+2025-26,2025-08-29,Elche,Levante,2,0
+2025-26,2025-08-29,Valencia,Getafe,3,0
+2025-26,2025-08-30,Alavés,Atlético de Madrid,1,1
+2025-26,2025-08-30,Girona,Sevilla,0,2
+2025-26,2025-08-30,Oviedo,Real Sociedad,1,0
+2025-26,2025-08-30,Real Madrid,Mallorca,2,1
+2025-26,2025-08-31,Celta,Villarreal,1,1
+2025-26,2025-08-31,Espanyol,Osasuna,1,0
+2025-26,2025-08-31,Rayo Vallecano,Barcelona,1,1
+2025-26,2025-08-31,Real Betis,Athletic Club,1,2
+2025-26,2025-09-12,Sevilla,Elche,2,2
+2025-26,2025-09-13,Athletic Club,Alavés,0,1
+2025-26,2025-09-13,Atlético de Madrid,Villarreal,2,0
+2025-26,2025-09-13,Getafe,Oviedo,2,0
+2025-26,2025-09-13,Real Sociedad,Real Madrid,1,2
+2025-26,2025-09-14,Barcelona,Valencia,6,0
+2025-26,2025-09-14,Celta,Girona,1,1
+2025-26,2025-09-14,Levante,Real Betis,2,2
+2025-26,2025-09-14,Osasuna,Rayo Vallecano,2,0
+2025-26,2025-09-15,Espanyol,Mallorca,3,2
+2025-26,2025-09-19,Real Betis,Real Sociedad,3,1
+2025-26,2025-09-20,Alavés,Sevilla,1,2
+2025-26,2025-09-20,Girona,Levante,0,4
+2025-26,2025-09-20,Real Madrid,Espanyol,2,0
+2025-26,2025-09-20,Valencia,Athletic Club,2,0
+2025-26,2025-09-20,Villarreal,Osasuna,2,1
+2025-26,2025-09-21,Barcelona,Getafe,3,0
+2025-26,2025-09-21,Elche,Oviedo,1,0
+2025-26,2025-09-21,Mallorca,Atlético de Madrid,1,1
+2025-26,2025-09-21,Rayo Vallecano,Celta,1,1
+2025-26,2025-09-23,Athletic Club,Girona,1,1
+2025-26,2025-09-23,Espanyol,Valencia,2,2
+2025-26,2025-09-23,Levante,Real Madrid,1,4
+2025-26,2025-09-23,Sevilla,Villarreal,1,2
+2025-26,2025-09-24,Atlético de Madrid,Rayo Vallecano,3,2
+2025-26,2025-09-24,Getafe,Alavés,1,1
+2025-26,2025-09-24,Real Sociedad,Mallorca,1,0
+2025-26,2025-09-25,Osasuna,Elche,1,1
+2025-26,2025-09-25,Oviedo,Barcelona,1,3
+2025-26,2025-09-26,Girona,Espanyol,0,0
+2025-26,2025-09-27,Atlético de Madrid,Real Madrid,5,2
+2025-26,2025-09-27,Getafe,Levante,1,1
+2025-26,2025-09-27,Mallorca,Alavés,1,0
+2025-26,2025-09-27,Villarreal,Athletic Club,1,0
+2025-26,2025-09-28,Barcelona,Real Sociedad,2,1
+2025-26,2025-09-28,Elche,Celta,2,1
+2025-26,2025-09-28,Rayo Vallecano,Sevilla,0,1
+2025-26,2025-09-28,Real Betis,Osasuna,2,0
+2025-26,2025-09-30,Valencia,Oviedo,1,2
+2025-26,2025-10-03,Osasuna,Getafe,2,1
+2025-26,2025-10-04,Athletic Club,Mallorca,2,1
+2025-26,2025-10-04,Girona,Valencia,2,1
+2025-26,2025-10-04,Oviedo,Levante,0,2
+2025-26,2025-10-04,Real Madrid,Villarreal,3,1
+2025-26,2025-10-05,Alavés,Elche,3,1
+2025-26,2025-10-05,Celta,Atlético de Madrid,1,1
+2025-26,2025-10-05,Espanyol,Real Betis,1,2
+2025-26,2025-10-05,Real Sociedad,Rayo Vallecano,0,1
+2025-26,2025-10-05,Sevilla,Barcelona,4,1
+2025-26,2025-10-17,Oviedo,Espanyol,0,2
+2025-26,2025-10-18,Atlético de Madrid,Osasuna,1,0
+2025-26,2025-10-18,Barcelona,Girona,2,1
+2025-26,2025-10-18,Sevilla,Mallorca,1,3
+2025-26,2025-10-18,Villarreal,Real Betis,2,2
+2025-26,2025-10-19,Celta,Real Sociedad,1,1
+2025-26,2025-10-19,Elche,Athletic Club,0,0
+2025-26,2025-10-19,Getafe,Real Madrid,0,1
+2025-26,2025-10-19,Levante,Rayo Vallecano,0,3
+2025-26,2025-10-20,Alavés,Valencia,0,0
+2025-26,2025-10-24,Real Sociedad,Sevilla,2,1
+2025-26,2025-10-25,Athletic Club,Getafe,0,1
+2025-26,2025-10-25,Espanyol,Elche,1,0
+2025-26,2025-10-25,Girona,Oviedo,3,3
+2025-26,2025-10-25,Valencia,Villarreal,0,2
+2025-26,2025-10-26,Mallorca,Levante,1,1
+2025-26,2025-10-26,Osasuna,Celta,2,3
+2025-26,2025-10-26,Rayo Vallecano,Alavés,1,0
+2025-26,2025-10-26,Real Madrid,Barcelona,2,1
+2025-26,2025-10-27,Real Betis,Atlético de Madrid,0,2
+2025-26,2025-10-31,Getafe,Girona,2,1
+2025-26,2025-11-01,Atlético de Madrid,Sevilla,3,0
+2025-26,2025-11-01,Real Madrid,Valencia,4,0
+2025-26,2025-11-01,Real Sociedad,Athletic Club,3,2
+2025-26,2025-11-01,Villarreal,Rayo Vallecano,4,0
+2025-26,2025-11-02,Alavés,Espanyol,2,1
+2025-26,2025-11-02,Barcelona,Elche,3,1
+2025-26,2025-11-02,Levante,Celta,1,2
+2025-26,2025-11-02,Real Betis,Mallorca,3,0
+2025-26,2025-11-03,Oviedo,Osasuna,0,0
+2025-26,2025-11-07,Elche,Real Sociedad,1,1
+2025-26,2025-11-08,Atlético de Madrid,Levante,3,1
+2025-26,2025-11-08,Espanyol,Villarreal,0,2
+2025-26,2025-11-08,Girona,Alavés,1,0
+2025-26,2025-11-08,Sevilla,Osasuna,1,0
+2025-26,2025-11-09,Athletic Club,Oviedo,1,0
+2025-26,2025-11-09,Celta,Barcelona,2,4
+2025-26,2025-11-09,Mallorca,Getafe,1,0
+2025-26,2025-11-09,Rayo Vallecano,Real Madrid,0,0
+2025-26,2025-11-09,Valencia,Real Betis,1,1
+2025-26,2025-11-21,Valencia,Levante,1,0
+2025-26,2025-11-22,Alavés,Celta,0,1
+2025-26,2025-11-22,Barcelona,Athletic Club,4,0
+2025-26,2025-11-22,Osasuna,Real Sociedad,1,3
+2025-26,2025-11-22,Villarreal,Mallorca,2,1
+2025-26,2025-11-23,Elche,Real Madrid,2,2
+2025-26,2025-11-23,Getafe,Atlético de Madrid,0,1
+2025-26,2025-11-23,Oviedo,Rayo Vallecano,0,0
+2025-26,2025-11-23,Real Betis,Girona,1,1
+2025-26,2025-11-24,Espanyol,Sevilla,2,1
+2025-26,2025-11-28,Getafe,Elche,1,0
+2025-26,2025-11-29,Atlético de Madrid,Oviedo,2,0
+2025-26,2025-11-29,Barcelona,Alavés,3,1
+2025-26,2025-11-29,Levante,Athletic Club,0,2
+2025-26,2025-11-29,Mallorca,Osasuna,2,2
+2025-26,2025-11-30,Celta,Espanyol,0,1
+2025-26,2025-11-30,Girona,Real Madrid,1,1
+2025-26,2025-11-30,Real Sociedad,Villarreal,2,3
+2025-26,2025-11-30,Sevilla,Real Betis,0,2
+2025-26,2025-12-01,Rayo Vallecano,Valencia,1,1
+2025-26,2025-12-02,Barcelona,Atlético de Madrid,3,1
+2025-26,2025-12-03,Athletic Club,Real Madrid,0,3
+2025-26,2025-12-05,Oviedo,Mallorca,0,0
+2025-26,2025-12-06,Alavés,Real Sociedad,1,0
+2025-26,2025-12-06,Athletic Club,Atlético de Madrid,1,0
+2025-26,2025-12-06,Real Betis,Barcelona,3,5
+2025-26,2025-12-06,Villarreal,Getafe,2,0
+2025-26,2025-12-07,Elche,Girona,3,0
+2025-26,2025-12-07,Espanyol,Rayo Vallecano,1,0
+2025-26,2025-12-07,Real Madrid,Celta,0,2
+2025-26,2025-12-07,Valencia,Sevilla,1,1
+2025-26,2025-12-08,Osasuna,Levante,2,0
+2025-26,2025-12-12,Real Sociedad,Girona,1,2
+2025-26,2025-12-13,Atlético de Madrid,Valencia,2,1
+2025-26,2025-12-13,Barcelona,Osasuna,2,0
+2025-26,2025-12-13,Getafe,Espanyol,0,1
+2025-26,2025-12-13,Mallorca,Elche,3,1
+2025-26,2025-12-14,Alavés,Real Madrid,1,2
+2025-26,2025-12-14,Celta,Athletic Club,2,0
+2025-26,2025-12-14,Sevilla,Oviedo,4,0
+2025-26,2025-12-15,Rayo Vallecano,Real Betis,0,0
+2025-26,2025-12-19,Valencia,Mallorca,1,1
+2025-26,2025-12-20,Levante,Real Sociedad,1,1
+2025-26,2025-12-20,Osasuna,Alavés,3,0
+2025-26,2025-12-20,Oviedo,Celta,0,0
+2025-26,2025-12-20,Real Madrid,Sevilla,2,0
+2025-26,2025-12-21,Elche,Rayo Vallecano,4,0
+2025-26,2025-12-21,Girona,Atlético de Madrid,0,3
+2025-26,2025-12-21,Real Betis,Getafe,4,0
+2025-26,2025-12-21,Villarreal,Barcelona,0,2
+2025-26,2025-12-22,Athletic Club,Espanyol,1,2
+2025-26,2026-01-02,Rayo Vallecano,Getafe,1,1
+2025-26,2026-01-03,Celta,Valencia,4,1
+2025-26,2026-01-03,Elche,Villarreal,1,3
+2025-26,2026-01-03,Espanyol,Barcelona,0,2
+2025-26,2026-01-03,Osasuna,Athletic Club,1,1
+2025-26,2026-01-04,Alavés,Oviedo,1,1
+2025-26,2026-01-04,Mallorca,Girona,1,2
+2025-26,2026-01-04,Real Madrid,Real Betis,5,1
+2025-26,2026-01-04,Real Sociedad,Atlético de Madrid,1,1
+2025-26,2026-01-04,Sevilla,Levante,0,3
+2025-26,2026-01-09,Getafe,Real Sociedad,1,2
+2025-26,2026-01-10,Girona,Osasuna,1,0
+2025-26,2026-01-10,Oviedo,Real Betis,1,1
+2025-26,2026-01-10,Valencia,Elche,1,1
+2025-26,2026-01-10,Villarreal,Alavés,3,1
+2025-26,2026-01-11,Levante,Espanyol,1,1
+2025-26,2026-01-11,Rayo Vallecano,Mallorca,2,1
+2025-26,2026-01-12,Sevilla,Celta,0,1
+2025-26,2026-01-16,Espanyol,Girona,0,2
+2025-26,2026-01-17,Mallorca,Athletic Club,3,2
+2025-26,2026-01-17,Osasuna,Oviedo,3,2
+2025-26,2026-01-17,Real Betis,Villarreal,2,0
+2025-26,2026-01-17,Real Madrid,Levante,2,0
+2025-26,2026-01-18,Atlético de Madrid,Alavés,1,0
+2025-26,2026-01-18,Celta,Rayo Vallecano,3,0
+2025-26,2026-01-18,Getafe,Valencia,0,1
+2025-26,2026-01-18,Real Sociedad,Barcelona,2,1
+2025-26,2026-01-19,Elche,Sevilla,2,2
+2025-26,2026-01-23,Levante,Elche,3,2
+2025-26,2026-01-24,Rayo Vallecano,Osasuna,1,3
+2025-26,2026-01-24,Sevilla,Athletic Club,2,1
+2025-26,2026-01-24,Valencia,Espanyol,3,2
+2025-26,2026-01-24,Villarreal,Real Madrid,0,2
+2025-26,2026-01-25,Alavés,Real Betis,2,1
+2025-26,2026-01-25,Atlético de Madrid,Mallorca,3,0
+2025-26,2026-01-25,Barcelona,Oviedo,3,0
+2025-26,2026-01-25,Real Sociedad,Celta,3,1
+2025-26,2026-01-26,Girona,Getafe,1,1
+2025-26,2026-01-30,Espanyol,Alavés,1,2
+2025-26,2026-01-31,Elche,Barcelona,1,3
+2025-26,2026-01-31,Levante,Atlético de Madrid,0,0
+2025-26,2026-01-31,Osasuna,Villarreal,2,2
+2025-26,2026-01-31,Oviedo,Girona,1,0
+2025-26,2026-02-01,Athletic Club,Real Sociedad,1,1
+2025-26,2026-02-01,Getafe,Celta,0,0
+2025-26,2026-02-01,Real Betis,Valencia,2,1
+2025-26,2026-02-01,Real Madrid,Rayo Vallecano,2,1
+2025-26,2026-02-02,Mallorca,Sevilla,4,1
+2025-26,2026-02-06,Celta,Osasuna,1,2
+2025-26,2026-02-07,Barcelona,Mallorca,3,0
+2025-26,2026-02-07,Real Sociedad,Elche,3,1
+2025-26,2026-02-08,Alavés,Getafe,0,2
+2025-26,2026-02-08,Athletic Club,Levante,4,2
+2025-26,2026-02-08,Atlético de Madrid,Real Betis,0,1
+2025-26,2026-02-08,Sevilla,Girona,1,1
+2025-26,2026-02-08,Valencia,Real Madrid,0,2
+2025-26,2026-02-09,Villarreal,Espanyol,4,1
+2025-26,2026-02-13,Elche,Osasuna,0,0
+2025-26,2026-02-14,Espanyol,Celta,2,2
+2025-26,2026-02-14,Getafe,Villarreal,2,1
+2025-26,2026-02-14,Real Madrid,Real Sociedad,4,1
+2025-26,2026-02-14,Sevilla,Alavés,1,1
+2025-26,2026-02-15,Levante,Valencia,0,2
+2025-26,2026-02-15,Mallorca,Real Betis,1,2
+2025-26,2026-02-15,Oviedo,Athletic Club,1,2
+2025-26,2026-02-15,Rayo Vallecano,Atlético de Madrid,3,0
+2025-26,2026-02-16,Girona,Barcelona,2,1
+2025-26,2026-02-18,Levante,Villarreal,0,1
+2025-26,2026-02-20,Athletic Club,Elche,2,1
+2025-26,2026-02-21,Atlético de Madrid,Espanyol,4,2
+2025-26,2026-02-21,Osasuna,Real Madrid,2,1
+2025-26,2026-02-21,Real Betis,Rayo Vallecano,1,1
+2025-26,2026-02-21,Real Sociedad,Oviedo,3,3
+2025-26,2026-02-22,Barcelona,Levante,3,0
+2025-26,2026-02-22,Celta,Mallorca,2,0
+2025-26,2026-02-22,Getafe,Sevilla,0,1
+2025-26,2026-02-22,Villarreal,Valencia,2,1
+2025-26,2026-02-23,Alavés,Girona,2,2
+2025-26,2026-02-27,Levante,Alavés,2,0
+2025-26,2026-02-28,Barcelona,Villarreal,4,1
+2025-26,2026-02-28,Mallorca,Real Sociedad,0,1
+2025-26,2026-02-28,Oviedo,Atlético de Madrid,0,1
+2025-26,2026-02-28,Rayo Vallecano,Athletic Club,1,1
+2025-26,2026-03-01,Elche,Espanyol,2,2
+2025-26,2026-03-01,Girona,Celta,1,2
+2025-26,2026-03-01,Real Betis,Sevilla,2,2
+2025-26,2026-03-01,Valencia,Osasuna,1,0
+2025-26,2026-03-02,Real Madrid,Getafe,0,1
+2025-26,2026-03-04,Rayo Vallecano,Oviedo,3,0
+2025-26,2026-03-06,Celta,Real Madrid,1,2
+2025-26,2026-03-07,Athletic Club,Barcelona,0,1
+2025-26,2026-03-07,Atlético de Madrid,Real Sociedad,3,2
+2025-26,2026-03-07,Levante,Girona,1,1
+2025-26,2026-03-07,Osasuna,Mallorca,2,2
+2025-26,2026-03-08,Getafe,Real Betis,2,0
+2025-26,2026-03-08,Sevilla,Rayo Vallecano,1,1
+2025-26,2026-03-08,Valencia,Alavés,3,2
+2025-26,2026-03-08,Villarreal,Elche,2,1
+2025-26,2026-03-09,Espanyol,Oviedo,1,1
+2025-26,2026-03-13,Alavés,Villarreal,1,1
+2025-26,2026-03-14,Atlético de Madrid,Getafe,1,0
+2025-26,2026-03-14,Girona,Athletic Club,3,0
+2025-26,2026-03-14,Oviedo,Valencia,1,0
+2025-26,2026-03-14,Real Madrid,Elche,4,1
+2025-26,2026-03-15,Barcelona,Sevilla,5,2
+2025-26,2026-03-15,Mallorca,Espanyol,2,1
+2025-26,2026-03-15,Real Betis,Celta,1,1
+2025-26,2026-03-15,Real Sociedad,Osasuna,3,1
+2025-26,2026-03-16,Rayo Vallecano,Levante,1,1
+2025-26,2026-03-20,Villarreal,Real Sociedad,3,1
+2025-26,2026-03-21,Elche,Mallorca,2,1
+2025-26,2026-03-21,Espanyol,Getafe,1,2
+2025-26,2026-03-21,Levante,Oviedo,4,2
+2025-26,2026-03-21,Osasuna,Girona,1,0
+2025-26,2026-03-21,Sevilla,Valencia,0,2
+2025-26,2026-03-22,Athletic Club,Real Betis,2,1
+2025-26,2026-03-22,Barcelona,Rayo Vallecano,1,0
+2025-26,2026-03-22,Celta,Alavés,3,4
+2025-26,2026-03-22,Real Madrid,Atlético de Madrid,3,2
+2025-26,2026-04-03,Rayo Vallecano,Elche,1,0
+2025-26,2026-04-04,Atlético de Madrid,Barcelona,1,2
+2025-26,2026-04-04,Mallorca,Real Madrid,2,1
+2025-26,2026-04-04,Real Betis,Espanyol,0,0
+2025-26,2026-04-04,Real Sociedad,Levante,2,0
+2025-26,2026-04-05,Alavés,Osasuna,2,2
+2025-26,2026-04-05,Getafe,Athletic Club,2,0
+2025-26,2026-04-05,Oviedo,Sevilla,1,0
+2025-26,2026-04-05,Valencia,Celta,2,3
+2025-26,2026-04-06,Girona,Villarreal,1,0
+2025-26,2026-04-10,Real Madrid,Girona,1,1
+2025-26,2026-04-11,Barcelona,Espanyol,4,1
+2025-26,2026-04-11,Elche,Valencia,1,0
+2025-26,2026-04-11,Real Sociedad,Alavés,3,3
+2025-26,2026-04-11,Sevilla,Atlético de Madrid,2,1
+2025-26,2026-04-12,Athletic Club,Villarreal,1,2
+2025-26,2026-04-12,Celta,Oviedo,0,3
+2025-26,2026-04-12,Mallorca,Rayo Vallecano,3,0
+2025-26,2026-04-12,Osasuna,Real Betis,1,1
+2025-26,2026-04-13,Levante,Getafe,1,0
+2025-26,2026-04-21,Athletic Club,Osasuna,1,0
+2025-26,2026-04-21,Girona,Real Betis,2,3
+2025-26,2026-04-21,Mallorca,Valencia,1,1
+2025-26,2026-04-21,Real Madrid,Alavés,2,1
+2025-26,2026-04-22,Barcelona,Celta,1,0
+2025-26,2026-04-22,Elche,Atlético de Madrid,3,2
+2025-26,2026-04-22,Real Sociedad,Getafe,0,1
+2025-26,2026-04-23,Levante,Sevilla,2,0
+2025-26,2026-04-23,Oviedo,Villarreal,1,1
+2025-26,2026-04-23,Rayo Vallecano,Espanyol,1,0
+2025-26,2026-04-24,Real Betis,Real Madrid,1,1
+2025-26,2026-04-25,Alavés,Mallorca,2,1
+2025-26,2026-04-25,Atlético de Madrid,Athletic Club,3,2
+2025-26,2026-04-25,Getafe,Barcelona,0,2
+2025-26,2026-04-25,Valencia,Girona,2,1
+2025-26,2026-04-26,Osasuna,Sevilla,2,1
+2025-26,2026-04-26,Oviedo,Elche,1,2
+2025-26,2026-04-26,Rayo Vallecano,Real Sociedad,3,3
+2025-26,2026-04-26,Villarreal,Celta,2,1
+2025-26,2026-04-27,Espanyol,Levante,0,0
+2025-26,2026-05-01,Girona,Mallorca,0,1
+2025-26,2026-05-02,Alavés,Athletic Club,2,4
+2025-26,2026-05-02,Osasuna,Barcelona,1,2
+2025-26,2026-05-02,Valencia,Atlético de Madrid,0,2
+2025-26,2026-05-02,Villarreal,Levante,5,1
+2025-26,2026-05-03,Celta,Elche,3,1
+2025-26,2026-05-03,Espanyol,Real Madrid,0,2
+2025-26,2026-05-03,Getafe,Rayo Vallecano,0,2
+2025-26,2026-05-03,Real Betis,Oviedo,3,0
+2025-26,2026-05-04,Sevilla,Real Sociedad,1,0
+2025-26,2026-05-08,Levante,Osasuna,3,2
+2025-26,2026-05-09,Atlético de Madrid,Celta,0,1
+2025-26,2026-05-09,Elche,Alavés,1,1
+2025-26,2026-05-09,Real Sociedad,Real Betis,2,2
+2025-26,2026-05-09,Sevilla,Espanyol,2,1
+2025-26,2026-05-10,Athletic Club,Valencia,0,1
+2025-26,2026-05-10,Barcelona,Real Madrid,2,0
+2025-26,2026-05-10,Mallorca,Villarreal,1,1
+2025-26,2026-05-10,Oviedo,Getafe,0,0
+2025-26,2026-05-11,Rayo Vallecano,Girona,1,1
+2025-26,2026-05-12,Celta,Levante,2,3
+2025-26,2026-05-12,Osasuna,Atlético de Madrid,1,2
+2025-26,2026-05-12,Real Betis,Elche,2,1
+2025-26,2026-05-13,Alavés,Barcelona,1,0
+2025-26,2026-05-13,Espanyol,Athletic Club,2,0
+2025-26,2026-05-13,Getafe,Mallorca,3,1
+2025-26,2026-05-13,Villarreal,Sevilla,2,3
+2025-26,2026-05-14,Girona,Real Sociedad,1,1
+2025-26,2026-05-14,Real Madrid,Oviedo,2,0
+2025-26,2026-05-14,Valencia,Rayo Vallecano,1,1
+2025-26,2026-05-17,Athletic Club,Celta,1,1
+2025-26,2026-05-17,Atlético de Madrid,Girona,1,0
+2025-26,2026-05-17,Barcelona,Real Betis,3,1
+2025-26,2026-05-17,Elche,Getafe,1,0
+2025-26,2026-05-17,Levante,Mallorca,2,0
+2025-26,2026-05-17,Osasuna,Espanyol,1,2
+2025-26,2026-05-17,Oviedo,Alavés,0,1
+2025-26,2026-05-17,Rayo Vallecano,Villarreal,2,0
+2025-26,2026-05-17,Real Sociedad,Valencia,3,4
+2025-26,2026-05-17,Sevilla,Real Madrid,0,1
+2025-26,2026-05-23,Alavés,Rayo Vallecano,1,2
+2025-26,2026-05-23,Celta,Sevilla,1,0
+2025-26,2026-05-23,Espanyol,Real Sociedad,1,1
+2025-26,2026-05-23,Getafe,Osasuna,1,0
+2025-26,2026-05-23,Girona,Elche,1,1
+2025-26,2026-05-23,Mallorca,Oviedo,3,0
+2025-26,2026-05-23,Real Betis,Levante,2,1
+2025-26,2026-05-23,Real Madrid,Athletic Club,4,2
+2025-26,2026-05-23,Valencia,Barcelona,3,1
+2025-26,2026-05-24,Villarreal,Atlético de Madrid,5,1
+2026-27,2026-08-15,Alavés,Getafe,3,0
+2026-27,2026-08-15,Sevilla,Rayo Vallecano,2,1
+2026-27,2026-08-16,Espanyol,Levante,3,0
+2026-27,2026-08-16,Racing de Santander,Villarreal,2,2
+2026-27,2026-08-17,Deportivo,Elche,1,1
+2026-27,2026-08-19,Atlético de Madrid,Málaga,2,0
+2026-27,2026-08-20,Rayo Vallecano,Alavés,1,1
+2026-27,2026-08-21,Real Betis,Real Sociedad,1,0
+2026-27,2026-08-22,Athletic Club,Sevilla,1,3
+2026-27,2026-08-22,Espanyol,Real Madrid,1,2
+2026-27,2026-08-22,Valencia,Celta,0,0
+2026-27,2026-08-23,Atlético de Madrid,Villarreal,2,2
+2026-27,2026-08-23,Elche,Barcelona,0,5
+2026-27,2026-08-23,Getafe,Racing de Santander,1,0
+2026-27,2026-08-24,Málaga,Deportivo,1,1
+2026-27,2026-08-24,Osasuna,Levante,0,0
+2026-27,2026-08-25,Valencia,Real Betis,0,1
+2026-27,2026-08-26,Real Madrid,Real Sociedad,4,1
+2026-27,2026-08-27,Barcelona,Athletic Club,2,0
+2026-27,2026-08-27,Celta,Osasuna,1,2
+2026-27,2026-08-28,Alavés,Villarreal,1,0
+2026-27,2026-08-28,Racing de Santander,Elche,3,2
+2026-27,2026-08-29,Levante,Real Betis,5,2
+2026-27,2026-08-29,Real Sociedad,Espanyol,2,1
+2026-27,2026-08-29,Sevilla,Atlético de Madrid,1,3
+2026-27,2026-08-30,Celta,Athletic Club,0,2
+2026-27,2026-08-30,Deportivo,Valencia,3,1
+2026-27,2026-08-30,Real Madrid,Málaga,4,0
+2026-27,2026-08-31,Barcelona,Rayo Vallecano,5,2
+2026-27,2026-08-31,Osasuna,Getafe,1,0
+2026-27,2026-09-03,Real Sociedad,Celta,0,0
+2026-27,2026-09-04,Real Betis,Real Madrid,1,0
+2026-27,2026-09-05,Athletic Club,Atlético de Madrid,3,0
+2026-27,2026-09-05,Rayo Vallecano,Racing de Santander,3,2
+2026-27,2026-09-05,Villarreal,Deportivo,2,3
+2026-27,2026-09-06,Alavés,Osasuna,5,2
+2026-27,2026-09-06,Espanyol,Sevilla,1,1
+2026-27,2026-09-06,Málaga,Levante,0,0
+2026-27,2026-09-06,Valencia,Barcelona,0,5
+2026-27,2026-09-07,Elche,Real Sociedad,2,3
+2026-27,2026-09-07,Getafe,Celta,1,1
+2026-27,2026-09-11,Sevilla,Valencia,1,0
+2026-27,2026-09-12,Athletic Club,Elche,1,1
+2026-27,2026-09-12,Osasuna,Espanyol,0,2
+2026-27,2026-09-12,Racing de Santander,Alavés,2,1
+2026-27,2026-09-12,Real Madrid,Rayo Vallecano,4,1
+2026-27,2026-09-13,Celta,Málaga,1,1
+2026-27,2026-09-13,Getafe,Deportivo,1,1
+2026-27,2026-09-13,Levante,Barcelona,2,4
+2026-27,2026-09-13,Real Sociedad,Atlético de Madrid,0,3
+2026-27,2026-09-14,Villarreal,Real Betis,1,2
+2026-27,2026-09-15,Alavés,Valencia,0,1
+2026-27,2026-09-15,Elche,Real Madrid,2,3
+2026-27,2026-09-15,Rayo Vallecano,Espanyol,2,1
+2026-27,2026-09-16,Atlético de Madrid,Osasuna,4,0
+2026-27,2026-09-16,Barcelona,Racing de Santander,7,2
+2026-27,2026-09-16,Deportivo,Sevilla,0,1
+2026-27,2026-09-17,Málaga,Villarreal,1,3
+2026-27,2026-09-17,Real Betis,Getafe,1,0
+2026-27,2026-09-18,Espanyol,Elche,1,3
+2026-27,2026-09-19,Athletic Club,Alavés,0,0
+2026-27,2026-09-19,Celta,Racing de Santander,5,0
+2026-27,2026-09-19,Osasuna,Rayo Vallecano,1,1
+2026-27,2026-09-19,Sevilla,Barcelona,1,3
+2026-27,2026-09-20,Atlético de Madrid,Real Madrid,2,1
+2026-27,2026-09-20,Deportivo,Real Betis,1,1
+2026-27,2026-09-20,Getafe,Málaga,1,0
+2026-27,2026-09-20,Valencia,Real Sociedad,2,3
+2026-27,2026-09-20,Villarreal,Levante,3,1
+2026-27,2026-10-09,Málaga,Espanyol,,
+2026-27,2026-10-10,Alavés,Atlético de Madrid,,
+2026-27,2026-10-10,Barcelona,Getafe,,
+2026-27,2026-10-10,Rayo Vallecano,Athletic Club,,
+2026-27,2026-10-10,Real Madrid,Villarreal,,
+2026-27,2026-10-11,Elche,Celta,,
+2026-27,2026-10-11,Racing de Santander,Valencia,,
+2026-27,2026-10-11,Real Betis,Osasuna,,
+2026-27,2026-10-11,Real Sociedad,Deportivo,,
+2026-27,2026-10-12,Levante,Sevilla,,
+2026-27,2026-10-16,Deportivo,Levante,,
+2026-27,2026-10-17,Espanyol,Atlético de Madrid,,
+2026-27,2026-10-17,Real Betis,Barcelona,,
+2026-27,2026-10-17,Valencia,Athletic Club,,
+2026-27,2026-10-17,Villarreal,Elche,,
+2026-27,2026-10-18,Celta,Alavés,,
+2026-27,2026-10-18,Málaga,Real Sociedad,,
+2026-27,2026-10-18,Osasuna,Racing de Santander,,
+2026-27,2026-10-18,Real Madrid,Sevilla,,
+2026-27,2026-10-19,Getafe,Rayo Vallecano,,
+2026-27,2026-10-21,Levante,Athletic Club,,
+2026-27,2026-10-25,Alavés,Málaga,,
+2026-27,2026-10-25,Athletic Club,Getafe,,
+2026-27,2026-10-25,Atlético de Madrid,Deportivo,,
+2026-27,2026-10-25,Barcelona,Real Madrid,,
+2026-27,2026-10-25,Celta,Real Betis,,
+2026-27,2026-10-25,Racing de Santander,Espanyol,,
+2026-27,2026-10-25,Rayo Vallecano,Elche,,
+2026-27,2026-10-25,Real Sociedad,Levante,,
+2026-27,2026-10-25,Sevilla,Osasuna,,
+2026-27,2026-10-25,Valencia,Villarreal,,
+2026-27,2026-11-01,Athletic Club,Real Sociedad,,
+2026-27,2026-11-01,Barcelona,Alavés,,
+2026-27,2026-11-01,Deportivo,Osasuna,,
+2026-27,2026-11-01,Elche,Valencia,,
+2026-27,2026-11-01,Getafe,Sevilla,,
+2026-27,2026-11-01,Levante,Atlético de Madrid,,
+2026-27,2026-11-01,Racing de Santander,Real Madrid,,
+2026-27,2026-11-01,Rayo Vallecano,Celta,,
+2026-27,2026-11-01,Real Betis,Málaga,,
+2026-27,2026-11-01,Villarreal,Espanyol,,
+2026-27,2026-11-08,Atlético de Madrid,Barcelona,,
+2026-27,2026-11-08,Celta,Levante,,
+2026-27,2026-11-08,Elche,Real Betis,,
+2026-27,2026-11-08,Espanyol,Deportivo,,
+2026-27,2026-11-08,Málaga,Racing de Santander,,
+2026-27,2026-11-08,Osasuna,Athletic Club,,
+2026-27,2026-11-08,Real Sociedad,Rayo Vallecano,,
+2026-27,2026-11-08,Sevilla,Alavés,,
+2026-27,2026-11-08,Valencia,Real Madrid,,
+2026-27,2026-11-08,Villarreal,Getafe,,
+2026-27,2026-11-22,Alavés,Deportivo,,
+2026-27,2026-11-22,Athletic Club,Espanyol,,
+2026-27,2026-11-22,Barcelona,Villarreal,,
+2026-27,2026-11-22,Getafe,Atlético de Madrid,,
+2026-27,2026-11-22,Levante,Elche,,
+2026-27,2026-11-22,Osasuna,Málaga,,
+2026-27,2026-11-22,Racing de Santander,Real Sociedad,,
+2026-27,2026-11-22,Rayo Vallecano,Valencia,,
+2026-27,2026-11-22,Real Madrid,Celta,,
+2026-27,2026-11-22,Sevilla,Real Betis,,
+2026-27,2026-11-29,Celta,Villarreal,,
+2026-27,2026-11-29,Deportivo,Barcelona,,
+2026-27,2026-11-29,Elche,Atlético de Madrid,,
+2026-27,2026-11-29,Espanyol,Getafe,,
+2026-27,2026-11-29,Levante,Racing de Santander,,
+2026-27,2026-11-29,Málaga,Athletic Club,,
+2026-27,2026-11-29,Real Betis,Rayo Vallecano,,
+2026-27,2026-11-29,Real Madrid,Alavés,,
+2026-27,2026-11-29,Real Sociedad,Sevilla,,
+2026-27,2026-11-29,Valencia,Osasuna,,
+2026-27,2026-12-06,Alavés,Espanyol,,
+2026-27,2026-12-06,Athletic Club,Real Madrid,,
+2026-27,2026-12-06,Atlético de Madrid,Real Betis,,
+2026-27,2026-12-06,Barcelona,Celta,,
+2026-27,2026-12-06,Getafe,Valencia,,
+2026-27,2026-12-06,Osasuna,Elche,,
+2026-27,2026-12-06,Racing de Santander,Deportivo,,
+2026-27,2026-12-06,Rayo Vallecano,Levante,,
+2026-27,2026-12-06,Sevilla,Málaga,,
+2026-27,2026-12-06,Villarreal,Real Sociedad,,
+2026-27,2026-12-13,Atlético de Madrid,Valencia,,
+2026-27,2026-12-13,Deportivo,Athletic Club,,
+2026-27,2026-12-13,Elche,Sevilla,,
+2026-27,2026-12-13,Espanyol,Celta,,
+2026-27,2026-12-13,Levante,Alavés,,
+2026-27,2026-12-13,Málaga,Barcelona,,
+2026-27,2026-12-13,Real Betis,Racing de Santander,,
+2026-27,2026-12-13,Real Madrid,Osasuna,,
+2026-27,2026-12-13,Real Sociedad,Getafe,,
+2026-27,2026-12-13,Villarreal,Rayo Vallecano,,
+2026-27,2026-12-20,Alavés,Elche,,
+2026-27,2026-12-20,Athletic Club,Real Betis,,
+2026-27,2026-12-20,Barcelona,Real Sociedad,,
+2026-27,2026-12-20,Celta,Atlético de Madrid,,
+2026-27,2026-12-20,Deportivo,Real Madrid,,
+2026-27,2026-12-20,Getafe,Levante,,
+2026-27,2026-12-20,Osasuna,Villarreal,,
+2026-27,2026-12-20,Rayo Vallecano,Málaga,,
+2026-27,2026-12-20,Sevilla,Racing de Santander,,
+2026-27,2026-12-20,Valencia,Espanyol,,
+2026-27,2027-01-03,Celta,Deportivo,,
+2026-27,2027-01-03,Espanyol,Barcelona,,
+2026-27,2027-01-03,Levante,Valencia,,
+2026-27,2027-01-03,Málaga,Elche,,
+2026-27,2027-01-03,Racing de Santander,Athletic Club,,
+2026-27,2027-01-03,Rayo Vallecano,Atlético de Madrid,,
+2026-27,2027-01-03,Real Betis,Alavés,,
+2026-27,2027-01-03,Real Madrid,Getafe,,
+2026-27,2027-01-03,Real Sociedad,Osasuna,,
+2026-27,2027-01-03,Villarreal,Sevilla,,
+2026-27,2027-01-10,Alavés,Real Sociedad,,
+2026-27,2027-01-10,Athletic Club,Villarreal,,
+2026-27,2027-01-10,Atlético de Madrid,Racing de Santander,,
+2026-27,2027-01-10,Deportivo,Rayo Vallecano,,
+2026-27,2027-01-10,Elche,Getafe,,
+2026-27,2027-01-10,Espanyol,Real Betis,,
+2026-27,2027-01-10,Osasuna,Barcelona,,
+2026-27,2027-01-10,Real Madrid,Levante,,
+2026-27,2027-01-10,Sevilla,Celta,,
+2026-27,2027-01-10,Valencia,Málaga,,
+2026-27,2027-01-17,Atlético de Madrid,Real Sociedad,,
+2026-27,2027-01-17,Barcelona,Elche,,
+2026-27,2027-01-17,Celta,Valencia,,
+2026-27,2027-01-17,Getafe,Athletic Club,,
+2026-27,2027-01-17,Levante,Espanyol,,
+2026-27,2027-01-17,Málaga,Real Madrid,,
+2026-27,2027-01-17,Racing de Santander,Osasuna,,
+2026-27,2027-01-17,Rayo Vallecano,Sevilla,,
+2026-27,2027-01-17,Real Betis,Deportivo,,
+2026-27,2027-01-17,Villarreal,Alavés,,
+2026-27,2027-01-24,Alavés,Barcelona,,
+2026-27,2027-01-24,Athletic Club,Levante,,
+2026-27,2027-01-24,Deportivo,Atlético de Madrid,,
+2026-27,2027-01-24,Elche,Rayo Vallecano,,
+2026-27,2027-01-24,Espanyol,Villarreal,,
+2026-27,2027-01-24,Getafe,Osasuna,,
+2026-27,2027-01-24,Racing de Santander,Celta,,
+2026-27,2027-01-24,Real Madrid,Real Betis,,
+2026-27,2027-01-24,Real Sociedad,Málaga,,
+2026-27,2027-01-24,Valencia,Sevilla,,
+2026-27,2027-01-31,Atlético de Madrid,Espanyol,,
+2026-27,2027-01-31,Barcelona,Valencia,,
+2026-27,2027-01-31,Celta,Getafe,,
+2026-27,2027-01-31,Levante,Real Sociedad,,
+2026-27,2027-01-31,Málaga,Alavés,,
+2026-27,2027-01-31,Osasuna,Deportivo,,
+2026-27,2027-01-31,Rayo Vallecano,Real Madrid,,
+2026-27,2027-01-31,Real Betis,Elche,,
+2026-27,2027-01-31,Sevilla,Athletic Club,,
+2026-27,2027-01-31,Villarreal,Racing de Santander,,
+2026-27,2027-02-07,Alavés,Celta,,
+2026-27,2027-02-07,Athletic Club,Osasuna,,
+2026-27,2027-02-07,Barcelona,Atlético de Madrid,,
+2026-27,2027-02-07,Deportivo,Málaga,,
+2026-27,2027-02-07,Elche,Levante,,
+2026-27,2027-02-07,Espanyol,Rayo Vallecano,,
+2026-27,2027-02-07,Getafe,Villarreal,,
+2026-27,2027-02-07,Real Betis,Sevilla,,
+2026-27,2027-02-07,Real Sociedad,Real Madrid,,
+2026-27,2027-02-07,Valencia,Racing de Santander,,
+2026-27,2027-02-14,Celta,Rayo Vallecano,,
+2026-27,2027-02-14,Elche,Deportivo,,
+2026-27,2027-02-14,Levante,Málaga,,
+2026-27,2027-02-14,Osasuna,Atlético de Madrid,,
+2026-27,2027-02-14,Racing de Santander,Getafe,,
+2026-27,2027-02-14,Real Madrid,Athletic Club,,
+2026-27,2027-02-14,Real Sociedad,Real Betis,,
+2026-27,2027-02-14,Sevilla,Espanyol,,
+2026-27,2027-02-14,Valencia,Alavés,,
+2026-27,2027-02-14,Villarreal,Barcelona,,
+2026-27,2027-02-21,Alavés,Racing de Santander,,
+2026-27,2027-02-21,Athletic Club,Celta,,
+2026-27,2027-02-21,Atlético de Madrid,Elche,,
+2026-27,2027-02-21,Barcelona,Levante,,
+2026-27,2027-02-21,Deportivo,Real Sociedad,,
+2026-27,2027-02-21,Espanyol,Osasuna,,
+2026-27,2027-02-21,Málaga,Real Betis,,
+2026-27,2027-02-21,Rayo Vallecano,Getafe,,
+2026-27,2027-02-21,Sevilla,Real Madrid,,
+2026-27,2027-02-21,Villarreal,Valencia,,
+2026-27,2027-02-28,Athletic Club,Barcelona,,
+2026-27,2027-02-28,Celta,Espanyol,,
+2026-27,2027-02-28,Getafe,Alavés,,
+2026-27,2027-02-28,Levante,Deportivo,,
+2026-27,2027-02-28,Málaga,Atlético de Madrid,,
+2026-27,2027-02-28,Osasuna,Sevilla,,
+2026-27,2027-02-28,Racing de Santander,Rayo Vallecano,,
+2026-27,2027-02-28,Real Betis,Villarreal,,
+2026-27,2027-02-28,Real Madrid,Valencia,,
+2026-27,2027-02-28,Real Sociedad,Elche,,
+2026-27,2027-03-07,Alavés,Athletic Club,,
+2026-27,2027-03-07,Atlético de Madrid,Celta,,
+2026-27,2027-03-07,Barcelona,Real Betis,,
+2026-27,2027-03-07,Deportivo,Getafe,,
+2026-27,2027-03-07,Elche,Málaga,,
+2026-27,2027-03-07,Espanyol,Racing de Santander,,
+2026-27,2027-03-07,Rayo Vallecano,Osasuna,,
+2026-27,2027-03-07,Sevilla,Real Sociedad,,
+2026-27,2027-03-07,Valencia,Levante,,
+2026-27,2027-03-07,Villarreal,Real Madrid,,
+2026-27,2027-03-14,Alavés,Sevilla,,
+2026-27,2027-03-14,Athletic Club,Valencia,,
+2026-27,2027-03-14,Barcelona,Deportivo,,
+2026-27,2027-03-14,Elche,Villarreal,,
+2026-27,2027-03-14,Getafe,Real Sociedad,,
+2026-27,2027-03-14,Málaga,Rayo Vallecano,,
+2026-27,2027-03-14,Osasuna,Celta,,
+2026-27,2027-03-14,Racing de Santander,Atlético de Madrid,,
+2026-27,2027-03-14,Real Betis,Levante,,
+2026-27,2027-03-14,Real Madrid,Espanyol,,
+2026-27,2027-03-21,Atlético de Madrid,Getafe,,
+2026-27,2027-03-21,Celta,Real Madrid,,
+2026-27,2027-03-21,Espanyol,Athletic Club,,
+2026-27,2027-03-21,Levante,Osasuna,,
+2026-27,2027-03-21,Racing de Santander,Real Betis,,
+2026-27,2027-03-21,Rayo Vallecano,Barcelona,,
+2026-27,2027-03-21,Real Sociedad,Alavés,,
+2026-27,2027-03-21,Sevilla,Elche,,
+2026-27,2027-03-21,Valencia,Deportivo,,
+2026-27,2027-03-21,Villarreal,Málaga,,
+2026-27,2027-04-04,Athletic Club,Racing de Santander,,
+2026-27,2027-04-04,Barcelona,Sevilla,,
+2026-27,2027-04-04,Deportivo,Villarreal,,
+2026-27,2027-04-04,Elche,Alavés,,
+2026-27,2027-04-04,Getafe,Espanyol,,
+2026-27,2027-04-04,Levante,Rayo Vallecano,,
+2026-27,2027-04-04,Málaga,Osasuna,,
+2026-27,2027-04-04,Real Betis,Celta,,
+2026-27,2027-04-04,Real Madrid,Atlético de Madrid,,
+2026-27,2027-04-04,Real Sociedad,Valencia,,
+2026-27,2027-04-11,Alavés,Real Betis,,
+2026-27,2027-04-11,Atlético de Madrid,Levante,,
+2026-27,2027-04-11,Celta,Elche,,
+2026-27,2027-04-11,Espanyol,Málaga,,
+2026-27,2027-04-11,Osasuna,Real Madrid,,
+2026-27,2027-04-11,Racing de Santander,Barcelona,,
+2026-27,2027-04-11,Rayo Vallecano,Real Sociedad,,
+2026-27,2027-04-11,Sevilla,Deportivo,,
+2026-27,2027-04-11,Valencia,Getafe,,
+2026-27,2027-04-11,Villarreal,Athletic Club,,
+2026-27,2027-04-18,Alavés,Rayo Vallecano,,
+2026-27,2027-04-18,Atlético de Madrid,Sevilla,,
+2026-27,2027-04-18,Barcelona,Espanyol,,
+2026-27,2027-04-18,Deportivo,Celta,,
+2026-27,2027-04-18,Elche,Osasuna,,
+2026-27,2027-04-18,Getafe,Real Madrid,,
+2026-27,2027-04-18,Levante,Villarreal,,
+2026-27,2027-04-18,Málaga,Valencia,,
+2026-27,2027-04-18,Real Betis,Athletic Club,,
+2026-27,2027-04-18,Real Sociedad,Racing de Santander,,
+2026-27,2027-04-21,Athletic Club,Deportivo,,
+2026-27,2027-04-21,Celta,Barcelona,,
+2026-27,2027-04-21,Espanyol,Real Sociedad,,
+2026-27,2027-04-21,Getafe,Real Betis,,
+2026-27,2027-04-21,Osasuna,Alavés,,
+2026-27,2027-04-21,Racing de Santander,Málaga,,
+2026-27,2027-04-21,Real Madrid,Elche,,
+2026-27,2027-04-21,Sevilla,Levante,,
+2026-27,2027-04-21,Valencia,Rayo Vallecano,,
+2026-27,2027-04-21,Villarreal,Atlético de Madrid,,
+2026-27,2027-05-02,Atlético de Madrid,Alavés,,
+2026-27,2027-05-02,Barcelona,Osasuna,,
+2026-27,2027-05-02,Celta,Sevilla,,
+2026-27,2027-05-02,Deportivo,Racing de Santander,,
+2026-27,2027-05-02,Elche,Espanyol,,
+2026-27,2027-05-02,Levante,Real Madrid,,
+2026-27,2027-05-02,Málaga,Getafe,,
+2026-27,2027-05-02,Rayo Vallecano,Villarreal,,
+2026-27,2027-05-02,Real Betis,Valencia,,
+2026-27,2027-05-02,Real Sociedad,Athletic Club,,
+2026-27,2027-05-09,Alavés,Levante,,
+2026-27,2027-05-09,Athletic Club,Málaga,,
+2026-27,2027-05-09,Getafe,Elche,,
+2026-27,2027-05-09,Osasuna,Real Sociedad,,
+2026-27,2027-05-09,Racing de Santander,Sevilla,,
+2026-27,2027-05-09,Rayo Vallecano,Deportivo,,
+2026-27,2027-05-09,Real Betis,Espanyol,,
+2026-27,2027-05-09,Real Madrid,Barcelona,,
+2026-27,2027-05-09,Valencia,Atlético de Madrid,,
+2026-27,2027-05-09,Villarreal,Celta,,
+2026-27,2027-05-16,Atlético de Madrid,Rayo Vallecano,,
+2026-27,2027-05-16,Deportivo,Alavés,,
+2026-27,2027-05-16,Elche,Athletic Club,,
+2026-27,2027-05-16,Espanyol,Valencia,,
+2026-27,2027-05-16,Levante,Getafe,,
+2026-27,2027-05-16,Málaga,Celta,,
+2026-27,2027-05-16,Osasuna,Real Betis,,
+2026-27,2027-05-16,Real Madrid,Racing de Santander,,
+2026-27,2027-05-16,Real Sociedad,Barcelona,,
+2026-27,2027-05-16,Sevilla,Villarreal,,
+2026-27,2027-05-23,Alavés,Real Madrid,,
+2026-27,2027-05-23,Atlético de Madrid,Athletic Club,,
+2026-27,2027-05-23,Barcelona,Málaga,,
+2026-27,2027-05-23,Celta,Real Sociedad,,
+2026-27,2027-05-23,Deportivo,Espanyol,,
+2026-27,2027-05-23,Racing de Santander,Levante,,
+2026-27,2027-05-23,Rayo Vallecano,Real Betis,,
+2026-27,2027-05-23,Sevilla,Getafe,,
+2026-27,2027-05-23,Valencia,Elche,,
+2026-27,2027-05-23,Villarreal,Osasuna,,
+2026-27,2027-05-30,Athletic Club,Rayo Vallecano,,
+2026-27,2027-05-30,Elche,Racing de Santander,,
+2026-27,2027-05-30,Espanyol,Alavés,,
+2026-27,2027-05-30,Getafe,Barcelona,,
+2026-27,2027-05-30,Levante,Celta,,
+2026-27,2027-05-30,Málaga,Sevilla,,
+2026-27,2027-05-30,Osasuna,Valencia,,
+2026-27,2027-05-30,Real Betis,Atlético de Madrid,,
+2026-27,2027-05-30,Real Madrid,Deportivo,,
+2026-27,2027-05-30,Real Sociedad,Villarreal,,
